@@ -1,0 +1,18 @@
+# Synthetic link capacity profiles for Internet Topology Zoo graphs.
+# Topology Zoo files do not consistently include ground-truth bandwidths,
+# so all capacities assigned here are explicitly documented simulation parameters.
+
+default_profile: heterogeneous
+default_seed: 42
+base_delay_ms: 2.0
+
+profiles:
+  homogeneous:
+    description: Uniform 100 Mbps links across the topology.
+    choices_mbps: [100]
+  heterogeneous:
+    description: Mixed 20 / 50 / 100 Mbps links for uneven capacity paths.
+    choices_mbps: [20, 50, 100]
+  bottleneck:
+    description: Bottleneck-rich 10 / 15 / 20 Mbps links for stress scenarios.
+    choices_mbps: [10, 15, 20]

@@ -1,0 +1,120 @@
+{
+  "cleaning_report": {
+    "topology_id": "Epoch",
+    "source_file": "Epoch.graphml",
+    "raw_nodes": 6,
+    "raw_edges": 7,
+    "is_multigraph": false,
+    "is_directed": false,
+    "parallel_edges_collapsed": 0,
+    "self_loops_removed": 0,
+    "raw_components": 1,
+    "disconnected_nodes_removed": [],
+    "disconnected_edges_removed": 0,
+    "cleaned_nodes": 6,
+    "cleaned_edges": 7,
+    "node_to_switch": {
+      "0": {
+        "switch_id": "s1",
+        "dpid": 1,
+        "label": "Palo Alto"
+      },
+      "1": {
+        "switch_id": "s2",
+        "dpid": 2,
+        "label": "Los Angeles"
+      },
+      "2": {
+        "switch_id": "s3",
+        "dpid": 3,
+        "label": "Denver"
+      },
+      "3": {
+        "switch_id": "s4",
+        "dpid": 4,
+        "label": "Chicago"
+      },
+      "4": {
+        "switch_id": "s5",
+        "dpid": 5,
+        "label": "Vienna"
+      },
+      "5": {
+        "switch_id": "s6",
+        "dpid": 6,
+        "label": "Atlanta"
+      }
+    },
+    "notes": []
+  },
+  "capacity_metadata": {
+    "capacity_source": "synthetic",
+    "capacity_profile": "heterogeneous",
+    "capacity_seed": 42
+  },
+  "edges": [
+    {
+      "u": "0",
+      "v": "1",
+      "u_switch": "s1",
+      "v_switch": "s2",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "0",
+      "v": "2",
+      "u_switch": "s1",
+      "v_switch": "s3",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "0",
+      "v": "4",
+      "u_switch": "s1",
+      "v_switch": "s5",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "1",
+      "v": "5",
+      "u_switch": "s2",
+      "v_switch": "s6",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "3",
+      "u_switch": "s3",
+      "v_switch": "s4",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "3",
+      "v": "4",
+      "u_switch": "s4",
+      "v_switch": "s5",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "5",
+      "u_switch": "s5",
+      "v_switch": "s6",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    }
+  ]
+}

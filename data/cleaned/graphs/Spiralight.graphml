@@ -1,0 +1,361 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d47" for="edge" attr.name="capacity_source" attr.type="string"/>
+<key id="d46" for="edge" attr.name="delay_ms" attr.type="double"/>
+<key id="d45" for="edge" attr.name="capacity_mbps" attr.type="long"/>
+<key id="d44" for="edge" attr.name="key" attr.type="long"/>
+<key id="d43" for="edge" attr.name="id" attr.type="string"/>
+<key id="d42" for="node" attr.name="dpid" attr.type="long"/>
+<key id="d41" for="node" attr.name="switch_id" attr.type="string"/>
+<key id="d40" for="node" attr.name="original_node_id" attr.type="string"/>
+<key id="d39" for="node" attr.name="label" attr.type="string"/>
+<key id="d38" for="node" attr.name="Longitude" attr.type="double"/>
+<key id="d37" for="node" attr.name="id" attr.type="long"/>
+<key id="d36" for="node" attr.name="Country" attr.type="string"/>
+<key id="d35" for="node" attr.name="Latitude" attr.type="double"/>
+<key id="d34" for="node" attr.name="Internal" attr.type="long"/>
+<key id="d33" for="graph" attr.name="capacity_seed" attr.type="long"/>
+<key id="d32" for="graph" attr.name="capacity_profile" attr.type="string"/>
+<key id="d31" for="graph" attr.name="capacity_source" attr.type="string"/>
+<key id="d30" for="graph" attr.name="cleaned" attr.type="boolean"/>
+<key id="d29" for="graph" attr.name="source_file" attr.type="string"/>
+<key id="d28" for="graph" attr.name="topology_id" attr.type="string"/>
+<key id="d27" for="graph" attr.name="Testbed" attr.type="long"/>
+<key id="d26" for="graph" attr.name="LastProcessed" attr.type="string"/>
+<key id="d25" for="graph" attr.name="DateYear" attr.type="string"/>
+<key id="d24" for="graph" attr.name="NetworkDate" attr.type="string"/>
+<key id="d23" for="graph" attr.name="Transit" attr.type="long"/>
+<key id="d22" for="graph" attr.name="Developed" attr.type="long"/>
+<key id="d21" for="graph" attr.name="Creator" attr.type="string"/>
+<key id="d20" for="graph" attr.name="Layer" attr.type="string"/>
+<key id="d19" for="graph" attr.name="LastAccess" attr.type="string"/>
+<key id="d18" for="graph" attr.name="DateMonth" attr.type="string"/>
+<key id="d17" for="graph" attr.name="DateModifier" attr.type="string"/>
+<key id="d16" for="graph" attr.name="SourceGitVersion" attr.type="string"/>
+<key id="d15" for="graph" attr.name="IX" attr.type="long"/>
+<key id="d14" for="graph" attr.name="Customer" attr.type="long"/>
+<key id="d13" for="graph" attr.name="ToolsetVersion" attr.type="string"/>
+<key id="d12" for="graph" attr.name="label" attr.type="string"/>
+<key id="d11" for="graph" attr.name="Commercial" attr.type="long"/>
+<key id="d10" for="graph" attr.name="Backbone" attr.type="long"/>
+<key id="d9" for="graph" attr.name="DateType" attr.type="string"/>
+<key id="d8" for="graph" attr.name="Type" attr.type="string"/>
+<key id="d7" for="graph" attr.name="Version" attr.type="string"/>
+<key id="d6" for="graph" attr.name="Source" attr.type="string"/>
+<key id="d5" for="graph" attr.name="Access" attr.type="long"/>
+<key id="d4" for="graph" attr.name="Provenance" attr.type="string"/>
+<key id="d3" for="graph" attr.name="Network" attr.type="string"/>
+<key id="d2" for="graph" attr.name="GeoExtent" attr.type="string"/>
+<key id="d1" for="graph" attr.name="GeoLocation" attr.type="string"/>
+<key id="d0" for="graph" attr.name="DateObtained" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">18/10/10</data>
+<data key="d1">Wisconsin, USA</data>
+<data key="d2">Region</data>
+<data key="d3">SpiraLight</data>
+<data key="d4">Primary</data>
+<data key="d5">0</data>
+<data key="d6">http://www.spiralightnetwork.com/maps.html</data>
+<data key="d7">1.0</data>
+<data key="d8">COM</data>
+<data key="d9">Current</data>
+<data key="d10">1</data>
+<data key="d11">0</data>
+<data key="d12">Spiralight</data>
+<data key="d13">0.3.34dev-20120328</data>
+<data key="d14">0</data>
+<data key="d15">0</data>
+<data key="d16">e278b1b</data>
+<data key="d17">=</data>
+<data key="d18">08</data>
+<data key="d19">3/08/10</data>
+<data key="d20">Fibre</data>
+<data key="d21">Topology Zoo Toolset</data>
+<data key="d22">1</data>
+<data key="d23">0</data>
+<data key="d24">2010_08</data>
+<data key="d25">2010</data>
+<data key="d26">2011_09_01</data>
+<data key="d27">0</data>
+<data key="d28">Spiralight</data>
+<data key="d29">Spiralight.graphml</data>
+<data key="d30">True</data>
+<data key="d31">synthetic</data>
+<data key="d32">heterogeneous</data>
+<data key="d33">42</data>
+<node id="0">
+  <data key="d34">1</data>
+  <data key="d35">43.0389</data>
+  <data key="d36">United States</data>
+  <data key="d37">0</data>
+  <data key="d38">-87.90647</data>
+  <data key="d39">Milwaukee</data>
+  <data key="d40">0</data>
+  <data key="d41">s1</data>
+  <data key="d42">1</data>
+</node>
+<node id="1">
+  <data key="d34">1</data>
+  <data key="d35">42.27113</data>
+  <data key="d36">United States</data>
+  <data key="d37">1</data>
+  <data key="d38">-89.094</data>
+  <data key="d39">Rockford</data>
+  <data key="d40">1</data>
+  <data key="d41">s2</data>
+  <data key="d42">2</data>
+</node>
+<node id="2">
+  <data key="d34">1</data>
+  <data key="d35">42.68279</data>
+  <data key="d36">United States</data>
+  <data key="d37">2</data>
+  <data key="d38">-89.01872</data>
+  <data key="d39">Janesville</data>
+  <data key="d40">2</data>
+  <data key="d41">s3</data>
+  <data key="d42">3</data>
+</node>
+<node id="3">
+  <data key="d34">1</data>
+  <data key="d35">43.01168</data>
+  <data key="d36">United States</data>
+  <data key="d37">3</data>
+  <data key="d38">-88.23148</data>
+  <data key="d39">Waukesha</data>
+  <data key="d40">3</data>
+  <data key="d41">s4</data>
+  <data key="d42">4</data>
+</node>
+<node id="4">
+  <data key="d34">1</data>
+  <data key="d35">42.58613</data>
+  <data key="d36">United States</data>
+  <data key="d37">4</data>
+  <data key="d38">-87.8248</data>
+  <data key="d39">Chicago</data>
+  <data key="d40">4</data>
+  <data key="d41">s5</data>
+  <data key="d42">5</data>
+</node>
+<node id="5">
+  <data key="d34">1</data>
+  <data key="d35">43.07305</data>
+  <data key="d36">United States</data>
+  <data key="d37">5</data>
+  <data key="d38">-89.40123</data>
+  <data key="d39">Madison</data>
+  <data key="d40">5</data>
+  <data key="d41">s6</data>
+  <data key="d42">6</data>
+</node>
+<node id="6">
+  <data key="d34">1</data>
+  <data key="d35">43.92247</data>
+  <data key="d36">United States</data>
+  <data key="d37">6</data>
+  <data key="d38">-90.27152</data>
+  <data key="d39">Camp Douglas</data>
+  <data key="d40">6</data>
+  <data key="d41">s7</data>
+  <data key="d42">7</data>
+</node>
+<node id="7">
+  <data key="d34">1</data>
+  <data key="d35">44.97997</data>
+  <data key="d36">United States</data>
+  <data key="d37">7</data>
+  <data key="d38">-93.26384</data>
+  <data key="d39">Minneaopolis</data>
+  <data key="d40">7</data>
+  <data key="d41">s8</data>
+  <data key="d42">8</data>
+</node>
+<node id="8">
+  <data key="d34">1</data>
+  <data key="d35">44.81135</data>
+  <data key="d36">United States</data>
+  <data key="d37">8</data>
+  <data key="d38">-91.49849</data>
+  <data key="d39">Eau Claire</data>
+  <data key="d40">8</data>
+  <data key="d41">s9</data>
+  <data key="d42">9</data>
+</node>
+<node id="9">
+  <data key="d34">1</data>
+  <data key="d35">44.95914</data>
+  <data key="d36">United States</data>
+  <data key="d37">9</data>
+  <data key="d38">-89.63012</data>
+  <data key="d39">Wausau</data>
+  <data key="d40">9</data>
+  <data key="d41">s10</data>
+  <data key="d42">10</data>
+</node>
+<node id="10">
+  <data key="d34">1</data>
+  <data key="d35">44.51916</data>
+  <data key="d36">United States</data>
+  <data key="d37">10</data>
+  <data key="d38">-88.01983</data>
+  <data key="d39">Green Bay</data>
+  <data key="d40">10</data>
+  <data key="d41">s11</data>
+  <data key="d42">11</data>
+</node>
+<node id="11">
+  <data key="d34">1</data>
+  <data key="d35">44.26193</data>
+  <data key="d36">United States</data>
+  <data key="d37">11</data>
+  <data key="d38">-88.41538</data>
+  <data key="d39">Appleton</data>
+  <data key="d40">11</data>
+  <data key="d41">s12</data>
+  <data key="d42">12</data>
+</node>
+<node id="12">
+  <data key="d34">1</data>
+  <data key="d35">44.02471</data>
+  <data key="d36">United States</data>
+  <data key="d37">12</data>
+  <data key="d38">-88.54261</data>
+  <data key="d39">Oshkosh</data>
+  <data key="d40">12</data>
+  <data key="d41">s13</data>
+  <data key="d42">13</data>
+</node>
+<node id="13">
+  <data key="d34">1</data>
+  <data key="d35">43.775</data>
+  <data key="d36">United States</data>
+  <data key="d37">13</data>
+  <data key="d38">-88.43883</data>
+  <data key="d39">Fon Du Lac</data>
+  <data key="d40">13</data>
+  <data key="d41">s14</data>
+  <data key="d42">14</data>
+</node>
+<node id="14">
+  <data key="d34">1</data>
+  <data key="d35">43.45777</data>
+  <data key="d36">United States</data>
+  <data key="d37">14</data>
+  <data key="d38">-88.83733</data>
+  <data key="d39">Beaver Dam</data>
+  <data key="d40">14</data>
+  <data key="d41">s15</data>
+  <data key="d42">15</data>
+</node>
+<edge source="0" target="3">
+  <data key="d43">e13</data>
+  <data key="d44">0</data>
+  <data key="d45">100</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="0" target="4">
+  <data key="d43">e14</data>
+  <data key="d44">0</data>
+  <data key="d45">20</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="1" target="2">
+  <data key="d43">e12</data>
+  <data key="d44">0</data>
+  <data key="d45">20</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="1" target="4">
+  <data key="d43">e15</data>
+  <data key="d44">0</data>
+  <data key="d45">100</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="2" target="5">
+  <data key="d43">e10</data>
+  <data key="d44">0</data>
+  <data key="d45">100</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="3" target="5">
+  <data key="d43">e11</data>
+  <data key="d44">0</data>
+  <data key="d45">100</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="5" target="14">
+  <data key="d43">e8</data>
+  <data key="d44">0</data>
+  <data key="d45">20</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="5" target="6">
+  <data key="d43">e9</data>
+  <data key="d44">0</data>
+  <data key="d45">100</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="6" target="8">
+  <data key="d43">e2</data>
+  <data key="d44">0</data>
+  <data key="d45">20</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="7" target="8">
+  <data key="d43">e0</data>
+  <data key="d44">0</data>
+  <data key="d45">100</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="7" target="9">
+  <data key="d43">e1</data>
+  <data key="d44">0</data>
+  <data key="d45">50</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="9" target="10">
+  <data key="d43">e3</data>
+  <data key="d44">0</data>
+  <data key="d45">20</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="10" target="11">
+  <data key="d43">e4</data>
+  <data key="d44">0</data>
+  <data key="d45">50</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="11" target="12">
+  <data key="d43">e5</data>
+  <data key="d44">0</data>
+  <data key="d45">20</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="12" target="13">
+  <data key="d43">e6</data>
+  <data key="d44">0</data>
+  <data key="d45">20</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+<edge source="13" target="14">
+  <data key="d43">e7</data>
+  <data key="d44">0</data>
+  <data key="d45">100</data>
+  <data key="d46">2.0</data>
+  <data key="d47">synthetic</data>
+</edge>
+</graph></graphml>

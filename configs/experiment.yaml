@@ -1,0 +1,33 @@
+# Core experimental configuration matching the 8-week GNN-SDN roadmap.
+
+project:
+  name: gnn-sdn-routing
+  raw_graphml_dir: data/raw/graphml
+  cleaned_dir: data/cleaned
+  telemetry_dir: data/telemetry
+  graphs_dir: data/graphs
+  artifacts_dir: artifacts
+
+telemetry:
+  measurement_interval_s: 5
+  prediction_horizon_s: 10
+  stale_telemetry_threshold_s: 15
+
+routing:
+  methods:
+    - dijkstra
+    - capacity_shortest
+    - ecmp
+    - congestion_heuristic
+    - gnn
+    - gnn_reliable
+  hysteresis_threshold: 0.10
+
+evaluation:
+  scenarios:
+    - low
+    - medium
+    - high
+    - bursty
+    - failure
+  seeds: [11, 22, 33, 44, 55]

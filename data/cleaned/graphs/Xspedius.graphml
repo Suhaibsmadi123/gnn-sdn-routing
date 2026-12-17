@@ -1,0 +1,836 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d48" for="edge" attr.name="capacity_source" attr.type="string"/>
+<key id="d47" for="edge" attr.name="delay_ms" attr.type="double"/>
+<key id="d46" for="edge" attr.name="capacity_mbps" attr.type="long"/>
+<key id="d45" for="edge" attr.name="key" attr.type="long"/>
+<key id="d44" for="edge" attr.name="id" attr.type="string"/>
+<key id="d43" for="node" attr.name="dpid" attr.type="long"/>
+<key id="d42" for="node" attr.name="switch_id" attr.type="string"/>
+<key id="d41" for="node" attr.name="original_node_id" attr.type="string"/>
+<key id="d40" for="node" attr.name="label" attr.type="string"/>
+<key id="d39" for="node" attr.name="Longitude" attr.type="double"/>
+<key id="d38" for="node" attr.name="id" attr.type="long"/>
+<key id="d37" for="node" attr.name="type" attr.type="string"/>
+<key id="d36" for="node" attr.name="Country" attr.type="string"/>
+<key id="d35" for="node" attr.name="Latitude" attr.type="double"/>
+<key id="d34" for="node" attr.name="Internal" attr.type="long"/>
+<key id="d33" for="graph" attr.name="capacity_seed" attr.type="long"/>
+<key id="d32" for="graph" attr.name="capacity_profile" attr.type="string"/>
+<key id="d31" for="graph" attr.name="capacity_source" attr.type="string"/>
+<key id="d30" for="graph" attr.name="cleaned" attr.type="boolean"/>
+<key id="d29" for="graph" attr.name="source_file" attr.type="string"/>
+<key id="d28" for="graph" attr.name="topology_id" attr.type="string"/>
+<key id="d27" for="graph" attr.name="Testbed" attr.type="long"/>
+<key id="d26" for="graph" attr.name="LastProcessed" attr.type="string"/>
+<key id="d25" for="graph" attr.name="DateYear" attr.type="string"/>
+<key id="d24" for="graph" attr.name="NetworkDate" attr.type="string"/>
+<key id="d23" for="graph" attr.name="Transit" attr.type="long"/>
+<key id="d22" for="graph" attr.name="Developed" attr.type="long"/>
+<key id="d21" for="graph" attr.name="Creator" attr.type="string"/>
+<key id="d20" for="graph" attr.name="Layer" attr.type="string"/>
+<key id="d19" for="graph" attr.name="LastAccess" attr.type="string"/>
+<key id="d18" for="graph" attr.name="DateMonth" attr.type="string"/>
+<key id="d17" for="graph" attr.name="DateModifier" attr.type="string"/>
+<key id="d16" for="graph" attr.name="SourceGitVersion" attr.type="string"/>
+<key id="d15" for="graph" attr.name="IX" attr.type="long"/>
+<key id="d14" for="graph" attr.name="Customer" attr.type="long"/>
+<key id="d13" for="graph" attr.name="ToolsetVersion" attr.type="string"/>
+<key id="d12" for="graph" attr.name="label" attr.type="string"/>
+<key id="d11" for="graph" attr.name="Commercial" attr.type="long"/>
+<key id="d10" for="graph" attr.name="Backbone" attr.type="long"/>
+<key id="d9" for="graph" attr.name="DateType" attr.type="string"/>
+<key id="d8" for="graph" attr.name="Type" attr.type="string"/>
+<key id="d7" for="graph" attr.name="Version" attr.type="string"/>
+<key id="d6" for="graph" attr.name="Source" attr.type="string"/>
+<key id="d5" for="graph" attr.name="Access" attr.type="long"/>
+<key id="d4" for="graph" attr.name="Provenance" attr.type="string"/>
+<key id="d3" for="graph" attr.name="Network" attr.type="string"/>
+<key id="d2" for="graph" attr.name="GeoExtent" attr.type="string"/>
+<key id="d1" for="graph" attr.name="GeoLocation" attr.type="string"/>
+<key id="d0" for="graph" attr.name="DateObtained" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">15/11/10</data>
+<data key="d1">USA</data>
+<data key="d2">Country</data>
+<data key="d3">Xspedius</data>
+<data key="d4">Secondary</data>
+<data key="d5">1</data>
+<data key="d6">http://www.isp-planet.com/resources/backbones/xspedius.html</data>
+<data key="d7">1.0</data>
+<data key="d8">COM</data>
+<data key="d9">Current</data>
+<data key="d10">1</data>
+<data key="d11">0</data>
+<data key="d12">Xspedius</data>
+<data key="d13">0.3.34dev-20120328</data>
+<data key="d14">1</data>
+<data key="d15">0</data>
+<data key="d16">e278b1b</data>
+<data key="d17">=</data>
+<data key="d18">11</data>
+<data key="d19">15/11/10</data>
+<data key="d20">IP</data>
+<data key="d21">Topology Zoo Toolset</data>
+<data key="d22">1</data>
+<data key="d23">0</data>
+<data key="d24">2010_11</data>
+<data key="d25">2010</data>
+<data key="d26">2011_09_01</data>
+<data key="d27">0</data>
+<data key="d28">Xspedius</data>
+<data key="d29">Xspedius.graphml</data>
+<data key="d30">True</data>
+<data key="d31">synthetic</data>
+<data key="d32">heterogeneous</data>
+<data key="d33">42</data>
+<node id="0">
+  <data key="d34">1</data>
+  <data key="d35">39.29038</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">0</data>
+  <data key="d39">-76.61219</data>
+  <data key="d40">Baltimore</data>
+  <data key="d41">0</data>
+  <data key="d42">s1</data>
+  <data key="d43">1</data>
+</node>
+<node id="1">
+  <data key="d34">1</data>
+  <data key="d35">37.98869</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">1</data>
+  <data key="d39">-84.47772</data>
+  <data key="d40">Lexington</data>
+  <data key="d41">1</data>
+  <data key="d42">s2</data>
+  <data key="d43">2</data>
+</node>
+<node id="2">
+  <data key="d34">1</data>
+  <data key="d35">36.15398</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">2</data>
+  <data key="d39">-95.99278</data>
+  <data key="d40">Tulsa</data>
+  <data key="d41">2</data>
+  <data key="d42">s3</data>
+  <data key="d43">3</data>
+</node>
+<node id="3">
+  <data key="d34">1</data>
+  <data key="d35">39.11417</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">3</data>
+  <data key="d39">-94.62746</data>
+  <data key="d40">Kansas City</data>
+  <data key="d41">3</data>
+  <data key="d42">s4</data>
+  <data key="d43">4</data>
+</node>
+<node id="4">
+  <data key="d34">1</data>
+  <data key="d35">35.14953</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">4</data>
+  <data key="d39">-90.04898</data>
+  <data key="d40">Memphis</data>
+  <data key="d41">4</data>
+  <data key="d42">s5</data>
+  <data key="d43">5</data>
+</node>
+<node id="5">
+  <data key="d34">1</data>
+  <data key="d35">32.29876</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">5</data>
+  <data key="d39">-90.18481</data>
+  <data key="d40">Jackson</data>
+  <data key="d41">5</data>
+  <data key="d42">s6</data>
+  <data key="d43">6</data>
+</node>
+<node id="6">
+  <data key="d34">1</data>
+  <data key="d35">38.25424</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">6</data>
+  <data key="d39">-85.75941</data>
+  <data key="d40">Louisville</data>
+  <data key="d41">6</data>
+  <data key="d42">s7</data>
+  <data key="d43">7</data>
+</node>
+<node id="7">
+  <data key="d34">1</data>
+  <data key="d35">36.16589</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">7</data>
+  <data key="d39">-86.78444</data>
+  <data key="d40">Nashville</data>
+  <data key="d41">7</data>
+  <data key="d42">s8</data>
+  <data key="d43">8</data>
+</node>
+<node id="8">
+  <data key="d34">1</data>
+  <data key="d35">30.21309</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">8</data>
+  <data key="d39">-93.2044</data>
+  <data key="d40">Lake Charles</data>
+  <data key="d41">8</data>
+  <data key="d42">s9</data>
+  <data key="d43">9</data>
+</node>
+<node id="9">
+  <data key="d34">1</data>
+  <data key="d35">30.45075</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">9</data>
+  <data key="d39">-91.15455</data>
+  <data key="d40">Baton Rouge</data>
+  <data key="d41">9</data>
+  <data key="d42">s10</data>
+  <data key="d43">10</data>
+</node>
+<node id="10">
+  <data key="d34">1</data>
+  <data key="d35">30.33218</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">10</data>
+  <data key="d39">-81.65565</data>
+  <data key="d40">Jacksonville</data>
+  <data key="d41">10</data>
+  <data key="d42">s11</data>
+  <data key="d43">11</data>
+</node>
+<node id="11">
+  <data key="d34">1</data>
+  <data key="d35">26.12231</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">11</data>
+  <data key="d39">-80.14338</data>
+  <data key="d40">Fort Lauderdale</data>
+  <data key="d41">11</data>
+  <data key="d42">s12</data>
+  <data key="d43">12</data>
+</node>
+<node id="12">
+  <data key="d34">1</data>
+  <data key="d35">27.94752</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">12</data>
+  <data key="d39">-82.45843</data>
+  <data key="d40">Tampa</data>
+  <data key="d41">12</data>
+  <data key="d42">s13</data>
+  <data key="d43">13</data>
+</node>
+<node id="13">
+  <data key="d34">1</data>
+  <data key="d35">30.26715</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">13</data>
+  <data key="d39">-97.74306</data>
+  <data key="d40">Austin</data>
+  <data key="d41">13</data>
+  <data key="d42">s14</data>
+  <data key="d43">14</data>
+</node>
+<node id="14">
+  <data key="d34">1</data>
+  <data key="d35">39.96118</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">14</data>
+  <data key="d39">-82.99879</data>
+  <data key="d40">Columbus</data>
+  <data key="d41">14</data>
+  <data key="d42">s15</data>
+  <data key="d43">15</data>
+</node>
+<node id="15">
+  <data key="d34">1</data>
+  <data key="d35">36.07264</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">15</data>
+  <data key="d39">-79.79198</data>
+  <data key="d40">Greensboro</data>
+  <data key="d41">15</data>
+  <data key="d42">s16</data>
+  <data key="d43">16</data>
+</node>
+<node id="16">
+  <data key="d34">1</data>
+  <data key="d35">33.52066</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">16</data>
+  <data key="d39">-86.80249</data>
+  <data key="d40">Birmingham</data>
+  <data key="d41">16</data>
+  <data key="d42">s17</data>
+  <data key="d43">17</data>
+</node>
+<node id="17">
+  <data key="d34">1</data>
+  <data key="d35">32.36681</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">17</data>
+  <data key="d39">-86.29997</data>
+  <data key="d40">Montgomery</data>
+  <data key="d41">17</data>
+  <data key="d42">s18</data>
+  <data key="d43">18</data>
+</node>
+<node id="18">
+  <data key="d34">1</data>
+  <data key="d35">29.95465</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">18</data>
+  <data key="d39">-90.07507</data>
+  <data key="d40">New Orleans</data>
+  <data key="d41">18</data>
+  <data key="d42">s19</data>
+  <data key="d43">19</data>
+</node>
+<node id="19">
+  <data key="d34">1</data>
+  <data key="d35">30.69436</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">19</data>
+  <data key="d39">-88.04305</data>
+  <data key="d40">Mobile</data>
+  <data key="d41">19</data>
+  <data key="d42">s20</data>
+  <data key="d43">20</data>
+</node>
+<node id="20">
+  <data key="d34">1</data>
+  <data key="d35">35.22709</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">20</data>
+  <data key="d39">-80.84313</data>
+  <data key="d40">Charlotte</data>
+  <data key="d41">20</data>
+  <data key="d42">s21</data>
+  <data key="d43">21</data>
+</node>
+<node id="21">
+  <data key="d34">1</data>
+  <data key="d35">34.00071</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">21</data>
+  <data key="d39">-81.03481</data>
+  <data key="d40">Columbia</data>
+  <data key="d41">21</data>
+  <data key="d42">s22</data>
+  <data key="d43">22</data>
+</node>
+<node id="22">
+  <data key="d34">1</data>
+  <data key="d35">34.85262</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">22</data>
+  <data key="d39">-82.39401</data>
+  <data key="d40">Greenville</data>
+  <data key="d41">22</data>
+  <data key="d42">s23</data>
+  <data key="d43">23</data>
+</node>
+<node id="23">
+  <data key="d34">1</data>
+  <data key="d35">33.749</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">23</data>
+  <data key="d39">-84.38798</data>
+  <data key="d40">Atlanta</data>
+  <data key="d41">23</data>
+  <data key="d42">s24</data>
+  <data key="d43">24</data>
+</node>
+<node id="24">
+  <data key="d34">1</data>
+  <data key="d35">32.78306</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">24</data>
+  <data key="d39">-96.80667</data>
+  <data key="d40">Dallas</data>
+  <data key="d41">24</data>
+  <data key="d42">s25</data>
+  <data key="d43">25</data>
+</node>
+<node id="25">
+  <data key="d34">1</data>
+  <data key="d35">34.74648</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">25</data>
+  <data key="d39">-92.28959</data>
+  <data key="d40">Little Rock</data>
+  <data key="d41">25</data>
+  <data key="d42">s26</data>
+  <data key="d43">26</data>
+</node>
+<node id="26">
+  <data key="d34">1</data>
+  <data key="d35">36.17497</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">26</data>
+  <data key="d39">-115.13722</data>
+  <data key="d40">Las Vegas</data>
+  <data key="d41">26</data>
+  <data key="d42">s27</data>
+  <data key="d43">27</data>
+</node>
+<node id="27">
+  <data key="d34">1</data>
+  <data key="d35">38.83388</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">27</data>
+  <data key="d39">-104.82136</data>
+  <data key="d40">Colorado Springs</data>
+  <data key="d41">27</data>
+  <data key="d42">s28</data>
+  <data key="d43">28</data>
+</node>
+<node id="28">
+  <data key="d34">1</data>
+  <data key="d35">35.08449</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">28</data>
+  <data key="d39">-106.65114</data>
+  <data key="d40">Albuquerque</data>
+  <data key="d41">28</data>
+  <data key="d42">s29</data>
+  <data key="d43">29</data>
+</node>
+<node id="29">
+  <data key="d34">1</data>
+  <data key="d35">32.22174</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">29</data>
+  <data key="d39">-110.92648</data>
+  <data key="d40">Tucson</data>
+  <data key="d41">29</data>
+  <data key="d42">s30</data>
+  <data key="d43">30</data>
+</node>
+<node id="30">
+  <data key="d34">1</data>
+  <data key="d35">31.75872</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">30</data>
+  <data key="d39">-106.48693</data>
+  <data key="d40">El Paso</data>
+  <data key="d41">30</data>
+  <data key="d42">s31</data>
+  <data key="d43">31</data>
+</node>
+<node id="31">
+  <data key="d34">1</data>
+  <data key="d35">32.72541</data>
+  <data key="d36">United States</data>
+  <data key="d37">Core</data>
+  <data key="d38">31</data>
+  <data key="d39">-97.32085</data>
+  <data key="d40">Fort Worth</data>
+  <data key="d41">31</data>
+  <data key="d42">s32</data>
+  <data key="d43">32</data>
+</node>
+<node id="32">
+  <data key="d34">1</data>
+  <data key="d35">29.42412</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">32</data>
+  <data key="d39">-98.49363</data>
+  <data key="d40">San Antonio</data>
+  <data key="d41">32</data>
+  <data key="d42">s33</data>
+  <data key="d43">33</data>
+</node>
+<node id="33">
+  <data key="d34">1</data>
+  <data key="d35">29.76328</data>
+  <data key="d36">United States</data>
+  <data key="d37">ATM/FR/IP Node</data>
+  <data key="d38">33</data>
+  <data key="d39">-95.36327</data>
+  <data key="d40">Houston</data>
+  <data key="d41">33</data>
+  <data key="d42">s34</data>
+  <data key="d43">34</data>
+</node>
+<edge source="0" target="1">
+  <data key="d44">e21</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="0" target="3">
+  <data key="d44">e20</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="0" target="10">
+  <data key="d44">e25</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="0" target="20">
+  <data key="d44">e24</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="0" target="22">
+  <data key="d44">e23</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="0" target="23">
+  <data key="d44">e22</data>
+  <data key="d45">0</data>
+  <data key="d46">50</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="1" target="6">
+  <data key="d44">e26</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="2" target="3">
+  <data key="d44">e19</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="2" target="31">
+  <data key="d44">e10</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="3" target="27">
+  <data key="d44">e3</data>
+  <data key="d45">0</data>
+  <data key="d46">50</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="4" target="8">
+  <data key="d44">e32</data>
+  <data key="d45">0</data>
+  <data key="d46">50</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="4" target="7">
+  <data key="d44">e29</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="5" target="24">
+  <data key="d44">e16</data>
+  <data key="d45">0</data>
+  <data key="d46">50</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="5" target="25">
+  <data key="d44">e18</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="5" target="18">
+  <data key="d44">e33</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="6" target="21">
+  <data key="d44">e27</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="6" target="15">
+  <data key="d44">e28</data>
+  <data key="d45">0</data>
+  <data key="d46">50</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="7" target="23">
+  <data key="d44">e30</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="7" target="15">
+  <data key="d44">e31</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="8" target="33">
+  <data key="d44">e15</data>
+  <data key="d45">0</data>
+  <data key="d46">50</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="8" target="18">
+  <data key="d44">e34</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="9" target="18">
+  <data key="d44">e35</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="10" target="11">
+  <data key="d44">e47</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="10" target="14">
+  <data key="d44">e46</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="11" target="12">
+  <data key="d44">e48</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="12" target="23">
+  <data key="d44">e42</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="13" target="24">
+  <data key="d44">e17</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="13" target="32">
+  <data key="d44">e12</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="14" target="19">
+  <data key="d44">e36</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="14" target="23">
+  <data key="d44">e43</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="16" target="17">
+  <data key="d44">e40</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="16" target="18">
+  <data key="d44">e38</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="16" target="23">
+  <data key="d44">e41</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="17" target="19">
+  <data key="d44">e37</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="17" target="23">
+  <data key="d44">e39</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="20" target="21">
+  <data key="d44">e45</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="21" target="22">
+  <data key="d44">e44</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="23" target="31">
+  <data key="d44">e8</data>
+  <data key="d45">0</data>
+  <data key="d46">50</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="24" target="33">
+  <data key="d44">e14</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="24" target="31">
+  <data key="d44">e9</data>
+  <data key="d45">0</data>
+  <data key="d46">50</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="25" target="31">
+  <data key="d44">e11</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="26" target="27">
+  <data key="d44">e0</data>
+  <data key="d45">0</data>
+  <data key="d46">100</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="26" target="29">
+  <data key="d44">e1</data>
+  <data key="d45">0</data>
+  <data key="d46">50</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="27" target="28">
+  <data key="d44">e2</data>
+  <data key="d45">0</data>
+  <data key="d46">50</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="28" target="30">
+  <data key="d44">e4</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="29" target="30">
+  <data key="d44">e5</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="30" target="32">
+  <data key="d44">e7</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="30" target="31">
+  <data key="d44">e6</data>
+  <data key="d45">0</data>
+  <data key="d46">50</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+<edge source="32" target="33">
+  <data key="d44">e13</data>
+  <data key="d45">0</data>
+  <data key="d46">20</data>
+  <data key="d47">2.0</data>
+  <data key="d48">synthetic</data>
+</edge>
+</graph></graphml>

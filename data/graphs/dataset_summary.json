@@ -1,0 +1,52 @@
+{
+  "train": {
+    "num_graphs": 3808,
+    "num_directed_edges": 206720,
+    "num_topologies": 14,
+    "topologies": [
+      "Aarnet",
+      "Abilene",
+      "Ans",
+      "Bics",
+      "Claranet",
+      "Compuserve",
+      "Fatman",
+      "Geant2012",
+      "Ibm",
+      "Janetbackbone",
+      "Navigata",
+      "Nsfnet",
+      "Peer1",
+      "Rediris"
+    ],
+    "target_mean": 0.3842,
+    "target_std": 0.9625,
+    "target_max": 14.6085
+  },
+  "validation": {
+    "num_graphs": 816,
+    "num_directed_edges": 43520,
+    "num_topologies": 3,
+    "topologies": [
+      "Canerie",
+      "Hibernia",
+      "Sprint"
+    ],
+    "target_mean": 0.4983,
+    "target_std": 1.096,
+    "target_max": 12.561
+  },
+  "test": {
+    "num_graphs": 816,
+    "num_directed_edges": 50048,
+    "num_topologies": 3,
+    "topologies": [
+      "Arnes",
+      "Gridnet",
+      "Oxford"
+    ],
+    "target_mean": 0.3706,
+    "target_std": 1.004,
+    "target_max": 17.034
+  }
+}

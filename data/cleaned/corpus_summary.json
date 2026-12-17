@@ -1,0 +1,16 @@
+{
+  "total_graphml_files": 276,
+  "validated_topologies": 276,
+  "failed_topologies": [],
+  "multigraph_count": 96,
+  "disconnected_raw_count": 23,
+  "self_loop_topology_count": 1,
+  "all_cleaned_connected": true,
+  "size_buckets": {
+    "small_le_20_nodes": 83,
+    "medium_21_to_45_nodes": 119,
+    "large_gt_45_nodes": 74
+  },
+  "capacity_profile": "heterogeneous",
+  "capacity_seed": 42
+}

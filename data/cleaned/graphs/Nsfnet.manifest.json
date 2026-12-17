@@ -1,0 +1,227 @@
+{
+  "cleaning_report": {
+    "topology_id": "Nsfnet",
+    "source_file": "Nsfnet.graphml",
+    "raw_nodes": 13,
+    "raw_edges": 15,
+    "is_multigraph": false,
+    "is_directed": false,
+    "parallel_edges_collapsed": 0,
+    "self_loops_removed": 0,
+    "raw_components": 1,
+    "disconnected_nodes_removed": [],
+    "disconnected_edges_removed": 0,
+    "cleaned_nodes": 13,
+    "cleaned_edges": 15,
+    "node_to_switch": {
+      "0": {
+        "switch_id": "s1",
+        "dpid": 1,
+        "label": "SEQSUINET, Rice University, Houston"
+      },
+      "1": {
+        "switch_id": "s2",
+        "dpid": 2,
+        "label": "Jon Von Neumann Center, Princeton, NJ"
+      },
+      "2": {
+        "switch_id": "s3",
+        "dpid": 3,
+        "label": "SURANET, Georgia Tech, Atlanta"
+      },
+      "3": {
+        "switch_id": "s4",
+        "dpid": 4,
+        "label": "Pittsburgh Supercomputer Center"
+      },
+      "4": {
+        "switch_id": "s5",
+        "dpid": 5,
+        "label": "Cornell Theory Center, Ithaca NY"
+      },
+      "5": {
+        "switch_id": "s6",
+        "dpid": 6,
+        "label": "NorthWestNet, Seattle"
+      },
+      "6": {
+        "switch_id": "s7",
+        "dpid": 7,
+        "label": "BARRnet, Palo Alto"
+      },
+      "7": {
+        "switch_id": "s8",
+        "dpid": 8,
+        "label": "San Diego Supercomputer Center"
+      },
+      "8": {
+        "switch_id": "s9",
+        "dpid": 9,
+        "label": "Westnet, Salt Lake City"
+      },
+      "9": {
+        "switch_id": "s10",
+        "dpid": 10,
+        "label": "NCAR, Boulder"
+      },
+      "10": {
+        "switch_id": "s11",
+        "dpid": 11,
+        "label": "MIDnet, Lincoln, NE"
+      },
+      "11": {
+        "switch_id": "s12",
+        "dpid": 12,
+        "label": "NCSA, University of Illinois, Champaign"
+      },
+      "12": {
+        "switch_id": "s13",
+        "dpid": 13,
+        "label": "Merit Univ of Michigan, Ann Arbor"
+      }
+    },
+    "notes": []
+  },
+  "capacity_metadata": {
+    "capacity_source": "synthetic",
+    "capacity_profile": "heterogeneous",
+    "capacity_seed": 42
+  },
+  "edges": [
+    {
+      "u": "0",
+      "v": "11",
+      "u_switch": "s1",
+      "v_switch": "s12",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "0",
+      "v": "2",
+      "u_switch": "s1",
+      "v_switch": "s3",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "0",
+      "v": "7",
+      "u_switch": "s1",
+      "v_switch": "s8",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "1",
+      "v": "2",
+      "u_switch": "s2",
+      "v_switch": "s3",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "1",
+      "v": "4",
+      "u_switch": "s2",
+      "v_switch": "s5",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "10",
+      "v": "11",
+      "u_switch": "s11",
+      "v_switch": "s12",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "11",
+      "v": "12",
+      "u_switch": "s12",
+      "v_switch": "s13",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "9",
+      "v": "11",
+      "u_switch": "s10",
+      "v_switch": "s12",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "3",
+      "v": "12",
+      "u_switch": "s4",
+      "v_switch": "s13",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "12",
+      "u_switch": "s5",
+      "v_switch": "s13",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "6",
+      "v": "12",
+      "u_switch": "s7",
+      "v_switch": "s13",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "5",
+      "v": "6",
+      "u_switch": "s6",
+      "v_switch": "s7",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "5",
+      "v": "9",
+      "u_switch": "s6",
+      "v_switch": "s10",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "6",
+      "v": "7",
+      "u_switch": "s7",
+      "v_switch": "s8",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "8",
+      "v": "9",
+      "u_switch": "s9",
+      "v_switch": "s10",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    }
+  ]
+}

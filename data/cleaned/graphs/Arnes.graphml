@@ -1,0 +1,947 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d51" for="edge" attr.name="capacity_source" attr.type="string"/>
+<key id="d50" for="edge" attr.name="delay_ms" attr.type="double"/>
+<key id="d49" for="edge" attr.name="capacity_mbps" attr.type="long"/>
+<key id="d48" for="edge" attr.name="key" attr.type="long"/>
+<key id="d47" for="edge" attr.name="LinkSpeedRaw" attr.type="double"/>
+<key id="d46" for="edge" attr.name="LinkSpeedUnits" attr.type="string"/>
+<key id="d45" for="edge" attr.name="LinkLabel" attr.type="string"/>
+<key id="d44" for="edge" attr.name="LinkSpeed" attr.type="string"/>
+<key id="d43" for="node" attr.name="dpid" attr.type="long"/>
+<key id="d42" for="node" attr.name="switch_id" attr.type="string"/>
+<key id="d41" for="node" attr.name="original_node_id" attr.type="string"/>
+<key id="d40" for="node" attr.name="label" attr.type="string"/>
+<key id="d39" for="node" attr.name="Longitude" attr.type="double"/>
+<key id="d38" for="node" attr.name="id" attr.type="long"/>
+<key id="d37" for="node" attr.name="type" attr.type="string"/>
+<key id="d36" for="node" attr.name="Country" attr.type="string"/>
+<key id="d35" for="node" attr.name="Latitude" attr.type="double"/>
+<key id="d34" for="node" attr.name="Internal" attr.type="long"/>
+<key id="d33" for="graph" attr.name="capacity_seed" attr.type="long"/>
+<key id="d32" for="graph" attr.name="capacity_profile" attr.type="string"/>
+<key id="d31" for="graph" attr.name="capacity_source" attr.type="string"/>
+<key id="d30" for="graph" attr.name="cleaned" attr.type="boolean"/>
+<key id="d29" for="graph" attr.name="source_file" attr.type="string"/>
+<key id="d28" for="graph" attr.name="topology_id" attr.type="string"/>
+<key id="d27" for="graph" attr.name="Testbed" attr.type="long"/>
+<key id="d26" for="graph" attr.name="LastProcessed" attr.type="string"/>
+<key id="d25" for="graph" attr.name="DateYear" attr.type="string"/>
+<key id="d24" for="graph" attr.name="NetworkDate" attr.type="string"/>
+<key id="d23" for="graph" attr.name="Transit" attr.type="long"/>
+<key id="d22" for="graph" attr.name="Developed" attr.type="long"/>
+<key id="d21" for="graph" attr.name="Creator" attr.type="string"/>
+<key id="d20" for="graph" attr.name="Layer" attr.type="string"/>
+<key id="d19" for="graph" attr.name="LastAccess" attr.type="string"/>
+<key id="d18" for="graph" attr.name="DateMonth" attr.type="string"/>
+<key id="d17" for="graph" attr.name="DateModifier" attr.type="string"/>
+<key id="d16" for="graph" attr.name="SourceGitVersion" attr.type="string"/>
+<key id="d15" for="graph" attr.name="IX" attr.type="long"/>
+<key id="d14" for="graph" attr.name="Customer" attr.type="long"/>
+<key id="d13" for="graph" attr.name="ToolsetVersion" attr.type="string"/>
+<key id="d12" for="graph" attr.name="label" attr.type="string"/>
+<key id="d11" for="graph" attr.name="Commercial" attr.type="long"/>
+<key id="d10" for="graph" attr.name="Backbone" attr.type="long"/>
+<key id="d9" for="graph" attr.name="Type" attr.type="string"/>
+<key id="d8" for="graph" attr.name="DateType" attr.type="string"/>
+<key id="d7" for="graph" attr.name="Version" attr.type="string"/>
+<key id="d6" for="graph" attr.name="Source" attr.type="string"/>
+<key id="d5" for="graph" attr.name="Access" attr.type="long"/>
+<key id="d4" for="graph" attr.name="Provenance" attr.type="string"/>
+<key id="d3" for="graph" attr.name="Network" attr.type="string"/>
+<key id="d2" for="graph" attr.name="GeoExtent" attr.type="string"/>
+<key id="d1" for="graph" attr.name="GeoLocation" attr.type="string"/>
+<key id="d0" for="graph" attr.name="DateObtained" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">19/10/10</data>
+<data key="d1">Slovenia</data>
+<data key="d2">Country</data>
+<data key="d3">ARNES</data>
+<data key="d4">Primary</data>
+<data key="d5">0</data>
+<data key="d6">http://www.arnes.si/infrastruktura.html</data>
+<data key="d7">1.0</data>
+<data key="d8">Dynamic</data>
+<data key="d9">REN</data>
+<data key="d10">1</data>
+<data key="d11">0</data>
+<data key="d12">Arnes</data>
+<data key="d13">0.3.34dev-20120328</data>
+<data key="d14">1</data>
+<data key="d15">0</data>
+<data key="d16">e278b1b</data>
+<data key="d17">=</data>
+<data key="d18">10</data>
+<data key="d19">19/10/10</data>
+<data key="d20">IP</data>
+<data key="d21">Topology Zoo Toolset</data>
+<data key="d22">1</data>
+<data key="d23">0</data>
+<data key="d24">2010_10</data>
+<data key="d25">2010</data>
+<data key="d26">2011_09_01</data>
+<data key="d27">0</data>
+<data key="d28">Arnes</data>
+<data key="d29">Arnes.graphml</data>
+<data key="d30">True</data>
+<data key="d31">synthetic</data>
+<data key="d32">heterogeneous</data>
+<data key="d33">42</data>
+<node id="0">
+  <data key="d34">1</data>
+  <data key="d35">46.155</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">0</data>
+  <data key="d39">15.05333</data>
+  <data key="d40">Trbovlje</data>
+  <data key="d41">0</data>
+  <data key="d42">s1</data>
+  <data key="d43">1</data>
+</node>
+<node id="1">
+  <data key="d34">1</data>
+  <data key="d35">45.95915</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">1</data>
+  <data key="d39">15.49167</data>
+  <data key="d40">Krsko</data>
+  <data key="d41">1</data>
+  <data key="d42">s2</data>
+  <data key="d43">2</data>
+</node>
+<node id="2">
+  <data key="d34">1</data>
+  <data key="d35">46.23092</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">2</data>
+  <data key="d39">15.26044</data>
+  <data key="d40">Celje</data>
+  <data key="d41">2</data>
+  <data key="d42">s3</data>
+  <data key="d43">3</data>
+</node>
+<node id="3">
+  <data key="d34">1</data>
+  <data key="d35">46.15463</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">3</data>
+  <data key="d39">15.23555</data>
+  <data key="d40">Lasko</data>
+  <data key="d41">3</data>
+  <data key="d42">s4</data>
+  <data key="d43">4</data>
+</node>
+<node id="4">
+  <data key="d34">1</data>
+  <data key="d35">46.23887</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">4</data>
+  <data key="d39">14.35561</data>
+  <data key="d40">Kranj</data>
+  <data key="d41">4</data>
+  <data key="d42">s5</data>
+  <data key="d43">5</data>
+</node>
+<node id="5">
+  <data key="d34">1</data>
+  <data key="d35">46.36917</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">5</data>
+  <data key="d39">14.11361</data>
+  <data key="d40">Bled</data>
+  <data key="d41">5</data>
+  <data key="d42">s6</data>
+  <data key="d43">6</data>
+</node>
+<node id="6">
+  <data key="d34">1</data>
+  <data key="d35">45.80397</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">6</data>
+  <data key="d39">15.16886</data>
+  <data key="d40">Novo Mesto</data>
+  <data key="d41">6</data>
+  <data key="d42">s7</data>
+  <data key="d43">7</data>
+</node>
+<node id="7">
+  <data key="d34">1</data>
+  <data key="d35">46.05108</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Large Node</data>
+  <data key="d38">7</data>
+  <data key="d39">14.50513</data>
+  <data key="d40">Ljubljana</data>
+  <data key="d41">7</data>
+  <data key="d42">s8</data>
+  <data key="d43">8</data>
+</node>
+<node id="8">
+  <data key="d34">1</data>
+  <data key="d35">46.18304</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">8</data>
+  <data key="d39">13.73321</data>
+  <data key="d40">Tolmin</data>
+  <data key="d41">8</data>
+  <data key="d42">s9</data>
+  <data key="d43">9</data>
+</node>
+<node id="9">
+  <data key="d34">1</data>
+  <data key="d35">45.95604</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">9</data>
+  <data key="d39">13.64837</data>
+  <data key="d40">Nova Gorica</data>
+  <data key="d41">9</data>
+  <data key="d42">s10</data>
+  <data key="d43">10</data>
+</node>
+<node id="10">
+  <data key="d34">1</data>
+  <data key="d35">45.51429</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">10</data>
+  <data key="d39">13.59206</data>
+  <data key="d40">Portoroz</data>
+  <data key="d41">10</data>
+  <data key="d42">s11</data>
+  <data key="d43">11</data>
+</node>
+<node id="11">
+  <data key="d34">1</data>
+  <data key="d35">46.67333</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">11</data>
+  <data key="d39">15.99222</data>
+  <data key="d40">Gornja Radgona</data>
+  <data key="d41">11</data>
+  <data key="d42">s12</data>
+  <data key="d43">12</data>
+</node>
+<node id="12">
+  <data key="d34">1</data>
+  <data key="d35">46.64201</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">12</data>
+  <data key="d39">16.03781</data>
+  <data key="d40">Radenci</data>
+  <data key="d41">12</data>
+  <data key="d42">s13</data>
+  <data key="d43">13</data>
+</node>
+<node id="13">
+  <data key="d34">1</data>
+  <data key="d35">46.2375</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">13</data>
+  <data key="d39">15.63972</data>
+  <data key="d40">Rogasja Slatina</data>
+  <data key="d41">13</data>
+  <data key="d42">s14</data>
+  <data key="d43">14</data>
+</node>
+<node id="14">
+  <data key="d34">1</data>
+  <data key="d35">45.72111</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">14</data>
+  <data key="d39">14.04111</data>
+  <data key="d40">Senozece</data>
+  <data key="d41">14</data>
+  <data key="d42">s15</data>
+  <data key="d43">15</data>
+</node>
+<node id="15">
+  <data key="d34">1</data>
+  <data key="d35">46.43056</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">15</data>
+  <data key="d39">14.06694</data>
+  <data key="d40">Jesenice</data>
+  <data key="d41">15</data>
+  <data key="d42">s16</data>
+  <data key="d43">16</data>
+</node>
+<node id="16">
+  <data key="d34">1</data>
+  <data key="d35">45.70924</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">16</data>
+  <data key="d39">13.87333</data>
+  <data key="d40">Sezana</data>
+  <data key="d41">16</data>
+  <data key="d42">s17</data>
+  <data key="d43">17</data>
+</node>
+<node id="17">
+  <data key="d34">1</data>
+  <data key="d35">45.68472</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">17</data>
+  <data key="d39">13.97028</data>
+  <data key="d40">Divaca</data>
+  <data key="d41">17</data>
+  <data key="d42">s18</data>
+  <data key="d43">18</data>
+</node>
+<node id="18">
+  <data key="d34">1</data>
+  <data key="d35">45.77694</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">18</data>
+  <data key="d39">14.21667</data>
+  <data key="d40">Postojna</data>
+  <data key="d41">18</data>
+  <data key="d42">s19</data>
+  <data key="d43">19</data>
+</node>
+<node id="19">
+  <data key="d34">1</data>
+  <data key="d35">45.88601</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">19</data>
+  <data key="d39">13.90946</data>
+  <data key="d40">Ajdovscina</data>
+  <data key="d41">19</data>
+  <data key="d42">s20</data>
+  <data key="d43">20</data>
+</node>
+<node id="20">
+  <data key="d34">1</data>
+  <data key="d35">45.64333</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">20</data>
+  <data key="d39">14.86333</data>
+  <data key="d40">Kovevje</data>
+  <data key="d41">20</data>
+  <data key="d42">s21</data>
+  <data key="d43">21</data>
+</node>
+<node id="21">
+  <data key="d34">1</data>
+  <data key="d35">46.22587</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">21</data>
+  <data key="d39">14.61207</data>
+  <data key="d40">Kamnik</data>
+  <data key="d41">21</data>
+  <data key="d42">s22</data>
+  <data key="d43">22</data>
+</node>
+<node id="22">
+  <data key="d34">1</data>
+  <data key="d35">45.53694</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">22</data>
+  <data key="d39">13.66194</data>
+  <data key="d40">Izola</data>
+  <data key="d41">22</data>
+  <data key="d42">s23</data>
+  <data key="d43">23</data>
+</node>
+<node id="23">
+  <data key="d34">1</data>
+  <data key="d35">45.54694</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">23</data>
+  <data key="d39">13.72944</data>
+  <data key="d40">Koper</data>
+  <data key="d41">23</data>
+  <data key="d42">s24</data>
+  <data key="d43">24</data>
+</node>
+<node id="24">
+  <data key="d34">1</data>
+  <data key="d35">46.51028</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">24</data>
+  <data key="d39">15.08056</data>
+  <data key="d40">Slovenj Gradec</data>
+  <data key="d41">24</data>
+  <data key="d42">s25</data>
+  <data key="d43">25</data>
+</node>
+<node id="25">
+  <data key="d34">1</data>
+  <data key="d35">46.35917</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">25</data>
+  <data key="d39">15.11028</data>
+  <data key="d40">Velenje</data>
+  <data key="d41">25</data>
+  <data key="d42">s26</data>
+  <data key="d43">26</data>
+</node>
+<node id="26">
+  <data key="d34">1</data>
+  <data key="d35">46.6625</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">26</data>
+  <data key="d39">16.16639</data>
+  <data key="d40">Murska Sobota</data>
+  <data key="d41">26</data>
+  <data key="d42">s27</data>
+  <data key="d43">27</data>
+</node>
+<node id="27">
+  <data key="d34">1</data>
+  <data key="d35">46.52083</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">27</data>
+  <data key="d39">16.1975</data>
+  <data key="d40">Ljutomer</data>
+  <data key="d41">27</data>
+  <data key="d42">s28</data>
+  <data key="d43">28</data>
+</node>
+<node id="28">
+  <data key="d34">1</data>
+  <data key="d35">46.41139</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">28</data>
+  <data key="d39">16.15444</data>
+  <data key="d40">Ormoz</data>
+  <data key="d41">28</data>
+  <data key="d42">s29</data>
+  <data key="d43">29</data>
+</node>
+<node id="29">
+  <data key="d34">1</data>
+  <data key="d35">46.42005</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">29</data>
+  <data key="d39">15.87018</data>
+  <data key="d40">Ptuj</data>
+  <data key="d41">29</data>
+  <data key="d42">s30</data>
+  <data key="d43">30</data>
+</node>
+<node id="30">
+  <data key="d34">1</data>
+  <data key="d35">46.55472</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Large Node</data>
+  <data key="d38">30</data>
+  <data key="d39">15.64667</data>
+  <data key="d40">Maribor</data>
+  <data key="d41">30</data>
+  <data key="d42">s31</data>
+  <data key="d43">31</data>
+</node>
+<node id="31">
+  <data key="d34">1</data>
+  <data key="d35">46.39278</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">31</data>
+  <data key="d39">15.57444</data>
+  <data key="d40">Slovenska Bistrica</data>
+  <data key="d41">31</data>
+  <data key="d42">s32</data>
+  <data key="d43">32</data>
+</node>
+<node id="32">
+  <data key="d34">1</data>
+  <data key="d35">46.58806</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">32</data>
+  <data key="d39">15.01917</data>
+  <data key="d40">Dravograd</data>
+  <data key="d41">32</data>
+  <data key="d42">s33</data>
+  <data key="d43">33</data>
+</node>
+<node id="33">
+  <data key="d34">1</data>
+  <data key="d35">46.54306</data>
+  <data key="d36">Slovenia</data>
+  <data key="d37">Small Node</data>
+  <data key="d38">33</data>
+  <data key="d39">14.96917</data>
+  <data key="d40">Ravne na Koroskem</data>
+  <data key="d41">33</data>
+  <data key="d42">s34</data>
+  <data key="d43">34</data>
+</node>
+<edge source="0" target="3">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="0" target="7">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="1" target="13">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="1" target="6">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="2" target="25">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="2" target="3">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="2" target="21">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="2" target="31">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="3" target="30">
+  <data key="d44">3</data>
+  <data key="d45">3 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">3000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="3" target="7">
+  <data key="d44">3</data>
+  <data key="d45">3 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">3000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="4" target="15">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="4" target="23">
+  <data key="d44">10</data>
+  <data key="d45">10 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">10000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="4" target="5">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="4" target="7">
+  <data key="d44">10</data>
+  <data key="d45">10 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">10000000000.0</data>
+  <data key="d48">1</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="5" target="8">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="6" target="20">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="7" target="9">
+  <data key="d45">10 GB/s - redundantno</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="7" target="18">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="7" target="20">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="7" target="21">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="7" target="23">
+  <data key="d45">10 GB/s - redundantno</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="7" target="30">
+  <data key="d45">10 GB/s - redundantno</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="8" target="9">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="9" target="19">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="10" target="17">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="10" target="22">
+  <data key="d44">10</data>
+  <data key="d45">10 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">10000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="11" target="12">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="11" target="30">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="12" target="26">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="13" target="29">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="14" target="16">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="14" target="17">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="14" target="18">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="17" target="19">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="17" target="23">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="22" target="23">
+  <data key="d44">10</data>
+  <data key="d45">10 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">10000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="24" target="32">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="24" target="25">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="25" target="32">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="26" target="27">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="27" target="28">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="28" target="29">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="29" target="30">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="30" target="32">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="30" target="31">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="32" target="33">
+  <data key="d44">1</data>
+  <data key="d45">1 GB/s</data>
+  <data key="d46">G</data>
+  <data key="d47">1000000000.0</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+</graph></graphml>

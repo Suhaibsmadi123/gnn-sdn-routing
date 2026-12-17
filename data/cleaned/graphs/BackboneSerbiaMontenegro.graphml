@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d41" for="edge" attr.name="capacity_source" attr.type="string"/>
+<key id="d40" for="edge" attr.name="delay_ms" attr.type="double"/>
+<key id="d39" for="edge" attr.name="capacity_mbps" attr.type="long"/>
+<key id="d38" for="edge" attr.name="key" attr.type="long"/>
+<key id="d37" for="edge" attr.name="LinkLabel" attr.type="string"/>
+<key id="d36" for="node" attr.name="dpid" attr.type="long"/>
+<key id="d35" for="node" attr.name="switch_id" attr.type="string"/>
+<key id="d34" for="node" attr.name="original_node_id" attr.type="string"/>
+<key id="d33" for="node" attr.name="label" attr.type="string"/>
+<key id="d32" for="node" attr.name="Longitude" attr.type="double"/>
+<key id="d31" for="node" attr.name="id" attr.type="long"/>
+<key id="d30" for="node" attr.name="type" attr.type="string"/>
+<key id="d29" for="node" attr.name="Country" attr.type="string"/>
+<key id="d28" for="node" attr.name="Latitude" attr.type="double"/>
+<key id="d27" for="graph" attr.name="capacity_seed" attr.type="long"/>
+<key id="d26" for="graph" attr.name="capacity_profile" attr.type="string"/>
+<key id="d25" for="graph" attr.name="capacity_source" attr.type="string"/>
+<key id="d24" for="graph" attr.name="cleaned" attr.type="boolean"/>
+<key id="d23" for="graph" attr.name="source_file" attr.type="string"/>
+<key id="d22" for="graph" attr.name="topology_id" attr.type="string"/>
+<key id="d21" for="graph" attr.name="SvnVersion" attr.type="long"/>
+<key id="d20" for="graph" attr.name="Testbed" attr.type="long"/>
+<key id="d19" for="graph" attr.name="NetworkDate" attr.type="string"/>
+<key id="d18" for="graph" attr.name="Transit" attr.type="long"/>
+<key id="d17" for="graph" attr.name="Developed" attr.type="string"/>
+<key id="d16" for="graph" attr.name="Creator" attr.type="string"/>
+<key id="d15" for="graph" attr.name="Classification" attr.type="string"/>
+<key id="d14" for="graph" attr.name="Layer" attr.type="string"/>
+<key id="d13" for="graph" attr.name="LastAccess" attr.type="string"/>
+<key id="d12" for="graph" attr.name="Customer" attr.type="long"/>
+<key id="d11" for="graph" attr.name="label" attr.type="string"/>
+<key id="d10" for="graph" attr.name="Commercial" attr.type="long"/>
+<key id="d9" for="graph" attr.name="Backbone" attr.type="long"/>
+<key id="d8" for="graph" attr.name="Type" attr.type="string"/>
+<key id="d7" for="graph" attr.name="Version" attr.type="string"/>
+<key id="d6" for="graph" attr.name="Source" attr.type="string"/>
+<key id="d5" for="graph" attr.name="Access" attr.type="long"/>
+<key id="d4" for="graph" attr.name="Provenance" attr.type="string"/>
+<key id="d3" for="graph" attr.name="Network" attr.type="string"/>
+<key id="d2" for="graph" attr.name="GeoExtent" attr.type="string"/>
+<key id="d1" for="graph" attr.name="GeoLocation" attr.type="string"/>
+<key id="d0" for="graph" attr.name="DateObtained" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">2/01/11</data>
+<data key="d1">Serbia, Montenegro</data>
+<data key="d2">Country+</data>
+<data key="d3">TelecomSerbia</data>
+<data key="d4">Unknown</data>
+<data key="d5">0</data>
+<data key="d6">http://chaisuk.wordpress.com/2008/09/21/internet-technology-nonviolent-struggle-serbia3/</data>
+<data key="d7">1.0</data>
+<data key="d8">COM</data>
+<data key="d9">0</data>
+<data key="d10">0</data>
+<data key="d11">backbone_serbia_montenegro</data>
+<data key="d12">0</data>
+<data key="d13">2/01/11</data>
+<data key="d14">IP</data>
+<data key="d15"></data>
+<data key="d16">Topology Zoo Toolset</data>
+<data key="d17"></data>
+<data key="d18">0</data>
+<data key="d19">2005</data>
+<data key="d20">0</data>
+<data key="d21">8123</data>
+<data key="d22">BackboneSerbiaMontenegro</data>
+<data key="d23">BackboneSerbiaMontenegro.graphml</data>
+<data key="d24">True</data>
+<data key="d25">synthetic</data>
+<data key="d26">heterogeneous</data>
+<data key="d27">42</data>
+<node id="0">
+  <data key="d28">45.25167</data>
+  <data key="d29">Serbia</data>
+  <data key="d30">GSR12410</data>
+  <data key="d31">0</data>
+  <data key="d32">19.83694</data>
+  <data key="d33">Novi Sad</data>
+  <data key="d34">0</data>
+  <data key="d35">s1</data>
+  <data key="d36">1</data>
+</node>
+<node id="1">
+  <data key="d28">44.80401</data>
+  <data key="d29">Serbia</data>
+  <data key="d30">GSR12410</data>
+  <data key="d31">1</data>
+  <data key="d32">20.46513</data>
+  <data key="d33">Belgrade</data>
+  <data key="d34">1</data>
+  <data key="d35">s2</data>
+  <data key="d36">2</data>
+</node>
+<node id="2">
+  <data key="d28">44.01667</data>
+  <data key="d29">Serbia</data>
+  <data key="d30">GSR12410</data>
+  <data key="d31">2</data>
+  <data key="d32">20.91667</data>
+  <data key="d33">Kragujevac</data>
+  <data key="d34">2</data>
+  <data key="d35">s3</data>
+  <data key="d36">3</data>
+</node>
+<node id="3">
+  <data key="d28">43.32472</data>
+  <data key="d29">Serbia</data>
+  <data key="d30">GSR12410</data>
+  <data key="d31">3</data>
+  <data key="d32">21.90333</data>
+  <data key="d33">Nis</data>
+  <data key="d34">3</data>
+  <data key="d35">s4</data>
+  <data key="d36">4</data>
+</node>
+<node id="4">
+  <data key="d28">43.58</data>
+  <data key="d29">Serbia</data>
+  <data key="d30">GSR12410</data>
+  <data key="d31">4</data>
+  <data key="d32">21.33389</data>
+  <data key="d33">Krusevac</data>
+  <data key="d34">4</data>
+  <data key="d35">s5</data>
+  <data key="d36">5</data>
+</node>
+<node id="5">
+  <data key="d28">42.44111</data>
+  <data key="d29">Montenegro</data>
+  <data key="d30">GSR12410</data>
+  <data key="d31">5</data>
+  <data key="d32">19.26361</data>
+  <data key="d33">Podgorica</data>
+  <data key="d34">5</data>
+  <data key="d35">s6</data>
+  <data key="d36">6</data>
+</node>
+<edge source="0" target="1">
+  <data key="d37">DTP-Ring 2.5 Gbit/s</data>
+  <data key="d38">0</data>
+  <data key="d39">100</data>
+  <data key="d40">2.0</data>
+  <data key="d41">synthetic</data>
+</edge>
+<edge source="0" target="5">
+  <data key="d37">DTP-Ring 2.5 Gbit/s</data>
+  <data key="d38">0</data>
+  <data key="d39">20</data>
+  <data key="d40">2.0</data>
+  <data key="d41">synthetic</data>
+</edge>
+<edge source="1" target="2">
+  <data key="d37">DTP-Ring 2.5 Gbit/s</data>
+  <data key="d38">0</data>
+  <data key="d39">20</data>
+  <data key="d40">2.0</data>
+  <data key="d41">synthetic</data>
+</edge>
+<edge source="2" target="3">
+  <data key="d37">DTP-Ring 2.5 Gbit/s</data>
+  <data key="d38">0</data>
+  <data key="d39">100</data>
+  <data key="d40">2.0</data>
+  <data key="d41">synthetic</data>
+</edge>
+<edge source="3" target="4">
+  <data key="d37">DTP-Ring 2.5 Gbit/s</data>
+  <data key="d38">0</data>
+  <data key="d39">50</data>
+  <data key="d40">2.0</data>
+  <data key="d41">synthetic</data>
+</edge>
+<edge source="4" target="5">
+  <data key="d37">DTP-Ring 2.5 Gbit/s</data>
+  <data key="d38">0</data>
+  <data key="d39">20</data>
+  <data key="d40">2.0</data>
+  <data key="d41">synthetic</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,200 @@
+{
+  "cleaning_report": {
+    "topology_id": "Cesnet1999",
+    "source_file": "Cesnet1999.graphml",
+    "raw_nodes": 13,
+    "raw_edges": 12,
+    "is_multigraph": false,
+    "is_directed": false,
+    "parallel_edges_collapsed": 0,
+    "self_loops_removed": 0,
+    "raw_components": 1,
+    "disconnected_nodes_removed": [],
+    "disconnected_edges_removed": 0,
+    "cleaned_nodes": 13,
+    "cleaned_edges": 12,
+    "node_to_switch": {
+      "0": {
+        "switch_id": "s1",
+        "dpid": 1,
+        "label": "TEN-155"
+      },
+      "1": {
+        "switch_id": "s2",
+        "dpid": 2,
+        "label": "Zlin"
+      },
+      "2": {
+        "switch_id": "s3",
+        "dpid": 3,
+        "label": "Ostrava"
+      },
+      "3": {
+        "switch_id": "s4",
+        "dpid": 4,
+        "label": "Olomouc"
+      },
+      "4": {
+        "switch_id": "s5",
+        "dpid": 5,
+        "label": "Brno"
+      },
+      "5": {
+        "switch_id": "s6",
+        "dpid": 6,
+        "label": "Plzen"
+      },
+      "6": {
+        "switch_id": "s7",
+        "dpid": 7,
+        "label": "Usti nad Labem"
+      },
+      "7": {
+        "switch_id": "s8",
+        "dpid": 8,
+        "label": "Praha"
+      },
+      "8": {
+        "switch_id": "s9",
+        "dpid": 9,
+        "label": "Liberec"
+      },
+      "9": {
+        "switch_id": "s10",
+        "dpid": 10,
+        "label": "Ceske Budejovice"
+      },
+      "10": {
+        "switch_id": "s11",
+        "dpid": 11,
+        "label": "NIX"
+      },
+      "11": {
+        "switch_id": "s12",
+        "dpid": 12,
+        "label": "Pardubice"
+      },
+      "12": {
+        "switch_id": "s13",
+        "dpid": 13,
+        "label": "Hradec Kralove"
+      }
+    },
+    "notes": []
+  },
+  "capacity_metadata": {
+    "capacity_source": "synthetic",
+    "capacity_profile": "heterogeneous",
+    "capacity_seed": 42
+  },
+  "edges": [
+    {
+      "u": "0",
+      "v": "7",
+      "u_switch": "s1",
+      "v_switch": "s8",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "1",
+      "v": "4",
+      "u_switch": "s2",
+      "v_switch": "s5",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "7",
+      "v": "10",
+      "u_switch": "s8",
+      "v_switch": "s11",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "7",
+      "v": "11",
+      "u_switch": "s8",
+      "v_switch": "s12",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "7",
+      "v": "12",
+      "u_switch": "s8",
+      "v_switch": "s13",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "4",
+      "u_switch": "s3",
+      "v_switch": "s5",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "3",
+      "v": "4",
+      "u_switch": "s4",
+      "v_switch": "s5",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "7",
+      "u_switch": "s5",
+      "v_switch": "s8",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "5",
+      "v": "7",
+      "u_switch": "s6",
+      "v_switch": "s8",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "6",
+      "v": "7",
+      "u_switch": "s7",
+      "v_switch": "s8",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "7",
+      "v": "8",
+      "u_switch": "s8",
+      "v_switch": "s9",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "7",
+      "v": "9",
+      "u_switch": "s8",
+      "v_switch": "s10",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    }
+  ]
+}

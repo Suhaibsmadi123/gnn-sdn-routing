@@ -1,0 +1,1250 @@
+{
+  "cleaning_report": {
+    "topology_id": "Intellifiber",
+    "source_file": "Intellifiber.graphml",
+    "raw_nodes": 73,
+    "raw_edges": 97,
+    "is_multigraph": true,
+    "is_directed": false,
+    "parallel_edges_collapsed": 2,
+    "self_loops_removed": 0,
+    "raw_components": 1,
+    "disconnected_nodes_removed": [],
+    "disconnected_edges_removed": 0,
+    "cleaned_nodes": 73,
+    "cleaned_edges": 95,
+    "node_to_switch": {
+      "0": {
+        "switch_id": "s1",
+        "dpid": 1,
+        "label": "South Bend"
+      },
+      "1": {
+        "switch_id": "s2",
+        "dpid": 2,
+        "label": "Toledo"
+      },
+      "2": {
+        "switch_id": "s3",
+        "dpid": 3,
+        "label": "Kalmazoo"
+      },
+      "3": {
+        "switch_id": "s4",
+        "dpid": 4,
+        "label": "Chicago"
+      },
+      "4": {
+        "switch_id": "s5",
+        "dpid": 5,
+        "label": "Youngstown"
+      },
+      "5": {
+        "switch_id": "s6",
+        "dpid": 6,
+        "label": "Erie"
+      },
+      "6": {
+        "switch_id": "s7",
+        "dpid": 7,
+        "label": "Cleveland"
+      },
+      "7": {
+        "switch_id": "s8",
+        "dpid": 8,
+        "label": "Akron"
+      },
+      "8": {
+        "switch_id": "s9",
+        "dpid": 9,
+        "label": "Bethany Beach"
+      },
+      "9": {
+        "switch_id": "s10",
+        "dpid": 10,
+        "label": "Dover"
+      },
+      "10": {
+        "switch_id": "s11",
+        "dpid": 11,
+        "label": "Buffalo"
+      },
+      "11": {
+        "switch_id": "s12",
+        "dpid": 12,
+        "label": "Rochester"
+      },
+      "12": {
+        "switch_id": "s13",
+        "dpid": 13,
+        "label": "Roanoke"
+      },
+      "13": {
+        "switch_id": "s14",
+        "dpid": 14,
+        "label": "Norfolk/VA Beach"
+      },
+      "14": {
+        "switch_id": "s15",
+        "dpid": 15,
+        "label": "Fredericksburg"
+      },
+      "15": {
+        "switch_id": "s16",
+        "dpid": 16,
+        "label": "Richmond"
+      },
+      "16": {
+        "switch_id": "s17",
+        "dpid": 17,
+        "label": "Harrisburg"
+      },
+      "17": {
+        "switch_id": "s18",
+        "dpid": 18,
+        "label": "Altoona"
+      },
+      "18": {
+        "switch_id": "s19",
+        "dpid": 19,
+        "label": "Poughkeepsie"
+      },
+      "19": {
+        "switch_id": "s20",
+        "dpid": 20,
+        "label": "New York City"
+      },
+      "20": {
+        "switch_id": "s21",
+        "dpid": 21,
+        "label": "Stamford"
+      },
+      "21": {
+        "switch_id": "s22",
+        "dpid": 22,
+        "label": "Binghampton"
+      },
+      "22": {
+        "switch_id": "s23",
+        "dpid": 23,
+        "label": "Newark"
+      },
+      "23": {
+        "switch_id": "s24",
+        "dpid": 24,
+        "label": "Philadelphia"
+      },
+      "24": {
+        "switch_id": "s25",
+        "dpid": 25,
+        "label": "Newark/Wilmington"
+      },
+      "25": {
+        "switch_id": "s26",
+        "dpid": 26,
+        "label": "Atlantic City"
+      },
+      "26": {
+        "switch_id": "s27",
+        "dpid": 27,
+        "label": "None"
+      },
+      "27": {
+        "switch_id": "s28",
+        "dpid": 28,
+        "label": "Petersburg"
+      },
+      "28": {
+        "switch_id": "s29",
+        "dpid": 29,
+        "label": "Emporia"
+      },
+      "29": {
+        "switch_id": "s30",
+        "dpid": 30,
+        "label": "None"
+      },
+      "30": {
+        "switch_id": "s31",
+        "dpid": 31,
+        "label": "Saginaw"
+      },
+      "31": {
+        "switch_id": "s32",
+        "dpid": 32,
+        "label": "Indianapolis"
+      },
+      "32": {
+        "switch_id": "s33",
+        "dpid": 33,
+        "label": "Williamsburg"
+      },
+      "33": {
+        "switch_id": "s34",
+        "dpid": 34,
+        "label": "Culpeper"
+      },
+      "34": {
+        "switch_id": "s35",
+        "dpid": 35,
+        "label": "Charlottesville"
+      },
+      "35": {
+        "switch_id": "s36",
+        "dpid": 36,
+        "label": "Dayton"
+      },
+      "36": {
+        "switch_id": "s37",
+        "dpid": 37,
+        "label": "Columbus"
+      },
+      "37": {
+        "switch_id": "s38",
+        "dpid": 38,
+        "label": "Danville"
+      },
+      "38": {
+        "switch_id": "s39",
+        "dpid": 39,
+        "label": "Raleigh"
+      },
+      "39": {
+        "switch_id": "s40",
+        "dpid": 40,
+        "label": "Rocky Mount"
+      },
+      "40": {
+        "switch_id": "s41",
+        "dpid": 41,
+        "label": "Roanoke Rapids"
+      },
+      "41": {
+        "switch_id": "s42",
+        "dpid": 42,
+        "label": "Pittsburgh"
+      },
+      "42": {
+        "switch_id": "s43",
+        "dpid": 43,
+        "label": "Johnstown"
+      },
+      "43": {
+        "switch_id": "s44",
+        "dpid": 44,
+        "label": "Frederick"
+      },
+      "44": {
+        "switch_id": "s45",
+        "dpid": 45,
+        "label": "Hagerstown"
+      },
+      "45": {
+        "switch_id": "s46",
+        "dpid": 46,
+        "label": "Ashburn"
+      },
+      "46": {
+        "switch_id": "s47",
+        "dpid": 47,
+        "label": "Washington, DC"
+      },
+      "47": {
+        "switch_id": "s48",
+        "dpid": 48,
+        "label": "Staunton"
+      },
+      "48": {
+        "switch_id": "s49",
+        "dpid": 49,
+        "label": "Baltimore"
+      },
+      "49": {
+        "switch_id": "s50",
+        "dpid": 50,
+        "label": "New Haven"
+      },
+      "50": {
+        "switch_id": "s51",
+        "dpid": 51,
+        "label": "Hartford"
+      },
+      "51": {
+        "switch_id": "s52",
+        "dpid": 52,
+        "label": "None"
+      },
+      "52": {
+        "switch_id": "s53",
+        "dpid": 53,
+        "label": "Montreal"
+      },
+      "53": {
+        "switch_id": "s54",
+        "dpid": 54,
+        "label": "Albany"
+      },
+      "54": {
+        "switch_id": "s55",
+        "dpid": 55,
+        "label": "Watertown"
+      },
+      "55": {
+        "switch_id": "s56",
+        "dpid": 56,
+        "label": "Syracuse"
+      },
+      "56": {
+        "switch_id": "s57",
+        "dpid": 57,
+        "label": "Providence"
+      },
+      "57": {
+        "switch_id": "s58",
+        "dpid": 58,
+        "label": "Boston"
+      },
+      "58": {
+        "switch_id": "s59",
+        "dpid": 59,
+        "label": "Worcester"
+      },
+      "59": {
+        "switch_id": "s60",
+        "dpid": 60,
+        "label": "Springfield"
+      },
+      "60": {
+        "switch_id": "s61",
+        "dpid": 61,
+        "label": "Harrisonburg"
+      },
+      "61": {
+        "switch_id": "s62",
+        "dpid": 62,
+        "label": "Salisbury"
+      },
+      "62": {
+        "switch_id": "s63",
+        "dpid": 63,
+        "label": "Cincinnati"
+      },
+      "63": {
+        "switch_id": "s64",
+        "dpid": 64,
+        "label": "Jackson"
+      },
+      "64": {
+        "switch_id": "s65",
+        "dpid": 65,
+        "label": "Battle Creek"
+      },
+      "65": {
+        "switch_id": "s66",
+        "dpid": 66,
+        "label": "Traverse City"
+      },
+      "66": {
+        "switch_id": "s67",
+        "dpid": 67,
+        "label": "Grand Rapids"
+      },
+      "67": {
+        "switch_id": "s68",
+        "dpid": 68,
+        "label": "Lansing"
+      },
+      "68": {
+        "switch_id": "s69",
+        "dpid": 69,
+        "label": "Flint"
+      },
+      "69": {
+        "switch_id": "s70",
+        "dpid": 70,
+        "label": "Easton"
+      },
+      "70": {
+        "switch_id": "s71",
+        "dpid": 71,
+        "label": "Southfield"
+      },
+      "71": {
+        "switch_id": "s72",
+        "dpid": 72,
+        "label": "Detroit"
+      },
+      "72": {
+        "switch_id": "s73",
+        "dpid": 73,
+        "label": "Ann Arbor"
+      }
+    },
+    "notes": [
+      "Converted multigraph to simple undirected graph.",
+      "Collapsed 2 parallel or reciprocal edges."
+    ]
+  },
+  "capacity_metadata": {
+    "capacity_source": "synthetic",
+    "capacity_profile": "heterogeneous",
+    "capacity_seed": 42
+  },
+  "edges": [
+    {
+      "u": "0",
+      "v": "1",
+      "u_switch": "s1",
+      "v_switch": "s2",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "0",
+      "v": "3",
+      "u_switch": "s1",
+      "v_switch": "s4",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "1",
+      "v": "6",
+      "u_switch": "s2",
+      "v_switch": "s7",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "1",
+      "v": "71",
+      "u_switch": "s2",
+      "v_switch": "s72",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "10",
+      "v": "11",
+      "u_switch": "s11",
+      "v_switch": "s12",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "5",
+      "v": "10",
+      "u_switch": "s6",
+      "v_switch": "s11",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "10",
+      "v": "55",
+      "u_switch": "s11",
+      "v_switch": "s56",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "6",
+      "v": "10",
+      "u_switch": "s7",
+      "v_switch": "s11",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "11",
+      "v": "55",
+      "u_switch": "s12",
+      "v_switch": "s56",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "12",
+      "v": "37",
+      "u_switch": "s13",
+      "v_switch": "s38",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "12",
+      "v": "47",
+      "u_switch": "s13",
+      "v_switch": "s48",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "13",
+      "v": "32",
+      "u_switch": "s14",
+      "v_switch": "s33",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "13",
+      "v": "38",
+      "u_switch": "s14",
+      "v_switch": "s39",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "14",
+      "v": "15",
+      "u_switch": "s15",
+      "v_switch": "s16",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "14",
+      "v": "46",
+      "u_switch": "s15",
+      "v_switch": "s47",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "15",
+      "v": "27",
+      "u_switch": "s16",
+      "v_switch": "s28",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "15",
+      "v": "32",
+      "u_switch": "s16",
+      "v_switch": "s33",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "15",
+      "v": "34",
+      "u_switch": "s16",
+      "v_switch": "s35",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "15",
+      "v": "46",
+      "u_switch": "s16",
+      "v_switch": "s47",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "16",
+      "v": "17",
+      "u_switch": "s17",
+      "v_switch": "s18",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "16",
+      "v": "23",
+      "u_switch": "s17",
+      "v_switch": "s24",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "16",
+      "v": "44",
+      "u_switch": "s17",
+      "v_switch": "s45",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "17",
+      "v": "42",
+      "u_switch": "s18",
+      "v_switch": "s43",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "18",
+      "v": "19",
+      "u_switch": "s19",
+      "v_switch": "s20",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "18",
+      "v": "53",
+      "u_switch": "s19",
+      "v_switch": "s54",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "19",
+      "v": "20",
+      "u_switch": "s20",
+      "v_switch": "s21",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "19",
+      "v": "22",
+      "u_switch": "s20",
+      "v_switch": "s23",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "19",
+      "v": "23",
+      "u_switch": "s20",
+      "v_switch": "s24",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "19",
+      "v": "53",
+      "u_switch": "s20",
+      "v_switch": "s54",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "3",
+      "u_switch": "s3",
+      "v_switch": "s4",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "64",
+      "u_switch": "s3",
+      "v_switch": "s65",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "66",
+      "u_switch": "s3",
+      "v_switch": "s67",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "20",
+      "v": "49",
+      "u_switch": "s21",
+      "v_switch": "s50",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "21",
+      "v": "22",
+      "u_switch": "s22",
+      "v_switch": "s23",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "21",
+      "v": "55",
+      "u_switch": "s22",
+      "v_switch": "s56",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "22",
+      "v": "23",
+      "u_switch": "s23",
+      "v_switch": "s24",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "22",
+      "v": "25",
+      "u_switch": "s23",
+      "v_switch": "s26",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "23",
+      "v": "24",
+      "u_switch": "s24",
+      "v_switch": "s25",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "23",
+      "v": "25",
+      "u_switch": "s24",
+      "v_switch": "s26",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "24",
+      "v": "25",
+      "u_switch": "s25",
+      "v_switch": "s26",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "24",
+      "v": "48",
+      "u_switch": "s25",
+      "v_switch": "s49",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "24",
+      "v": "61",
+      "u_switch": "s25",
+      "v_switch": "s62",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "9",
+      "v": "24",
+      "u_switch": "s10",
+      "v_switch": "s25",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "26",
+      "v": "29",
+      "u_switch": "s27",
+      "v_switch": "s30",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "26",
+      "v": "61",
+      "u_switch": "s27",
+      "v_switch": "s62",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "8",
+      "v": "26",
+      "u_switch": "s9",
+      "v_switch": "s27",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "27",
+      "v": "28",
+      "u_switch": "s28",
+      "v_switch": "s29",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "28",
+      "v": "40",
+      "u_switch": "s29",
+      "v_switch": "s41",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "29",
+      "v": "69",
+      "u_switch": "s30",
+      "v_switch": "s70",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "9",
+      "v": "29",
+      "u_switch": "s10",
+      "v_switch": "s30",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "3",
+      "v": "31",
+      "u_switch": "s4",
+      "v_switch": "s32",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "30",
+      "v": "68",
+      "u_switch": "s31",
+      "v_switch": "s69",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "31",
+      "v": "62",
+      "u_switch": "s32",
+      "v_switch": "s63",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "33",
+      "v": "34",
+      "u_switch": "s34",
+      "v_switch": "s35",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "33",
+      "v": "51",
+      "u_switch": "s34",
+      "v_switch": "s52",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "34",
+      "v": "37",
+      "u_switch": "s35",
+      "v_switch": "s38",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "34",
+      "v": "47",
+      "u_switch": "s35",
+      "v_switch": "s48",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "35",
+      "v": "36",
+      "u_switch": "s36",
+      "v_switch": "s37",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "35",
+      "v": "62",
+      "u_switch": "s36",
+      "v_switch": "s63",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "7",
+      "v": "36",
+      "u_switch": "s8",
+      "v_switch": "s37",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "38",
+      "v": "39",
+      "u_switch": "s39",
+      "v_switch": "s40",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "39",
+      "v": "40",
+      "u_switch": "s40",
+      "v_switch": "s41",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "41",
+      "u_switch": "s5",
+      "v_switch": "s42",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "6",
+      "u_switch": "s5",
+      "v_switch": "s7",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "41",
+      "v": "42",
+      "u_switch": "s42",
+      "v_switch": "s43",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "41",
+      "v": "44",
+      "u_switch": "s42",
+      "v_switch": "s45",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "7",
+      "v": "41",
+      "u_switch": "s8",
+      "v_switch": "s42",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "5",
+      "v": "42",
+      "u_switch": "s6",
+      "v_switch": "s43",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "43",
+      "v": "46",
+      "u_switch": "s44",
+      "v_switch": "s47",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "44",
+      "v": "46",
+      "u_switch": "s45",
+      "v_switch": "s47",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "45",
+      "v": "46",
+      "u_switch": "s46",
+      "v_switch": "s47",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "45",
+      "v": "51",
+      "u_switch": "s46",
+      "v_switch": "s52",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "45",
+      "v": "60",
+      "u_switch": "s46",
+      "v_switch": "s61",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "46",
+      "v": "48",
+      "u_switch": "s47",
+      "v_switch": "s49",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "46",
+      "v": "51",
+      "u_switch": "s47",
+      "v_switch": "s52",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "47",
+      "v": "60",
+      "u_switch": "s48",
+      "v_switch": "s61",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "49",
+      "v": "50",
+      "u_switch": "s50",
+      "v_switch": "s51",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "5",
+      "v": "6",
+      "u_switch": "s6",
+      "v_switch": "s7",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "50",
+      "v": "56",
+      "u_switch": "s51",
+      "v_switch": "s57",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "52",
+      "v": "53",
+      "u_switch": "s53",
+      "v_switch": "s54",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "53",
+      "v": "55",
+      "u_switch": "s54",
+      "v_switch": "s56",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "53",
+      "v": "59",
+      "u_switch": "s54",
+      "v_switch": "s60",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "54",
+      "v": "55",
+      "u_switch": "s55",
+      "v_switch": "s56",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "56",
+      "v": "57",
+      "u_switch": "s57",
+      "v_switch": "s58",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "57",
+      "v": "58",
+      "u_switch": "s58",
+      "v_switch": "s59",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "58",
+      "v": "59",
+      "u_switch": "s59",
+      "v_switch": "s60",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "6",
+      "v": "7",
+      "u_switch": "s7",
+      "v_switch": "s8",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "63",
+      "v": "64",
+      "u_switch": "s64",
+      "v_switch": "s65",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "63",
+      "v": "72",
+      "u_switch": "s64",
+      "v_switch": "s73",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "65",
+      "v": "66",
+      "u_switch": "s66",
+      "v_switch": "s67",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "66",
+      "v": "67",
+      "u_switch": "s67",
+      "v_switch": "s68",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "67",
+      "v": "68",
+      "u_switch": "s68",
+      "v_switch": "s69",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "68",
+      "v": "70",
+      "u_switch": "s69",
+      "v_switch": "s71",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "70",
+      "v": "71",
+      "u_switch": "s71",
+      "v_switch": "s72",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "71",
+      "v": "72",
+      "u_switch": "s72",
+      "v_switch": "s73",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "validation": {
+    "split": "validation",
+    "uncertainty_error_pearson_r": 0.5965,
+    "empirical_coverage": 0.9,
+    "mean_raw_std": 0.01849,
+    "mean_calibrated_bound": 0.14483,
+    "calibrator_scale_factor": 7.8316
+  },
+  "test": {
+    "split": "test",
+    "uncertainty_error_pearson_r": 0.5868,
+    "empirical_coverage": 0.9269,
+    "mean_raw_std": 0.01574,
+    "mean_calibrated_bound": 0.12327,
+    "calibrator_scale_factor": 7.8316
+  }
+}

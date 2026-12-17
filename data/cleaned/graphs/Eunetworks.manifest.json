@@ -1,0 +1,247 @@
+{
+  "cleaning_report": {
+    "topology_id": "Eunetworks",
+    "source_file": "Eunetworks.graphml",
+    "raw_nodes": 15,
+    "raw_edges": 19,
+    "is_multigraph": true,
+    "is_directed": false,
+    "parallel_edges_collapsed": 3,
+    "self_loops_removed": 0,
+    "raw_components": 2,
+    "disconnected_nodes_removed": [
+      "1"
+    ],
+    "disconnected_edges_removed": 0,
+    "cleaned_nodes": 14,
+    "cleaned_edges": 16,
+    "node_to_switch": {
+      "0": {
+        "switch_id": "s1",
+        "dpid": 1,
+        "label": "Hamburg"
+      },
+      "2": {
+        "switch_id": "s2",
+        "dpid": 2,
+        "label": "Stuttgart"
+      },
+      "3": {
+        "switch_id": "s3",
+        "dpid": 3,
+        "label": "Munich"
+      },
+      "4": {
+        "switch_id": "s4",
+        "dpid": 4,
+        "label": "Berlin"
+      },
+      "5": {
+        "switch_id": "s5",
+        "dpid": 5,
+        "label": "Cologne"
+      },
+      "6": {
+        "switch_id": "s6",
+        "dpid": 6,
+        "label": "Frankfurt"
+      },
+      "7": {
+        "switch_id": "s7",
+        "dpid": 7,
+        "label": "Dublin"
+      },
+      "8": {
+        "switch_id": "s8",
+        "dpid": 8,
+        "label": "London"
+      },
+      "9": {
+        "switch_id": "s9",
+        "dpid": 9,
+        "label": "Paris"
+      },
+      "10": {
+        "switch_id": "s10",
+        "dpid": 10,
+        "label": "Rotterdam"
+      },
+      "11": {
+        "switch_id": "s11",
+        "dpid": 11,
+        "label": "The Hague"
+      },
+      "12": {
+        "switch_id": "s12",
+        "dpid": 12,
+        "label": "Amsterdam"
+      },
+      "13": {
+        "switch_id": "s13",
+        "dpid": 13,
+        "label": "Utrecht"
+      },
+      "14": {
+        "switch_id": "s14",
+        "dpid": 14,
+        "label": "Dusseldorf"
+      }
+    },
+    "notes": [
+      "Converted multigraph to simple undirected graph.",
+      "Collapsed 3 parallel or reciprocal edges.",
+      "Retained largest component (14/15 nodes) across 2 raw components."
+    ]
+  },
+  "capacity_metadata": {
+    "capacity_source": "synthetic",
+    "capacity_profile": "heterogeneous",
+    "capacity_seed": 42
+  },
+  "edges": [
+    {
+      "u": "0",
+      "v": "14",
+      "u_switch": "s1",
+      "v_switch": "s14",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "0",
+      "v": "4",
+      "u_switch": "s1",
+      "v_switch": "s4",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "10",
+      "v": "11",
+      "u_switch": "s10",
+      "v_switch": "s11",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "9",
+      "v": "10",
+      "u_switch": "s9",
+      "v_switch": "s10",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "11",
+      "v": "12",
+      "u_switch": "s11",
+      "v_switch": "s12",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "12",
+      "v": "13",
+      "u_switch": "s12",
+      "v_switch": "s13",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "8",
+      "v": "12",
+      "u_switch": "s8",
+      "v_switch": "s12",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "13",
+      "v": "14",
+      "u_switch": "s13",
+      "v_switch": "s14",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "5",
+      "v": "14",
+      "u_switch": "s5",
+      "v_switch": "s14",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "3",
+      "u_switch": "s2",
+      "v_switch": "s3",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "6",
+      "u_switch": "s2",
+      "v_switch": "s6",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "3",
+      "v": "4",
+      "u_switch": "s3",
+      "v_switch": "s4",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "5",
+      "v": "6",
+      "u_switch": "s5",
+      "v_switch": "s6",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "6",
+      "v": "9",
+      "u_switch": "s6",
+      "v_switch": "s9",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "7",
+      "v": "8",
+      "u_switch": "s7",
+      "v_switch": "s8",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "8",
+      "v": "9",
+      "u_switch": "s8",
+      "v_switch": "s9",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    }
+  ]
+}

@@ -1,0 +1,1263 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d52" for="edge" attr.name="LinkLabel" attr.type="string"/>
+<key id="d51" for="edge" attr.name="LinkType" attr.type="string"/>
+<key id="d50" for="edge" attr.name="capacity_source" attr.type="string"/>
+<key id="d49" for="edge" attr.name="delay_ms" attr.type="double"/>
+<key id="d48" for="edge" attr.name="capacity_mbps" attr.type="long"/>
+<key id="d47" for="edge" attr.name="key" attr.type="long"/>
+<key id="d46" for="edge" attr.name="id" attr.type="string"/>
+<key id="d45" for="node" attr.name="Longitude" attr.type="double"/>
+<key id="d44" for="node" attr.name="Country" attr.type="string"/>
+<key id="d43" for="node" attr.name="Latitude" attr.type="double"/>
+<key id="d42" for="node" attr.name="hyperedge" attr.type="long"/>
+<key id="d41" for="node" attr.name="type" attr.type="string"/>
+<key id="d40" for="node" attr.name="dpid" attr.type="long"/>
+<key id="d39" for="node" attr.name="switch_id" attr.type="string"/>
+<key id="d38" for="node" attr.name="original_node_id" attr.type="string"/>
+<key id="d37" for="node" attr.name="label" attr.type="string"/>
+<key id="d36" for="node" attr.name="doubted" attr.type="long"/>
+<key id="d35" for="node" attr.name="id" attr.type="long"/>
+<key id="d34" for="node" attr.name="Internal" attr.type="long"/>
+<key id="d33" for="graph" attr.name="capacity_seed" attr.type="long"/>
+<key id="d32" for="graph" attr.name="capacity_profile" attr.type="string"/>
+<key id="d31" for="graph" attr.name="capacity_source" attr.type="string"/>
+<key id="d30" for="graph" attr.name="cleaned" attr.type="boolean"/>
+<key id="d29" for="graph" attr.name="source_file" attr.type="string"/>
+<key id="d28" for="graph" attr.name="topology_id" attr.type="string"/>
+<key id="d27" for="graph" attr.name="Testbed" attr.type="long"/>
+<key id="d26" for="graph" attr.name="LastProcessed" attr.type="string"/>
+<key id="d25" for="graph" attr.name="DateYear" attr.type="string"/>
+<key id="d24" for="graph" attr.name="NetworkDate" attr.type="string"/>
+<key id="d23" for="graph" attr.name="Transit" attr.type="long"/>
+<key id="d22" for="graph" attr.name="Developed" attr.type="long"/>
+<key id="d21" for="graph" attr.name="Creator" attr.type="string"/>
+<key id="d20" for="graph" attr.name="Layer" attr.type="string"/>
+<key id="d19" for="graph" attr.name="LastAccess" attr.type="string"/>
+<key id="d18" for="graph" attr.name="DateMonth" attr.type="long"/>
+<key id="d17" for="graph" attr.name="DateModifier" attr.type="string"/>
+<key id="d16" for="graph" attr.name="SourceGitVersion" attr.type="string"/>
+<key id="d15" for="graph" attr.name="IX" attr.type="long"/>
+<key id="d14" for="graph" attr.name="Customer" attr.type="long"/>
+<key id="d13" for="graph" attr.name="ToolsetVersion" attr.type="string"/>
+<key id="d12" for="graph" attr.name="label" attr.type="string"/>
+<key id="d11" for="graph" attr.name="Commercial" attr.type="long"/>
+<key id="d10" for="graph" attr.name="Backbone" attr.type="long"/>
+<key id="d9" for="graph" attr.name="Type" attr.type="string"/>
+<key id="d8" for="graph" attr.name="DateType" attr.type="string"/>
+<key id="d7" for="graph" attr.name="Version" attr.type="string"/>
+<key id="d6" for="graph" attr.name="Source" attr.type="string"/>
+<key id="d5" for="graph" attr.name="Access" attr.type="long"/>
+<key id="d4" for="graph" attr.name="Provenance" attr.type="string"/>
+<key id="d3" for="graph" attr.name="Network" attr.type="string"/>
+<key id="d2" for="graph" attr.name="GeoExtent" attr.type="string"/>
+<key id="d1" for="graph" attr.name="GeoLocation" attr.type="string"/>
+<key id="d0" for="graph" attr.name="DateObtained" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">20/10/10</data>
+<data key="d1">Armenia</data>
+<data key="d2">Country</data>
+<data key="d3">ASNET-AM</data>
+<data key="d4">Primary</data>
+<data key="d5">0</data>
+<data key="d6">http://www.asnet.am/network.php</data>
+<data key="d7">1.0</data>
+<data key="d8">Historic</data>
+<data key="d9">REN</data>
+<data key="d10">1</data>
+<data key="d11">0</data>
+<data key="d12">AsnetAm</data>
+<data key="d13">0.3.34dev-20120328</data>
+<data key="d14">1</data>
+<data key="d15">0</data>
+<data key="d16">e278b1b</data>
+<data key="d17">=</data>
+<data key="d18">0</data>
+<data key="d19">19/10/10</data>
+<data key="d20">IP</data>
+<data key="d21">Topology Zoo Toolset</data>
+<data key="d22">0</data>
+<data key="d23">0</data>
+<data key="d24">2008</data>
+<data key="d25">2008</data>
+<data key="d26">2011_09_01</data>
+<data key="d27">0</data>
+<data key="d28">AsnetAm</data>
+<data key="d29">AsnetAm.graphml</data>
+<data key="d30">True</data>
+<data key="d31">synthetic</data>
+<data key="d32">heterogeneous</data>
+<data key="d33">42</data>
+<node id="0">
+  <data key="d34">1</data>
+  <data key="d35">0</data>
+  <data key="d36">1</data>
+  <data key="d37">?</data>
+  <data key="d38">0</data>
+  <data key="d39">s1</data>
+  <data key="d40">1</data>
+</node>
+<node id="1">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">1</data>
+  <data key="d37">Drug Agency</data>
+  <data key="d38">1</data>
+  <data key="d39">s2</data>
+  <data key="d40">2</data>
+</node>
+<node id="2">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">2</data>
+  <data key="d37">Inst. Radio Meas.</data>
+  <data key="d38">2</data>
+  <data key="d39">s3</data>
+  <data key="d40">3</data>
+</node>
+<node id="3">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">3</data>
+  <data key="d37">Isnt. Chemical Physics</data>
+  <data key="d38">3</data>
+  <data key="d39">s4</data>
+  <data key="d40">4</data>
+</node>
+<node id="4">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">4</data>
+  <data key="d37">Inst. Biochem</data>
+  <data key="d38">4</data>
+  <data key="d39">s5</data>
+  <data key="d40">5</data>
+</node>
+<node id="5">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">5</data>
+  <data key="d37">Inst. Geophysics</data>
+  <data key="d38">5</data>
+  <data key="d39">s6</data>
+  <data key="d40">6</data>
+</node>
+<node id="6">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">6</data>
+  <data key="d37">Inst. of Health</data>
+  <data key="d38">6</data>
+  <data key="d39">s7</data>
+  <data key="d40">7</data>
+</node>
+<node id="7">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">7</data>
+  <data key="d37">Inst. Informatics</data>
+  <data key="d38">7</data>
+  <data key="d39">s8</data>
+  <data key="d40">8</data>
+</node>
+<node id="8">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">8</data>
+  <data key="d37">TV station</data>
+  <data key="d38">8</data>
+  <data key="d39">s9</data>
+  <data key="d40">9</data>
+</node>
+<node id="9">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">9</data>
+  <data key="d37">Inst. Phylosophy</data>
+  <data key="d38">9</data>
+  <data key="d39">s10</data>
+  <data key="d40">10</data>
+</node>
+<node id="10">
+  <data key="d34">1</data>
+  <data key="d35">10</data>
+  <data key="d36">1</data>
+  <data key="d37">?</data>
+  <data key="d38">10</data>
+  <data key="d39">s11</data>
+  <data key="d40">11</data>
+</node>
+<node id="11">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">11</data>
+  <data key="d37">Organic chem</data>
+  <data key="d38">11</data>
+  <data key="d39">s12</data>
+  <data key="d40">12</data>
+</node>
+<node id="12">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">12</data>
+  <data key="d37">Library</data>
+  <data key="d38">12</data>
+  <data key="d39">s13</data>
+  <data key="d40">13</data>
+</node>
+<node id="13">
+  <data key="d34">0</data>
+  <data key="d35">13</data>
+  <data key="d37">Lib Net</data>
+  <data key="d38">13</data>
+  <data key="d39">s14</data>
+  <data key="d40">14</data>
+</node>
+<node id="14">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">14</data>
+  <data key="d37">ICT</data>
+  <data key="d38">14</data>
+  <data key="d39">s15</data>
+  <data key="d40">15</data>
+</node>
+<node id="15">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">15</data>
+  <data key="d37">Geological</data>
+  <data key="d38">15</data>
+  <data key="d39">s16</data>
+  <data key="d40">16</data>
+</node>
+<node id="16">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">16</data>
+  <data key="d37">Inst. Math.</data>
+  <data key="d38">16</data>
+  <data key="d39">s17</data>
+  <data key="d40">17</data>
+</node>
+<node id="17">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">17</data>
+  <data key="d37">Inst. Mechanics</data>
+  <data key="d38">17</data>
+  <data key="d39">s18</data>
+  <data key="d40">18</data>
+</node>
+<node id="18">
+  <data key="d34">1</data>
+  <data key="d41">Dark Blue Colour</data>
+  <data key="d35">18</data>
+  <data key="d37">ASHMS</data>
+  <data key="d38">18</data>
+  <data key="d39">s19</data>
+  <data key="d40">19</data>
+</node>
+<node id="19">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">19</data>
+  <data key="d37">Inst. Physiology</data>
+  <data key="d38">19</data>
+  <data key="d39">s20</data>
+  <data key="d40">20</data>
+</node>
+<node id="20">
+  <data key="d34">1</data>
+  <data key="d41">Scientific Organisation</data>
+  <data key="d35">20</data>
+  <data key="d37">Yeveran Physics Inst.</data>
+  <data key="d38">20</data>
+  <data key="d39">s21</data>
+  <data key="d40">21</data>
+</node>
+<node id="21">
+  <data key="d34">1</data>
+  <data key="d41">Cyan Colour</data>
+  <data key="d35">21</data>
+  <data key="d37">ArmESFo</data>
+  <data key="d38">21</data>
+  <data key="d39">s22</data>
+  <data key="d40">22</data>
+</node>
+<node id="22">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">22</data>
+  <data key="d37">National Academy</data>
+  <data key="d38">22</data>
+  <data key="d39">s23</data>
+  <data key="d40">23</data>
+</node>
+<node id="23">
+  <data key="d34">1</data>
+  <data key="d41">Dark Blue Colour</data>
+  <data key="d35">23</data>
+  <data key="d37">NSSPA</data>
+  <data key="d38">23</data>
+  <data key="d39">s24</data>
+  <data key="d40">24</data>
+</node>
+<node id="24">
+  <data key="d34">1</data>
+  <data key="d41">Dark Blue Colour</data>
+  <data key="d35">24</data>
+  <data key="d37">Min. of Education</data>
+  <data key="d38">24</data>
+  <data key="d39">s25</data>
+  <data key="d40">25</data>
+</node>
+<node id="25">
+  <data key="d34">1</data>
+  <data key="d41">Dark Blue Colour</data>
+  <data key="d35">25</data>
+  <data key="d37">National Stats. science</data>
+  <data key="d38">25</data>
+  <data key="d39">s26</data>
+  <data key="d40">26</data>
+</node>
+<node id="26">
+  <data key="d34">1</data>
+  <data key="d41">Dark Blue Colour</data>
+  <data key="d35">26</data>
+  <data key="d37">EEMC MNP</data>
+  <data key="d38">26</data>
+  <data key="d39">s27</data>
+  <data key="d40">27</data>
+</node>
+<node id="27">
+  <data key="d34">1</data>
+  <data key="d41">Educational Organisation</data>
+  <data key="d35">27</data>
+  <data key="d37">?</data>
+  <data key="d38">27</data>
+  <data key="d39">s28</data>
+  <data key="d40">28</data>
+</node>
+<node id="28">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">28</data>
+  <data key="d37">Museum</data>
+  <data key="d38">28</data>
+  <data key="d39">s29</data>
+  <data key="d40">29</data>
+</node>
+<node id="29">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">29</data>
+  <data key="d37">ISTC</data>
+  <data key="d38">29</data>
+  <data key="d39">s30</data>
+  <data key="d40">30</data>
+</node>
+<node id="30">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">30</data>
+  <data key="d37">Geophys. Obser.</data>
+  <data key="d38">30</data>
+  <data key="d39">s31</data>
+  <data key="d40">31</data>
+</node>
+<node id="31">
+  <data key="d34">1</data>
+  <data key="d35">31</data>
+  <data key="d36">1</data>
+  <data key="d37">?</data>
+  <data key="d38">31</data>
+  <data key="d39">s32</data>
+  <data key="d40">32</data>
+</node>
+<node id="32">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">32</data>
+  <data key="d37">Encycloped.</data>
+  <data key="d38">32</data>
+  <data key="d39">s33</data>
+  <data key="d40">33</data>
+</node>
+<node id="33">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">33</data>
+  <data key="d37">Literature</data>
+  <data key="d38">33</data>
+  <data key="d39">s34</data>
+  <data key="d40">34</data>
+</node>
+<node id="34">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">34</data>
+  <data key="d37">Economy</data>
+  <data key="d38">34</data>
+  <data key="d39">s35</data>
+  <data key="d40">35</data>
+</node>
+<node id="35">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">35</data>
+  <data key="d37">Linguistic Inst</data>
+  <data key="d38">35</data>
+  <data key="d39">s36</data>
+  <data key="d40">36</data>
+</node>
+<node id="36">
+  <data key="d42">1</data>
+  <data key="d34">1</data>
+  <data key="d35">36</data>
+  <data key="d37">None</data>
+  <data key="d38">36</data>
+  <data key="d39">s37</data>
+  <data key="d40">37</data>
+</node>
+<node id="37">
+  <data key="d34">1</data>
+  <data key="d41">Educational Organisation</data>
+  <data key="d35">37</data>
+  <data key="d37">American Uni.</data>
+  <data key="d38">37</data>
+  <data key="d39">s38</data>
+  <data key="d40">38</data>
+</node>
+<node id="38">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">38</data>
+  <data key="d37">Oriental</data>
+  <data key="d38">38</data>
+  <data key="d39">s39</data>
+  <data key="d40">39</data>
+</node>
+<node id="39">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">39</data>
+  <data key="d37">Hist</data>
+  <data key="d38">39</data>
+  <data key="d39">s40</data>
+  <data key="d40">40</data>
+</node>
+<node id="40">
+  <data key="d34">1</data>
+  <data key="d43">40.61722</data>
+  <data key="d44">Armenia</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">40</data>
+  <data key="d45">43.97583</data>
+  <data key="d37">Art</data>
+  <data key="d38">40</data>
+  <data key="d39">s41</data>
+  <data key="d40">41</data>
+</node>
+<node id="41">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">41</data>
+  <data key="d37">Hydroecol</data>
+  <data key="d38">41</data>
+  <data key="d39">s42</data>
+  <data key="d40">42</data>
+</node>
+<node id="42">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">42</data>
+  <data key="d37">Engineer academy</data>
+  <data key="d38">42</data>
+  <data key="d39">s43</data>
+  <data key="d40">43</data>
+</node>
+<node id="43">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">43</data>
+  <data key="d37">education</data>
+  <data key="d38">43</data>
+  <data key="d39">s44</data>
+  <data key="d40">44</data>
+</node>
+<node id="44">
+  <data key="d34">1</data>
+  <data key="d41">Dark Blue Colour</data>
+  <data key="d35">44</data>
+  <data key="d37">SCS</data>
+  <data key="d38">44</data>
+  <data key="d39">s45</data>
+  <data key="d40">45</data>
+</node>
+<node id="45">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">45</data>
+  <data key="d37">Organic Chem</data>
+  <data key="d38">45</data>
+  <data key="d39">s46</data>
+  <data key="d40">46</data>
+</node>
+<node id="46">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">46</data>
+  <data key="d37">Astrophysical Obs.</data>
+  <data key="d38">46</data>
+  <data key="d39">s47</data>
+  <data key="d40">47</data>
+</node>
+<node id="47">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">47</data>
+  <data key="d37">Inst. Microbiology</data>
+  <data key="d38">47</data>
+  <data key="d39">s48</data>
+  <data key="d40">48</data>
+</node>
+<node id="48">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">48</data>
+  <data key="d37">Molecular Structure</data>
+  <data key="d38">48</data>
+  <data key="d39">s49</data>
+  <data key="d40">49</data>
+</node>
+<node id="49">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">49</data>
+  <data key="d37">General Chem</data>
+  <data key="d38">49</data>
+  <data key="d39">s50</data>
+  <data key="d40">50</data>
+</node>
+<node id="50">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">50</data>
+  <data key="d37">research</data>
+  <data key="d38">50</data>
+  <data key="d39">s51</data>
+  <data key="d40">51</data>
+</node>
+<node id="51">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">51</data>
+  <data key="d37">engineering center</data>
+  <data key="d38">51</data>
+  <data key="d39">s52</data>
+  <data key="d40">52</data>
+</node>
+<node id="52">
+  <data key="d34">1</data>
+  <data key="d35">52</data>
+  <data key="d36">1</data>
+  <data key="d37">?</data>
+  <data key="d38">52</data>
+  <data key="d39">s53</data>
+  <data key="d40">53</data>
+</node>
+<node id="53">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">53</data>
+  <data key="d37">Inst. Radiophysics</data>
+  <data key="d38">53</data>
+  <data key="d39">s54</data>
+  <data key="d40">54</data>
+</node>
+<node id="54">
+  <data key="d34">1</data>
+  <data key="d41">Cyan Colour</data>
+  <data key="d35">54</data>
+  <data key="d37">ARENA</data>
+  <data key="d38">54</data>
+  <data key="d39">s55</data>
+  <data key="d40">55</data>
+</node>
+<node id="55">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">55</data>
+  <data key="d37">Institute of Applied Physics</data>
+  <data key="d38">55</data>
+  <data key="d39">s56</data>
+  <data key="d40">56</data>
+</node>
+<node id="56">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">56</data>
+  <data key="d37">Inst. of Molecular Biology</data>
+  <data key="d38">56</data>
+  <data key="d39">s57</data>
+  <data key="d40">57</data>
+</node>
+<node id="57">
+  <data key="d34">1</data>
+  <data key="d41">Educational Organisation</data>
+  <data key="d35">57</data>
+  <data key="d37">Agricultural Academy</data>
+  <data key="d38">57</data>
+  <data key="d39">s58</data>
+  <data key="d40">58</data>
+</node>
+<node id="58">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">58</data>
+  <data key="d37">Ecological Center</data>
+  <data key="d38">58</data>
+  <data key="d39">s59</data>
+  <data key="d40">59</data>
+</node>
+<node id="59">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">59</data>
+  <data key="d37">Intitute of Botany</data>
+  <data key="d38">59</data>
+  <data key="d39">s60</data>
+  <data key="d40">60</data>
+</node>
+<node id="60">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">60</data>
+  <data key="d37">Institute of Zoology</data>
+  <data key="d38">60</data>
+  <data key="d39">s61</data>
+  <data key="d40">61</data>
+</node>
+<node id="61">
+  <data key="d34">1</data>
+  <data key="d41">NAS RA Organisation (ASNET-AM)</data>
+  <data key="d35">61</data>
+  <data key="d37">Gallery</data>
+  <data key="d38">61</data>
+  <data key="d39">s62</data>
+  <data key="d40">62</data>
+</node>
+<node id="62">
+  <data key="d34">1</data>
+  <data key="d41">Educational Organisation</data>
+  <data key="d35">62</data>
+  <data key="d37">Yerevan University</data>
+  <data key="d38">62</data>
+  <data key="d39">s63</data>
+  <data key="d40">63</data>
+</node>
+<node id="63">
+  <data key="d34">1</data>
+  <data key="d41">Educational Organisation</data>
+  <data key="d35">63</data>
+  <data key="d37">State Engineering University</data>
+  <data key="d38">63</data>
+  <data key="d39">s64</data>
+  <data key="d40">64</data>
+</node>
+<node id="64">
+  <data key="d34">1</data>
+  <data key="d41">Educational Organisation</data>
+  <data key="d35">64</data>
+  <data key="d37">Yerevan Medical University</data>
+  <data key="d38">64</data>
+  <data key="d39">s65</data>
+  <data key="d40">65</data>
+</node>
+<edge source="0" target="1">
+  <data key="d46">e19</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="0" target="2">
+  <data key="d46">e15</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="0" target="6">
+  <data key="d46">e20</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="2" target="55">
+  <data key="d51">Wireless</data>
+  <data key="d52">wireless</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="2" target="7">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="3" target="56">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="3" target="4">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="3" target="7">
+  <data key="d46">e18</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="4" target="7">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="5" target="7">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="7" target="8">
+  <data key="d51">Wireless</data>
+  <data key="d52">wireless</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="7" target="10">
+  <data key="d46">e25</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="7" target="46">
+  <data key="d51">Wireless</data>
+  <data key="d52">wireless</data>
+  <data key="d47">1</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="7" target="47">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="7" target="48">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="7" target="53">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="7" target="22">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="7" target="56">
+  <data key="d46">e14</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="8" target="9">
+  <data key="d51">Wireless</data>
+  <data key="d52">wireless</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="8" target="25">
+  <data key="d51">Wireless</data>
+  <data key="d52">wireless</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="8" target="26">
+  <data key="d51">Wireless</data>
+  <data key="d52">wireless</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="8" target="27">
+  <data key="d51">Wireless</data>
+  <data key="d52">wireless</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="8" target="28">
+  <data key="d51">Wireless</data>
+  <data key="d52">wireless</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="8" target="61">
+  <data key="d51">Wireless</data>
+  <data key="d52">wireless</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="10" target="49">
+  <data key="d46">e32</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="10" target="11">
+  <data key="d46">e31</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="12" target="13">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="12" target="22">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="14" target="36">
+  <data key="d46">e67</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="15" target="22">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">1</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="16" target="22">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="17" target="22">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="18" target="22">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="19" target="20">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="19" target="44">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="19" target="22">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="20" target="21">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="20" target="22">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="22" target="36">
+  <data key="d46">e49</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="22" target="37">
+  <data key="d46">e48</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="22" target="44">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="22" target="54">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="22" target="23">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="22" target="25">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="22" target="28">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="22" target="61">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="22" target="62">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="22" target="63">
+  <data key="d46">e11</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="24" target="25">
+  <data key="d46">e57</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="27" target="31">
+  <data key="d46">e74</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="29" target="36">
+  <data key="d46">e66</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="30" target="36">
+  <data key="d46">e65</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="31" target="32">
+  <data key="d46">e78</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="31" target="35">
+  <data key="d46">e75</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="31" target="34">
+  <data key="d46">e76</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="31" target="33">
+  <data key="d46">e77</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="36" target="38">
+  <data key="d46">e60</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="36" target="39">
+  <data key="d46">e59</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="36" target="40">
+  <data key="d46">e62</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="36" target="41">
+  <data key="d46">e61</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="36" target="42">
+  <data key="d46">e64</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="36" target="43">
+  <data key="d46">e63</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="45" target="48">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="46" target="47">
+  <data key="d51">Wireless</data>
+  <data key="d52">wireless</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="46" target="53">
+  <data key="d51">Wireless</data>
+  <data key="d52">wireless</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="50" target="52">
+  <data key="d46">e38</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="51" target="52">
+  <data key="d46">e37</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="52" target="53">
+  <data key="d46">e36</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="54" target="64">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="54" target="57">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="54" target="62">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="54" target="63">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="55" target="60">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="56" target="60">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">100</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="57" target="58">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">50</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="58" target="59">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+<edge source="59" target="60">
+  <data key="d51">Fiber</data>
+  <data key="d52">fiber</data>
+  <data key="d47">0</data>
+  <data key="d48">20</data>
+  <data key="d49">2.0</data>
+  <data key="d50">synthetic</data>
+</edge>
+</graph></graphml>

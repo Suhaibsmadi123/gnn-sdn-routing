@@ -1,0 +1,7 @@
+baseline,proposed,metric,num_pairs,mean_diff,ci95_diff,baseline_mean,proposed_mean
+dijkstra,gnn_reliable,mean_delay_ms,75,2.836,8.1076,165.3454,168.1814
+dijkstra,gnn_reliable,p95_delay_ms,75,1.4078,19.6455,355.2621,356.6699
+dijkstra,gnn_reliable,max_link_utilization,75,-0.5389,0.399,4.9498,4.4109
+dijkstra,gnn_reliable,loss_rate,75,-0.0548,0.0199,0.3563,0.3015
+dijkstra,gnn_reliable,throughput_mbps,75,17.0438,7.5235,139.5107,156.5545
+dijkstra,gnn_reliable,route_churn,75,101.5467,7.0828,1.0133,102.56

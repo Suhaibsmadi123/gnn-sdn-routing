@@ -1,0 +1,1270 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d53" for="edge" attr.name="LinkSpeedRaw" attr.type="double"/>
+<key id="d52" for="edge" attr.name="LinkSpeedUnits" attr.type="string"/>
+<key id="d51" for="edge" attr.name="LinkLabel" attr.type="string"/>
+<key id="d50" for="edge" attr.name="LinkSpeed" attr.type="string"/>
+<key id="d49" for="edge" attr.name="capacity_source" attr.type="string"/>
+<key id="d48" for="edge" attr.name="delay_ms" attr.type="double"/>
+<key id="d47" for="edge" attr.name="capacity_mbps" attr.type="long"/>
+<key id="d46" for="edge" attr.name="key" attr.type="long"/>
+<key id="d45" for="edge" attr.name="id" attr.type="string"/>
+<key id="d44" for="node" attr.name="dpid" attr.type="long"/>
+<key id="d43" for="node" attr.name="switch_id" attr.type="string"/>
+<key id="d42" for="node" attr.name="original_node_id" attr.type="string"/>
+<key id="d41" for="node" attr.name="label" attr.type="string"/>
+<key id="d40" for="node" attr.name="Longitude" attr.type="double"/>
+<key id="d39" for="node" attr.name="id" attr.type="long"/>
+<key id="d38" for="node" attr.name="type" attr.type="string"/>
+<key id="d37" for="node" attr.name="Country" attr.type="string"/>
+<key id="d36" for="node" attr.name="Latitude" attr.type="double"/>
+<key id="d35" for="node" attr.name="Internal" attr.type="long"/>
+<key id="d34" for="graph" attr.name="capacity_seed" attr.type="long"/>
+<key id="d33" for="graph" attr.name="capacity_profile" attr.type="string"/>
+<key id="d32" for="graph" attr.name="capacity_source" attr.type="string"/>
+<key id="d31" for="graph" attr.name="cleaned" attr.type="boolean"/>
+<key id="d30" for="graph" attr.name="source_file" attr.type="string"/>
+<key id="d29" for="graph" attr.name="topology_id" attr.type="string"/>
+<key id="d28" for="graph" attr.name="Testbed" attr.type="long"/>
+<key id="d27" for="graph" attr.name="LastProcessed" attr.type="string"/>
+<key id="d26" for="graph" attr.name="DateYear" attr.type="string"/>
+<key id="d25" for="graph" attr.name="NetworkDate" attr.type="string"/>
+<key id="d24" for="graph" attr.name="Transit" attr.type="long"/>
+<key id="d23" for="graph" attr.name="Developed" attr.type="long"/>
+<key id="d22" for="graph" attr.name="Creator" attr.type="string"/>
+<key id="d21" for="graph" attr.name="Layer" attr.type="string"/>
+<key id="d20" for="graph" attr.name="Access" attr.type="long"/>
+<key id="d19" for="graph" attr.name="LastAccess" attr.type="string"/>
+<key id="d18" for="graph" attr.name="DateMonth" attr.type="string"/>
+<key id="d17" for="graph" attr.name="DateModifier" attr.type="string"/>
+<key id="d16" for="graph" attr.name="SourceGitVersion" attr.type="string"/>
+<key id="d15" for="graph" attr.name="IX" attr.type="long"/>
+<key id="d14" for="graph" attr.name="Customer" attr.type="long"/>
+<key id="d13" for="graph" attr.name="ToolsetVersion" attr.type="string"/>
+<key id="d12" for="graph" attr.name="label" attr.type="string"/>
+<key id="d11" for="graph" attr.name="Commercial" attr.type="long"/>
+<key id="d10" for="graph" attr.name="Backbone" attr.type="long"/>
+<key id="d9" for="graph" attr.name="DateType" attr.type="string"/>
+<key id="d8" for="graph" attr.name="Type" attr.type="string"/>
+<key id="d7" for="graph" attr.name="Version" attr.type="string"/>
+<key id="d6" for="graph" attr.name="Source" attr.type="string"/>
+<key id="d5" for="graph" attr.name="Note" attr.type="string"/>
+<key id="d4" for="graph" attr.name="Provenance" attr.type="string"/>
+<key id="d3" for="graph" attr.name="Network" attr.type="string"/>
+<key id="d2" for="graph" attr.name="GeoExtent" attr.type="string"/>
+<key id="d1" for="graph" attr.name="GeoLocation" attr.type="string"/>
+<key id="d0" for="graph" attr.name="DateObtained" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">22/10/10</data>
+<data key="d1">Greece</data>
+<data key="d2">Country</data>
+<data key="d3">FORTHNET</data>
+<data key="d4">Primary</data>
+<data key="d5">No customer services for resale? Web site not clear.</data>
+<data key="d6">http://www.forthnet.gr/templates/sc.aspx?c=10006453</data>
+<data key="d7">1.0</data>
+<data key="d8">COM</data>
+<data key="d9">Current</data>
+<data key="d10">1</data>
+<data key="d11">0</data>
+<data key="d12">Forthnet</data>
+<data key="d13">0.3.34dev-20120328</data>
+<data key="d14">0</data>
+<data key="d15">0</data>
+<data key="d16">e278b1b</data>
+<data key="d17">=</data>
+<data key="d18">08</data>
+<data key="d19">3/08/10</data>
+<data key="d20">1</data>
+<data key="d21">IP</data>
+<data key="d22">Topology Zoo Toolset</data>
+<data key="d23">1</data>
+<data key="d24">1</data>
+<data key="d25">2010_08</data>
+<data key="d26">2010</data>
+<data key="d27">2011_09_01</data>
+<data key="d28">0</data>
+<data key="d29">Forthnet</data>
+<data key="d30">Forthnet.graphml</data>
+<data key="d31">True</data>
+<data key="d32">synthetic</data>
+<data key="d33">heterogeneous</data>
+<data key="d34">42</data>
+<node id="0">
+  <data key="d35">1</data>
+  <data key="d36">41.12278</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">0</data>
+  <data key="d40">25.39639</data>
+  <data key="d41">Komotini</data>
+  <data key="d42">0</data>
+  <data key="d43">s1</data>
+  <data key="d44">1</data>
+</node>
+<node id="1">
+  <data key="d35">1</data>
+  <data key="d36">40.8475</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">1</data>
+  <data key="d40">25.87444</data>
+  <data key="d41">Alexandroypoli</data>
+  <data key="d42">1</data>
+  <data key="d43">s2</data>
+  <data key="d44">2</data>
+</node>
+<node id="2">
+  <data key="d35">1</data>
+  <data key="d36">41.14139</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">2</data>
+  <data key="d40">24.88361</data>
+  <data key="d41">Xanthi</data>
+  <data key="d42">2</data>
+  <data key="d43">s3</data>
+  <data key="d44">3</data>
+</node>
+<node id="3">
+  <data key="d35">1</data>
+  <data key="d36">40.93972</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">3</data>
+  <data key="d40">24.40194</data>
+  <data key="d41">Kavala</data>
+  <data key="d42">3</data>
+  <data key="d43">s4</data>
+  <data key="d44">4</data>
+</node>
+<node id="4">
+  <data key="d35">0</data>
+  <data key="d39">4</data>
+  <data key="d41">Interconnection Greece</data>
+  <data key="d42">4</data>
+  <data key="d43">s5</data>
+  <data key="d44">5</data>
+</node>
+<node id="5">
+  <data key="d35">1</data>
+  <data key="d36">38.36778</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">5</data>
+  <data key="d40">26.13583</data>
+  <data key="d41">Chios</data>
+  <data key="d42">5</data>
+  <data key="d43">s6</data>
+  <data key="d44">6</data>
+</node>
+<node id="6">
+  <data key="d35">1</data>
+  <data key="d36">39.31079</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">6</data>
+  <data key="d40">26.22025</data>
+  <data key="d41">Lesbos</data>
+  <data key="d42">6</data>
+  <data key="d43">s7</data>
+  <data key="d44">7</data>
+</node>
+<node id="7">
+  <data key="d35">1</data>
+  <data key="d36">37.97945</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">7</data>
+  <data key="d40">23.71622</data>
+  <data key="d41">Athens</data>
+  <data key="d42">7</data>
+  <data key="d43">s8</data>
+  <data key="d44">8</data>
+</node>
+<node id="8">
+  <data key="d35">1</data>
+  <data key="d36">37.79139</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">8</data>
+  <data key="d40">20.89528</data>
+  <data key="d41">Zakynthos</data>
+  <data key="d42">8</data>
+  <data key="d43">s9</data>
+  <data key="d44">9</data>
+</node>
+<node id="9">
+  <data key="d35">1</data>
+  <data key="d36">40.15889</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">9</data>
+  <data key="d40">20.78472</data>
+  <data key="d41">Pyrgos</data>
+  <data key="d42">9</data>
+  <data key="d43">s10</data>
+  <data key="d44">10</data>
+</node>
+<node id="10">
+  <data key="d35">1</data>
+  <data key="d36">37.75722</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">10</data>
+  <data key="d40">26.97694</data>
+  <data key="d41">Samos</data>
+  <data key="d42">10</data>
+  <data key="d43">s11</data>
+  <data key="d44">11</data>
+</node>
+<node id="11">
+  <data key="d35">1</data>
+  <data key="d36">36.44083</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">11</data>
+  <data key="d40">28.2225</data>
+  <data key="d41">Rhodes</data>
+  <data key="d42">11</data>
+  <data key="d43">s12</data>
+  <data key="d44">12</data>
+</node>
+<node id="12">
+  <data key="d35">1</data>
+  <data key="d36">38.62139</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">12</data>
+  <data key="d40">21.40778</data>
+  <data key="d41">Agrinio</data>
+  <data key="d42">12</data>
+  <data key="d43">s13</data>
+  <data key="d44">13</data>
+</node>
+<node id="13">
+  <data key="d35">1</data>
+  <data key="d36">38.37019</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">13</data>
+  <data key="d40">21.42952</data>
+  <data key="d41">Mesologgi</data>
+  <data key="d42">13</data>
+  <data key="d43">s14</data>
+  <data key="d44">14</data>
+</node>
+<node id="14">
+  <data key="d35">1</data>
+  <data key="d36">38.95</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">14</data>
+  <data key="d40">20.75</data>
+  <data key="d41">Prevezza</data>
+  <data key="d42">14</data>
+  <data key="d43">s15</data>
+  <data key="d44">15</data>
+</node>
+<node id="15">
+  <data key="d35">1</data>
+  <data key="d36">39.16056</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">15</data>
+  <data key="d40">20.98528</data>
+  <data key="d41">Arta</data>
+  <data key="d42">15</data>
+  <data key="d43">s16</data>
+  <data key="d44">16</data>
+</node>
+<node id="16">
+  <data key="d35">1</data>
+  <data key="d36">38.9</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">16</data>
+  <data key="d40">22.43333</data>
+  <data key="d41">Lamia</data>
+  <data key="d42">16</data>
+  <data key="d43">s17</data>
+  <data key="d44">17</data>
+</node>
+<node id="17">
+  <data key="d35">1</data>
+  <data key="d36">38.31667</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">17</data>
+  <data key="d40">23.63333</data>
+  <data key="d41">Inofita</data>
+  <data key="d42">17</data>
+  <data key="d43">s18</data>
+  <data key="d44">18</data>
+</node>
+<node id="18">
+  <data key="d35">1</data>
+  <data key="d36">35.36472</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">18</data>
+  <data key="d40">24.47139</data>
+  <data key="d41">Rethymnon</data>
+  <data key="d42">18</data>
+  <data key="d43">s19</data>
+  <data key="d44">19</data>
+</node>
+<node id="19">
+  <data key="d35">1</data>
+  <data key="d36">35.05</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">19</data>
+  <data key="d40">24.86667</data>
+  <data key="d41">Moires</data>
+  <data key="d42">19</data>
+  <data key="d43">s20</data>
+  <data key="d44">20</data>
+</node>
+<node id="20">
+  <data key="d35">1</data>
+  <data key="d36">35.19139</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">20</data>
+  <data key="d40">25.71333</data>
+  <data key="d41">Ag. Nikolaos</data>
+  <data key="d42">20</data>
+  <data key="d43">s21</data>
+  <data key="d44">21</data>
+</node>
+<node id="21">
+  <data key="d35">1</data>
+  <data key="d36">35.01</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">21</data>
+  <data key="d40">25.73528</data>
+  <data key="d41">Ierapetra</data>
+  <data key="d42">21</data>
+  <data key="d43">s22</data>
+  <data key="d44">22</data>
+</node>
+<node id="22">
+  <data key="d35">1</data>
+  <data key="d36">35.2</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">22</data>
+  <data key="d40">26.09861</data>
+  <data key="d41">Siteia</data>
+  <data key="d42">22</data>
+  <data key="d43">s23</data>
+  <data key="d44">23</data>
+</node>
+<node id="23">
+  <data key="d35">1</data>
+  <data key="d36">37.94068</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">23</data>
+  <data key="d40">22.95734</data>
+  <data key="d41">Corinth</data>
+  <data key="d42">23</data>
+  <data key="d43">s24</data>
+  <data key="d44">24</data>
+</node>
+<node id="24">
+  <data key="d35">1</data>
+  <data key="d36">39.46667</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">24</data>
+  <data key="d40">22.16667</data>
+  <data key="d41">Itea</data>
+  <data key="d42">24</data>
+  <data key="d43">s25</data>
+  <data key="d44">25</data>
+</node>
+<node id="25">
+  <data key="d35">1</data>
+  <data key="d36">41.00167</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">25</data>
+  <data key="d40">22.28611</data>
+  <data key="d41">Livadia</data>
+  <data key="d42">25</data>
+  <data key="d43">s26</data>
+  <data key="d44">26</data>
+</node>
+<node id="26">
+  <data key="d35">1</data>
+  <data key="d36">40.51667</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">26</data>
+  <data key="d40">21.26667</data>
+  <data key="d41">Kastoria</data>
+  <data key="d42">26</data>
+  <data key="d43">s27</data>
+  <data key="d44">27</data>
+</node>
+<node id="27">
+  <data key="d35">1</data>
+  <data key="d36">39.63722</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">27</data>
+  <data key="d40">22.42028</data>
+  <data key="d41">Larissa</data>
+  <data key="d42">27</data>
+  <data key="d43">s28</data>
+  <data key="d44">28</data>
+</node>
+<node id="28">
+  <data key="d35">1</data>
+  <data key="d36">38.8275</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">28</data>
+  <data key="d40">20.70194</data>
+  <data key="d41">Lefkada</data>
+  <data key="d42">28</data>
+  <data key="d43">s29</data>
+  <data key="d44">29</data>
+</node>
+<node id="29">
+  <data key="d35">1</data>
+  <data key="d36">39.9225</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">29</data>
+  <data key="d40">21.80278</data>
+  <data key="d41">Grevena</data>
+  <data key="d42">29</data>
+  <data key="d43">s30</data>
+  <data key="d44">30</data>
+</node>
+<node id="30">
+  <data key="d35">1</data>
+  <data key="d36">39.50389</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">30</data>
+  <data key="d40">20.26556</data>
+  <data key="d41">Igoumenitsa</data>
+  <data key="d42">30</data>
+  <data key="d43">s31</data>
+  <data key="d44">31</data>
+</node>
+<node id="31">
+  <data key="d35">1</data>
+  <data key="d36">38.18109</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">31</data>
+  <data key="d40">20.48903</data>
+  <data key="d41">Argostoli</data>
+  <data key="d42">31</data>
+  <data key="d43">s32</data>
+  <data key="d44">32</data>
+</node>
+<node id="32">
+  <data key="d35">0</data>
+  <data key="d39">32</data>
+  <data key="d41">Internet</data>
+  <data key="d42">32</data>
+  <data key="d43">s33</data>
+  <data key="d44">33</data>
+</node>
+<node id="33">
+  <data key="d35">1</data>
+  <data key="d36">38.24444</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">33</data>
+  <data key="d40">21.73444</data>
+  <data key="d41">Patra</data>
+  <data key="d42">33</data>
+  <data key="d43">s34</data>
+  <data key="d44">34</data>
+</node>
+<node id="34">
+  <data key="d35">1</data>
+  <data key="d36">39.16227</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">34</data>
+  <data key="d40">23.49089</data>
+  <data key="d41">Sklathos</data>
+  <data key="d42">34</data>
+  <data key="d43">s35</data>
+  <data key="d44">35</data>
+</node>
+<node id="35">
+  <data key="d35">1</data>
+  <data key="d36">38.46361</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">35</data>
+  <data key="d40">23.59944</data>
+  <data key="d41">Chalkida</data>
+  <data key="d42">35</data>
+  <data key="d43">s36</data>
+  <data key="d44">36</data>
+</node>
+<node id="36">
+  <data key="d35">1</data>
+  <data key="d36">39.36556</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">36</data>
+  <data key="d40">21.92167</data>
+  <data key="d41">Karditsa</data>
+  <data key="d42">36</data>
+  <data key="d43">s37</data>
+  <data key="d44">37</data>
+</node>
+<node id="37">
+  <data key="d35">1</data>
+  <data key="d36">39.36667</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">37</data>
+  <data key="d40">22.94583</data>
+  <data key="d41">Volos</data>
+  <data key="d42">37</data>
+  <data key="d43">s38</data>
+  <data key="d44">38</data>
+</node>
+<node id="38">
+  <data key="d35">1</data>
+  <data key="d36">38.91667</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">38</data>
+  <data key="d40">21.78333</data>
+  <data key="d41">Karpenisi</data>
+  <data key="d42">38</data>
+  <data key="d43">s39</data>
+  <data key="d44">39</data>
+</node>
+<node id="39">
+  <data key="d35">1</data>
+  <data key="d36">39.55528</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">39</data>
+  <data key="d40">21.7675</data>
+  <data key="d41">Trikana</data>
+  <data key="d42">39</data>
+  <data key="d43">s40</data>
+  <data key="d44">40</data>
+</node>
+<node id="40">
+  <data key="d35">1</data>
+  <data key="d36">39.62</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">40</data>
+  <data key="d40">19.91972</data>
+  <data key="d41">Corfu</data>
+  <data key="d42">40</data>
+  <data key="d43">s41</data>
+  <data key="d44">41</data>
+</node>
+<node id="41">
+  <data key="d35">1</data>
+  <data key="d36">39.6675</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">41</data>
+  <data key="d40">20.85083</data>
+  <data key="d41">Ioaninna</data>
+  <data key="d42">41</data>
+  <data key="d43">s42</data>
+  <data key="d44">42</data>
+</node>
+<node id="42">
+  <data key="d35">1</data>
+  <data key="d36">35.30903</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">42</data>
+  <data key="d40">25.37112</data>
+  <data key="d41">Hersonlssos</data>
+  <data key="d42">42</data>
+  <data key="d43">s43</data>
+  <data key="d44">43</data>
+</node>
+<node id="43">
+  <data key="d35">1</data>
+  <data key="d36">35.32787</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">43</data>
+  <data key="d40">25.14341</data>
+  <data key="d41">Heraklion</data>
+  <data key="d42">43</data>
+  <data key="d43">s44</data>
+  <data key="d44">44</data>
+</node>
+<node id="44">
+  <data key="d35">1</data>
+  <data key="d36">37.63333</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">44</data>
+  <data key="d40">22.73333</data>
+  <data key="d41">Argos</data>
+  <data key="d42">44</data>
+  <data key="d43">s45</data>
+  <data key="d44">45</data>
+</node>
+<node id="45">
+  <data key="d35">1</data>
+  <data key="d36">37.45</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">45</data>
+  <data key="d40">24.93333</data>
+  <data key="d41">Syros</data>
+  <data key="d42">45</data>
+  <data key="d43">s46</data>
+  <data key="d44">46</data>
+</node>
+<node id="46">
+  <data key="d35">1</data>
+  <data key="d36">37.44529</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">46</data>
+  <data key="d40">25.32872</data>
+  <data key="d41">Mykonos</data>
+  <data key="d42">46</data>
+  <data key="d43">s47</data>
+  <data key="d44">47</data>
+</node>
+<node id="47">
+  <data key="d35">1</data>
+  <data key="d36">36.38613</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">47</data>
+  <data key="d40">25.42959</data>
+  <data key="d41">Santorini</data>
+  <data key="d42">47</data>
+  <data key="d43">s48</data>
+  <data key="d44">48</data>
+</node>
+<node id="48">
+  <data key="d35">1</data>
+  <data key="d36">35.51222</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">48</data>
+  <data key="d40">24.01556</data>
+  <data key="d41">Chania</data>
+  <data key="d42">48</data>
+  <data key="d43">s49</data>
+  <data key="d44">49</data>
+</node>
+<node id="49">
+  <data key="d35">1</data>
+  <data key="d36">37.07333</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">49</data>
+  <data key="d40">22.42972</data>
+  <data key="d41">Sparta</data>
+  <data key="d42">49</data>
+  <data key="d43">s50</data>
+  <data key="d44">50</data>
+</node>
+<node id="50">
+  <data key="d35">1</data>
+  <data key="d36">37.03889</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">50</data>
+  <data key="d40">22.11417</data>
+  <data key="d41">Kalamata</data>
+  <data key="d42">50</data>
+  <data key="d43">s51</data>
+  <data key="d44">51</data>
+</node>
+<node id="51">
+  <data key="d35">1</data>
+  <data key="d36">37.50889</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">51</data>
+  <data key="d40">22.37944</data>
+  <data key="d41">Tripoli</data>
+  <data key="d42">51</data>
+  <data key="d43">s52</data>
+  <data key="d44">52</data>
+</node>
+<node id="52">
+  <data key="d35">1</data>
+  <data key="d36">40.37444</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">52</data>
+  <data key="d40">23.43833</data>
+  <data key="d41">Polygyros</data>
+  <data key="d42">52</data>
+  <data key="d43">s53</data>
+  <data key="d44">53</data>
+</node>
+<node id="53">
+  <data key="d35">1</data>
+  <data key="d36">41.15444</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">53</data>
+  <data key="d40">24.13944</data>
+  <data key="d41">Drama</data>
+  <data key="d42">53</data>
+  <data key="d43">s54</data>
+  <data key="d44">54</data>
+</node>
+<node id="54">
+  <data key="d35">1</data>
+  <data key="d36">41.08556</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">54</data>
+  <data key="d40">23.54972</data>
+  <data key="d41">Serres</data>
+  <data key="d42">54</data>
+  <data key="d43">s55</data>
+  <data key="d44">55</data>
+</node>
+<node id="55">
+  <data key="d35">1</data>
+  <data key="d36">40.64028</data>
+  <data key="d37">Greece</data>
+  <data key="d38">Main PoP</data>
+  <data key="d39">55</data>
+  <data key="d40">22.94389</data>
+  <data key="d41">Thessaloniki</data>
+  <data key="d42">55</data>
+  <data key="d43">s56</data>
+  <data key="d44">56</data>
+</node>
+<node id="56">
+  <data key="d35">1</data>
+  <data key="d36">40.99194</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">56</data>
+  <data key="d40">22.87083</data>
+  <data key="d41">Kilkis</data>
+  <data key="d42">56</data>
+  <data key="d43">s57</data>
+  <data key="d44">57</data>
+</node>
+<node id="57">
+  <data key="d35">1</data>
+  <data key="d36">40.80056</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">57</data>
+  <data key="d40">22.04722</data>
+  <data key="d41">Edessa</data>
+  <data key="d42">57</data>
+  <data key="d43">s58</data>
+  <data key="d44">58</data>
+</node>
+<node id="58">
+  <data key="d35">1</data>
+  <data key="d36">40.78197</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">58</data>
+  <data key="d40">21.40981</data>
+  <data key="d41">Florina</data>
+  <data key="d42">58</data>
+  <data key="d43">s59</data>
+  <data key="d44">59</data>
+</node>
+<node id="59">
+  <data key="d35">1</data>
+  <data key="d36">40.52333</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">59</data>
+  <data key="d40">22.20361</data>
+  <data key="d41">Verola</data>
+  <data key="d42">59</data>
+  <data key="d43">s60</data>
+  <data key="d44">60</data>
+</node>
+<node id="60">
+  <data key="d35">1</data>
+  <data key="d36">40.30111</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">60</data>
+  <data key="d40">21.78639</data>
+  <data key="d41">Kozani</data>
+  <data key="d42">60</data>
+  <data key="d43">s61</data>
+  <data key="d44">61</data>
+</node>
+<node id="61">
+  <data key="d35">1</data>
+  <data key="d36">40.27194</data>
+  <data key="d37">Greece</data>
+  <data key="d38">PoP</data>
+  <data key="d39">61</data>
+  <data key="d40">22.5025</data>
+  <data key="d41">Katerina</data>
+  <data key="d42">61</data>
+  <data key="d43">s62</data>
+  <data key="d44">62</data>
+</node>
+<edge source="0" target="55">
+  <data key="d45">e9</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="1" target="55">
+  <data key="d45">e10</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="2" target="3">
+  <data key="d45">e14</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="3" target="53">
+  <data key="d45">e13</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="3" target="55">
+  <data key="d45">e8</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="4" target="7">
+  <data key="d50">11</data>
+  <data key="d51">11 Gbps</data>
+  <data key="d52">G</data>
+  <data key="d53">11000000000.0</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="5" target="7">
+  <data key="d45">e25</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="6" target="7">
+  <data key="d45">e15</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="32">
+  <data key="d50">28</data>
+  <data key="d51">28 Gbps</data>
+  <data key="d52">G</data>
+  <data key="d53">28000000000.0</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="33">
+  <data key="d45">e22</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="35">
+  <data key="d45">e21</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="41">
+  <data key="d45">e29</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="10">
+  <data key="d45">e26</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="11">
+  <data key="d45">e27</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="45">
+  <data key="d45">e30</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="46">
+  <data key="d45">e34</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="47">
+  <data key="d45">e28</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="16">
+  <data key="d45">e19</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="17">
+  <data key="d45">e20</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="51">
+  <data key="d45">e31</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="43">
+  <data key="d45">e33</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="55">
+  <data key="d45">e11</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="24">
+  <data key="d45">e17</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="25">
+  <data key="d45">e18</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="27">
+  <data key="d45">e32</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="23">
+  <data key="d45">e16</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="8" target="33">
+  <data key="d45">e60</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="9" target="33">
+  <data key="d45">e61</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="12" target="33">
+  <data key="d45">e56</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="13" target="33">
+  <data key="d45">e57</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="14" target="41">
+  <data key="d45">e53</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="15" target="41">
+  <data key="d45">e54</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="18" target="43">
+  <data key="d45">e41</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="19" target="43">
+  <data key="d45">e39</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="20" target="42">
+  <data key="d45">e42</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="20" target="21">
+  <data key="d45">e43</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="20" target="22">
+  <data key="d45">e44</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="26" target="41">
+  <data key="d45">e55</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="27" target="39">
+  <data key="d45">e48</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="27" target="36">
+  <data key="d45">e47</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="27" target="37">
+  <data key="d45">e46</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="27" target="38">
+  <data key="d45">e49</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="28" target="33">
+  <data key="d45">e58</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="29" target="41">
+  <data key="d45">e52</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="30" target="41">
+  <data key="d45">e51</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="31" target="33">
+  <data key="d45">e59</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="32" target="55">
+  <data key="d50">15</data>
+  <data key="d51">15 Gbps</data>
+  <data key="d52">G</data>
+  <data key="d53">15000000000.0</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="34" target="35">
+  <data key="d45">e45</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="40" target="41">
+  <data key="d45">e50</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="42" target="43">
+  <data key="d45">e40</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="43" target="48">
+  <data key="d45">e38</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="44" target="51">
+  <data key="d45">e35</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="49" target="51">
+  <data key="d45">e37</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="50" target="51">
+  <data key="d45">e36</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="52" target="55">
+  <data key="d45">e7</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="54" target="55">
+  <data key="d45">e0</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="55" target="56">
+  <data key="d45">e1</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="55" target="57">
+  <data key="d45">e2</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="55" target="58">
+  <data key="d45">e3</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="55" target="59">
+  <data key="d45">e4</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="55" target="60">
+  <data key="d45">e5</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="55" target="61">
+  <data key="d45">e6</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+</graph></graphml>

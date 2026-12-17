@@ -1,0 +1,403 @@
+{
+  "cleaning_report": {
+    "topology_id": "KentmanFeb2008",
+    "source_file": "KentmanFeb2008.graphml",
+    "raw_nodes": 26,
+    "raw_edges": 28,
+    "is_multigraph": true,
+    "is_directed": false,
+    "parallel_edges_collapsed": 1,
+    "self_loops_removed": 0,
+    "raw_components": 1,
+    "disconnected_nodes_removed": [],
+    "disconnected_edges_removed": 0,
+    "cleaned_nodes": 26,
+    "cleaned_edges": 27,
+    "node_to_switch": {
+      "0": {
+        "switch_id": "s1",
+        "dpid": 1,
+        "label": "UCCA-C"
+      },
+      "1": {
+        "switch_id": "s2",
+        "dpid": 2,
+        "label": "Canterbury College"
+      },
+      "2": {
+        "switch_id": "s3",
+        "dpid": 3,
+        "label": "Medway ACL"
+      },
+      "3": {
+        "switch_id": "s4",
+        "dpid": 4,
+        "label": "Mid Kent College"
+      },
+      "4": {
+        "switch_id": "s5",
+        "dpid": 5,
+        "label": "South Kent College - Ashford"
+      },
+      "5": {
+        "switch_id": "s6",
+        "dpid": 6,
+        "label": "KIAD-O"
+      },
+      "6": {
+        "switch_id": "s7",
+        "dpid": 7,
+        "label": "Thanet College"
+      },
+      "7": {
+        "switch_id": "s8",
+        "dpid": 8,
+        "label": "Hilderstone College"
+      },
+      "8": {
+        "switch_id": "s9",
+        "dpid": 9,
+        "label": "Kent ACL"
+      },
+      "9": {
+        "switch_id": "s10",
+        "dpid": 10,
+        "label": "Hadlow College"
+      },
+      "10": {
+        "switch_id": "s11",
+        "dpid": 11,
+        "label": "University College Folkestone"
+      },
+      "11": {
+        "switch_id": "s12",
+        "dpid": 12,
+        "label": "Kent Community Network (Schools, etc)"
+      },
+      "12": {
+        "switch_id": "s13",
+        "dpid": 13,
+        "label": "UoK-C"
+      },
+      "13": {
+        "switch_id": "s14",
+        "dpid": 14,
+        "label": "West Kent College"
+      },
+      "14": {
+        "switch_id": "s15",
+        "dpid": 15,
+        "label": "Hadlow College Mottingham"
+      },
+      "15": {
+        "switch_id": "s16",
+        "dpid": 16,
+        "label": "IFS School of Finance"
+      },
+      "16": {
+        "switch_id": "s17",
+        "dpid": 17,
+        "label": "NW Kent College - Dartford"
+      },
+      "17": {
+        "switch_id": "s18",
+        "dpid": 18,
+        "label": "KIAD-R"
+      },
+      "18": {
+        "switch_id": "s19",
+        "dpid": 19,
+        "label": "UoG-AH"
+      },
+      "19": {
+        "switch_id": "s20",
+        "dpid": 20,
+        "label": "University of Greenwich"
+      },
+      "20": {
+        "switch_id": "s21",
+        "dpid": 21,
+        "label": "CCCU-C"
+      },
+      "21": {
+        "switch_id": "s22",
+        "dpid": 22,
+        "label": "IC-Wye"
+      },
+      "22": {
+        "switch_id": "s23",
+        "dpid": 23,
+        "label": "EIS-Maidstone"
+      },
+      "23": {
+        "switch_id": "s24",
+        "dpid": 24,
+        "label": "CCCU-S"
+      },
+      "24": {
+        "switch_id": "s25",
+        "dpid": 25,
+        "label": "CCCU-T"
+      },
+      "25": {
+        "switch_id": "s26",
+        "dpid": 26,
+        "label": "Dorton College"
+      }
+    },
+    "notes": [
+      "Converted multigraph to simple undirected graph.",
+      "Collapsed 1 parallel or reciprocal edges."
+    ]
+  },
+  "capacity_metadata": {
+    "capacity_source": "synthetic",
+    "capacity_profile": "heterogeneous",
+    "capacity_seed": 42
+  },
+  "edges": [
+    {
+      "u": "0",
+      "v": "12",
+      "u_switch": "s1",
+      "v_switch": "s13",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "1",
+      "v": "12",
+      "u_switch": "s2",
+      "v_switch": "s13",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "10",
+      "v": "21",
+      "u_switch": "s11",
+      "v_switch": "s22",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "11",
+      "v": "12",
+      "u_switch": "s12",
+      "v_switch": "s13",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "11",
+      "v": "22",
+      "u_switch": "s12",
+      "v_switch": "s23",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "12",
+      "v": "15",
+      "u_switch": "s13",
+      "v_switch": "s16",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "12",
+      "v": "19",
+      "u_switch": "s13",
+      "v_switch": "s20",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "12",
+      "v": "20",
+      "u_switch": "s13",
+      "v_switch": "s21",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "12",
+      "v": "21",
+      "u_switch": "s13",
+      "v_switch": "s22",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "12",
+      "v": "24",
+      "u_switch": "s13",
+      "v_switch": "s25",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "13",
+      "v": "23",
+      "u_switch": "s14",
+      "v_switch": "s24",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "14",
+      "v": "18",
+      "u_switch": "s15",
+      "v_switch": "s19",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "16",
+      "v": "18",
+      "u_switch": "s17",
+      "v_switch": "s19",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "17",
+      "v": "19",
+      "u_switch": "s18",
+      "v_switch": "s20",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "18",
+      "v": "19",
+      "u_switch": "s19",
+      "v_switch": "s20",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "19",
+      "u_switch": "s3",
+      "v_switch": "s20",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "19",
+      "v": "22",
+      "u_switch": "s20",
+      "v_switch": "s23",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "19",
+      "v": "25",
+      "u_switch": "s20",
+      "v_switch": "s26",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "3",
+      "v": "19",
+      "u_switch": "s4",
+      "v_switch": "s20",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "8",
+      "v": "19",
+      "u_switch": "s9",
+      "v_switch": "s20",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "21",
+      "v": "22",
+      "u_switch": "s22",
+      "v_switch": "s23",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "21",
+      "u_switch": "s5",
+      "v_switch": "s22",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "22",
+      "v": "23",
+      "u_switch": "s23",
+      "v_switch": "s24",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "5",
+      "v": "22",
+      "u_switch": "s6",
+      "v_switch": "s23",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "9",
+      "v": "23",
+      "u_switch": "s10",
+      "v_switch": "s24",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "6",
+      "v": "24",
+      "u_switch": "s7",
+      "v_switch": "s25",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "7",
+      "v": "24",
+      "u_switch": "s8",
+      "v_switch": "s25",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    }
+  ]
+}

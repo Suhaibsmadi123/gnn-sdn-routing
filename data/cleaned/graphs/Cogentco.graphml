@@ -1,0 +1,4125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d52" for="edge" attr.name="LinkLabel" attr.type="string"/>
+<key id="d51" for="edge" attr.name="capacity_source" attr.type="string"/>
+<key id="d50" for="edge" attr.name="delay_ms" attr.type="double"/>
+<key id="d49" for="edge" attr.name="capacity_mbps" attr.type="long"/>
+<key id="d48" for="edge" attr.name="key" attr.type="long"/>
+<key id="d47" for="edge" attr.name="id" attr.type="string"/>
+<key id="d46" for="node" attr.name="hyperedge" attr.type="long"/>
+<key id="d45" for="node" attr.name="geocode_append" attr.type="string"/>
+<key id="d44" for="node" attr.name="dpid" attr.type="long"/>
+<key id="d43" for="node" attr.name="switch_id" attr.type="string"/>
+<key id="d42" for="node" attr.name="original_node_id" attr.type="string"/>
+<key id="d41" for="node" attr.name="label" attr.type="string"/>
+<key id="d40" for="node" attr.name="Longitude" attr.type="double"/>
+<key id="d39" for="node" attr.name="id" attr.type="long"/>
+<key id="d38" for="node" attr.name="type" attr.type="string"/>
+<key id="d37" for="node" attr.name="Country" attr.type="string"/>
+<key id="d36" for="node" attr.name="Latitude" attr.type="double"/>
+<key id="d35" for="node" attr.name="Internal" attr.type="long"/>
+<key id="d34" for="graph" attr.name="capacity_seed" attr.type="long"/>
+<key id="d33" for="graph" attr.name="capacity_profile" attr.type="string"/>
+<key id="d32" for="graph" attr.name="capacity_source" attr.type="string"/>
+<key id="d31" for="graph" attr.name="cleaned" attr.type="boolean"/>
+<key id="d30" for="graph" attr.name="source_file" attr.type="string"/>
+<key id="d29" for="graph" attr.name="topology_id" attr.type="string"/>
+<key id="d28" for="graph" attr.name="Testbed" attr.type="long"/>
+<key id="d27" for="graph" attr.name="LastProcessed" attr.type="string"/>
+<key id="d26" for="graph" attr.name="DateYear" attr.type="string"/>
+<key id="d25" for="graph" attr.name="NetworkDate" attr.type="string"/>
+<key id="d24" for="graph" attr.name="Transit" attr.type="long"/>
+<key id="d23" for="graph" attr.name="Developed" attr.type="long"/>
+<key id="d22" for="graph" attr.name="Creator" attr.type="string"/>
+<key id="d21" for="graph" attr.name="Layer" attr.type="string"/>
+<key id="d20" for="graph" attr.name="Access" attr.type="long"/>
+<key id="d19" for="graph" attr.name="LastAccess" attr.type="string"/>
+<key id="d18" for="graph" attr.name="DateMonth" attr.type="string"/>
+<key id="d17" for="graph" attr.name="DateModifier" attr.type="string"/>
+<key id="d16" for="graph" attr.name="SourceGitVersion" attr.type="string"/>
+<key id="d15" for="graph" attr.name="IX" attr.type="long"/>
+<key id="d14" for="graph" attr.name="Customer" attr.type="long"/>
+<key id="d13" for="graph" attr.name="ToolsetVersion" attr.type="string"/>
+<key id="d12" for="graph" attr.name="label" attr.type="string"/>
+<key id="d11" for="graph" attr.name="Commercial" attr.type="long"/>
+<key id="d10" for="graph" attr.name="Backbone" attr.type="long"/>
+<key id="d9" for="graph" attr.name="Type" attr.type="string"/>
+<key id="d8" for="graph" attr.name="DateType" attr.type="string"/>
+<key id="d7" for="graph" attr.name="Version" attr.type="string"/>
+<key id="d6" for="graph" attr.name="Source" attr.type="string"/>
+<key id="d5" for="graph" attr.name="Note" attr.type="string"/>
+<key id="d4" for="graph" attr.name="Provenance" attr.type="string"/>
+<key id="d3" for="graph" attr.name="Network" attr.type="string"/>
+<key id="d2" for="graph" attr.name="GeoExtent" attr.type="string"/>
+<key id="d1" for="graph" attr.name="GeoLocation" attr.type="string"/>
+<key id="d0" for="graph" attr.name="DateObtained" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">19/10/10</data>
+<data key="d1">USA, Europe</data>
+<data key="d2">Country+</data>
+<data key="d3">Cogent </data>
+<data key="d4">Primary</data>
+<data key="d5">Contains Aleron</data>
+<data key="d6">http://www.cogentco.com/us/network_map.php</data>
+<data key="d7">1.0</data>
+<data key="d8">Current</data>
+<data key="d9">COM</data>
+<data key="d10">1</data>
+<data key="d11">0</data>
+<data key="d12">Cogentco</data>
+<data key="d13">0.3.34dev-20120328</data>
+<data key="d14">1</data>
+<data key="d15">0</data>
+<data key="d16">e278b1b</data>
+<data key="d17">=</data>
+<data key="d18">08</data>
+<data key="d19">3/08/10</data>
+<data key="d20">0</data>
+<data key="d21">IP</data>
+<data key="d22">Topology Zoo Toolset</data>
+<data key="d23">1</data>
+<data key="d24">1</data>
+<data key="d25">2010_08</data>
+<data key="d26">2010</data>
+<data key="d27">2011_09_01</data>
+<data key="d28">0</data>
+<data key="d29">Cogentco</data>
+<data key="d30">Cogentco.graphml</data>
+<data key="d31">True</data>
+<data key="d32">synthetic</data>
+<data key="d33">heterogeneous</data>
+<data key="d34">42</data>
+<node id="0">
+  <data key="d35">1</data>
+  <data key="d36">45.74944</data>
+  <data key="d37">Romania</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">0</data>
+  <data key="d40">21.22722</data>
+  <data key="d41">Timisoara</data>
+  <data key="d42">0</data>
+  <data key="d43">s1</data>
+  <data key="d44">1</data>
+</node>
+<node id="1">
+  <data key="d35">1</data>
+  <data key="d36">44.43225</data>
+  <data key="d37">Romania</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">1</data>
+  <data key="d40">26.10626</data>
+  <data key="d41">Bucharest</data>
+  <data key="d42">1</data>
+  <data key="d43">s2</data>
+  <data key="d44">2</data>
+</node>
+<node id="2">
+  <data key="d35">1</data>
+  <data key="d36">50.0</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">2</data>
+  <data key="d40">8.27111</data>
+  <data key="d41">Mainz-Wiesbaden</data>
+  <data key="d42">2</data>
+  <data key="d43">s3</data>
+  <data key="d44">3</data>
+</node>
+<node id="3">
+  <data key="d35">1</data>
+  <data key="d36">49.48833</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">3</data>
+  <data key="d40">8.46472</data>
+  <data key="d41">Mannheim</data>
+  <data key="d42">3</data>
+  <data key="d43">s4</data>
+  <data key="d44">4</data>
+</node>
+<node id="4">
+  <data key="d35">1</data>
+  <data key="d36">48.78232</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">4</data>
+  <data key="d40">9.17702</data>
+  <data key="d41">Stuttgart</data>
+  <data key="d42">4</data>
+  <data key="d43">s5</data>
+  <data key="d44">5</data>
+</node>
+<node id="5">
+  <data key="d35">1</data>
+  <data key="d36">49.44778</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">5</data>
+  <data key="d40">11.06833</data>
+  <data key="d41">Nuremberg</data>
+  <data key="d42">5</data>
+  <data key="d43">s6</data>
+  <data key="d44">6</data>
+</node>
+<node id="6">
+  <data key="d35">1</data>
+  <data key="d36">48.13743</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">6</data>
+  <data key="d40">11.57549</data>
+  <data key="d41">Munich</data>
+  <data key="d42">6</data>
+  <data key="d43">s7</data>
+  <data key="d44">7</data>
+</node>
+<node id="7">
+  <data key="d35">1</data>
+  <data key="d36">48.20849</data>
+  <data key="d37">Austria</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">7</data>
+  <data key="d40">16.37208</data>
+  <data key="d41">Vienna</data>
+  <data key="d42">7</data>
+  <data key="d43">s8</data>
+  <data key="d44">8</data>
+</node>
+<node id="8">
+  <data key="d35">1</data>
+  <data key="d36">48.14816</data>
+  <data key="d37">Slovakia</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">8</data>
+  <data key="d40">17.10674</data>
+  <data key="d41">Bratislava</data>
+  <data key="d42">8</data>
+  <data key="d43">s9</data>
+  <data key="d44">9</data>
+</node>
+<node id="9">
+  <data key="d35">1</data>
+  <data key="d36">47.49801</data>
+  <data key="d37">Hungary</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">9</data>
+  <data key="d40">19.03991</data>
+  <data key="d41">Budapest</data>
+  <data key="d42">9</data>
+  <data key="d43">s10</data>
+  <data key="d44">10</data>
+</node>
+<node id="10">
+  <data key="d35">1</data>
+  <data key="d36">43.0389</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">10</data>
+  <data key="d40">-87.90647</data>
+  <data key="d41">Milwaukee</data>
+  <data key="d42">10</data>
+  <data key="d43">s11</data>
+  <data key="d44">11</data>
+</node>
+<node id="11">
+  <data key="d35">1</data>
+  <data key="d36">44.97997</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">11</data>
+  <data key="d40">-93.26384</data>
+  <data key="d41">Minneapolis</data>
+  <data key="d42">11</data>
+  <data key="d43">s12</data>
+  <data key="d44">12</data>
+</node>
+<node id="12">
+  <data key="d35">1</data>
+  <data key="d36">41.68338</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">12</data>
+  <data key="d40">-86.25001</data>
+  <data key="d41">South Bend</data>
+  <data key="d42">12</data>
+  <data key="d43">s13</data>
+  <data key="d44">13</data>
+</node>
+<node id="13">
+  <data key="d35">1</data>
+  <data key="d36">41.85003</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">13</data>
+  <data key="d40">-87.65005</data>
+  <data key="d41">Chicago</data>
+  <data key="d42">13</data>
+  <data key="d43">s14</data>
+  <data key="d44">14</data>
+</node>
+<node id="14">
+  <data key="d35">1</data>
+  <data key="d36">39.11417</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">14</data>
+  <data key="d40">-94.62746</data>
+  <data key="d41">Kansas City</data>
+  <data key="d42">14</data>
+  <data key="d43">s15</data>
+  <data key="d44">15</data>
+</node>
+<node id="15">
+  <data key="d35">1</data>
+  <data key="d36">38.62727</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">15</data>
+  <data key="d40">-90.19789</data>
+  <data key="d41">St Louis</data>
+  <data key="d42">15</data>
+  <data key="d43">s16</data>
+  <data key="d44">16</data>
+</node>
+<node id="16">
+  <data key="d35">1</data>
+  <data key="d36">41.60054</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">16</data>
+  <data key="d40">-93.60911</data>
+  <data key="d41">Des Moines</data>
+  <data key="d42">16</data>
+  <data key="d43">s17</data>
+  <data key="d44">17</data>
+</node>
+<node id="17">
+  <data key="d35">1</data>
+  <data key="d36">41.25861</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">17</data>
+  <data key="d40">-95.93779</data>
+  <data key="d41">Omaha</data>
+  <data key="d42">17</data>
+  <data key="d43">s18</data>
+  <data key="d44">18</data>
+</node>
+<node id="18">
+  <data key="d35">1</data>
+  <data key="d36">38.25424</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">18</data>
+  <data key="d40">-85.75941</data>
+  <data key="d41">Louisville</data>
+  <data key="d42">18</data>
+  <data key="d43">s19</data>
+  <data key="d44">19</data>
+</node>
+<node id="19">
+  <data key="d35">1</data>
+  <data key="d36">36.16589</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">19</data>
+  <data key="d40">-86.78444</data>
+  <data key="d41">Nashville</data>
+  <data key="d42">19</data>
+  <data key="d43">s20</data>
+  <data key="d44">20</data>
+</node>
+<node id="20">
+  <data key="d35">1</data>
+  <data key="d36">43.54111</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">20</data>
+  <data key="d40">-5.66444</data>
+  <data key="d41">Gijon</data>
+  <data key="d42">20</data>
+  <data key="d43">s21</data>
+  <data key="d44">21</data>
+</node>
+<node id="21">
+  <data key="d35">1</data>
+  <data key="d36">43.46472</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">21</data>
+  <data key="d40">-3.80444</data>
+  <data key="d41">Santander</data>
+  <data key="d42">21</data>
+  <data key="d43">s22</data>
+  <data key="d44">22</data>
+</node>
+<node id="22">
+  <data key="d35">1</data>
+  <data key="d36">42.23333</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">22</data>
+  <data key="d40">-8.71667</data>
+  <data key="d41">Vigo</data>
+  <data key="d42">22</data>
+  <data key="d43">s23</data>
+  <data key="d44">23</data>
+</node>
+<node id="23">
+  <data key="d35">1</data>
+  <data key="d36">42.6</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">23</data>
+  <data key="d40">-5.56667</data>
+  <data key="d41">Leon</data>
+  <data key="d42">23</data>
+  <data key="d43">s24</data>
+  <data key="d44">24</data>
+</node>
+<node id="24">
+  <data key="d35">1</data>
+  <data key="d36">41.65606</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">24</data>
+  <data key="d40">-0.87734</data>
+  <data key="d41">Zaragoza</data>
+  <data key="d42">24</data>
+  <data key="d43">s25</data>
+  <data key="d44">25</data>
+</node>
+<node id="25">
+  <data key="d35">1</data>
+  <data key="d36">41.38879</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">25</data>
+  <data key="d40">2.15899</data>
+  <data key="d41">Barcelona</data>
+  <data key="d42">25</data>
+  <data key="d43">s26</data>
+  <data key="d44">26</data>
+</node>
+<node id="26">
+  <data key="d35">1</data>
+  <data key="d36">43.26271</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">26</data>
+  <data key="d40">-2.92528</data>
+  <data key="d41">Bilbao</data>
+  <data key="d42">26</data>
+  <data key="d43">s27</data>
+  <data key="d44">27</data>
+</node>
+<node id="27">
+  <data key="d35">1</data>
+  <data key="d36">42.46667</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">27</data>
+  <data key="d40">-2.45</data>
+  <data key="d41">Logrono</data>
+  <data key="d42">27</data>
+  <data key="d43">s28</data>
+  <data key="d44">28</data>
+</node>
+<node id="28">
+  <data key="d35">1</data>
+  <data key="d36">40.65</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">28</data>
+  <data key="d40">-4.7</data>
+  <data key="d41">Avila</data>
+  <data key="d42">28</data>
+  <data key="d43">s29</data>
+  <data key="d44">29</data>
+</node>
+<node id="29">
+  <data key="d35">1</data>
+  <data key="d36">43.31283</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">29</data>
+  <data key="d40">-1.97499</data>
+  <data key="d41">San Sebastian</data>
+  <data key="d42">29</data>
+  <data key="d43">s30</data>
+  <data key="d44">30</data>
+</node>
+<node id="30">
+  <data key="d35">1</data>
+  <data key="d36">39.76838</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">30</data>
+  <data key="d40">-86.15804</data>
+  <data key="d41">Indianapolis</data>
+  <data key="d42">30</data>
+  <data key="d43">s31</data>
+  <data key="d44">31</data>
+</node>
+<node id="31">
+  <data key="d35">1</data>
+  <data key="d36">39.162</data>
+  <data key="d37">United States</data>
+  <data key="d38">Off-Net Market</data>
+  <data key="d39">31</data>
+  <data key="d40">-84.45689</data>
+  <data key="d41">Cincinnati</data>
+  <data key="d42">31</data>
+  <data key="d43">s32</data>
+  <data key="d44">32</data>
+</node>
+<node id="32">
+  <data key="d45">US</data>
+  <data key="d37">United States</data>
+  <data key="d40">-83.55521</data>
+  <data key="d41">Toledo</data>
+  <data key="d35">1</data>
+  <data key="d36">41.66394</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">32</data>
+  <data key="d42">32</data>
+  <data key="d43">s33</data>
+  <data key="d44">33</data>
+</node>
+<node id="33">
+  <data key="d35">1</data>
+  <data key="d36">42.33143</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">33</data>
+  <data key="d40">-83.04575</data>
+  <data key="d41">Detroit</data>
+  <data key="d42">33</data>
+  <data key="d43">s34</data>
+  <data key="d44">34</data>
+</node>
+<node id="34">
+  <data key="d35">1</data>
+  <data key="d36">39.75895</data>
+  <data key="d37">United States</data>
+  <data key="d38">Off-Net Market</data>
+  <data key="d39">34</data>
+  <data key="d40">-84.19161</data>
+  <data key="d41">Dayton</data>
+  <data key="d42">34</data>
+  <data key="d43">s35</data>
+  <data key="d44">35</data>
+</node>
+<node id="35">
+  <data key="d35">1</data>
+  <data key="d36">39.96118</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">35</data>
+  <data key="d40">-82.99879</data>
+  <data key="d41">Columbus</data>
+  <data key="d42">35</data>
+  <data key="d43">s36</data>
+  <data key="d44">36</data>
+</node>
+<node id="36">
+  <data key="d35">1</data>
+  <data key="d36">39.3995</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">36</data>
+  <data key="d40">-84.56134</data>
+  <data key="d41">Hamilton</data>
+  <data key="d42">36</data>
+  <data key="d43">s37</data>
+  <data key="d44">37</data>
+</node>
+<node id="37">
+  <data key="d35">1</data>
+  <data key="d36">41.4995</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">37</data>
+  <data key="d40">-81.69541</data>
+  <data key="d41">Cleveland</data>
+  <data key="d42">37</data>
+  <data key="d43">s38</data>
+  <data key="d44">38</data>
+</node>
+<node id="38">
+  <data key="d35">1</data>
+  <data key="d36">42.88645</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">38</data>
+  <data key="d40">-78.87837</data>
+  <data key="d41">Buffalo</data>
+  <data key="d42">38</data>
+  <data key="d43">s39</data>
+  <data key="d44">39</data>
+</node>
+<node id="39">
+  <data key="d35">1</data>
+  <data key="d36">40.46423</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">39</data>
+  <data key="d40">-80.60091</data>
+  <data key="d41">Toronto</data>
+  <data key="d42">39</data>
+  <data key="d43">s40</data>
+  <data key="d44">40</data>
+</node>
+<node id="40">
+  <data key="d35">1</data>
+  <data key="d36">59.91273</data>
+  <data key="d37">Norway</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">40</data>
+  <data key="d40">10.74609</data>
+  <data key="d41">Oslo</data>
+  <data key="d42">40</data>
+  <data key="d43">s41</data>
+  <data key="d44">41</data>
+</node>
+<node id="41">
+  <data key="d35">1</data>
+  <data key="d36">59.33258</data>
+  <data key="d37">Sweden</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">41</data>
+  <data key="d40">18.0649</data>
+  <data key="d41">Stockholm</data>
+  <data key="d42">41</data>
+  <data key="d43">s42</data>
+  <data key="d44">42</data>
+</node>
+<node id="42">
+  <data key="d35">1</data>
+  <data key="d36">55.67594</data>
+  <data key="d37">Denmark</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">42</data>
+  <data key="d40">12.56553</data>
+  <data key="d41">Copenhagen</data>
+  <data key="d42">42</data>
+  <data key="d43">s43</data>
+  <data key="d44">43</data>
+</node>
+<node id="43">
+  <data key="d35">1</data>
+  <data key="d36">55.60587</data>
+  <data key="d37">Sweden</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">43</data>
+  <data key="d40">13.00073</data>
+  <data key="d41">Malmo</data>
+  <data key="d42">43</data>
+  <data key="d43">s44</data>
+  <data key="d44">44</data>
+</node>
+<node id="44">
+  <data key="d35">1</data>
+  <data key="d36">54.97328</data>
+  <data key="d37">United Kingdom</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">44</data>
+  <data key="d40">-1.61396</data>
+  <data key="d41">Newcastle</data>
+  <data key="d42">44</data>
+  <data key="d43">s45</data>
+  <data key="d44">45</data>
+</node>
+<node id="45">
+  <data key="d35">1</data>
+  <data key="d36">53.79648</data>
+  <data key="d37">United Kingdom</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">45</data>
+  <data key="d40">-1.54785</data>
+  <data key="d41">Leeds</data>
+  <data key="d42">45</data>
+  <data key="d43">s46</data>
+  <data key="d44">46</data>
+</node>
+<node id="46">
+  <data key="d35">1</data>
+  <data key="d36">55.86515</data>
+  <data key="d37">United Kingdom</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">46</data>
+  <data key="d40">-4.25763</data>
+  <data key="d41">Glasgow</data>
+  <data key="d42">46</data>
+  <data key="d43">s47</data>
+  <data key="d44">47</data>
+</node>
+<node id="47">
+  <data key="d35">1</data>
+  <data key="d36">55.95</data>
+  <data key="d37">United Kingdom</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">47</data>
+  <data key="d40">-3.2</data>
+  <data key="d41">Edinburgh</data>
+  <data key="d42">47</data>
+  <data key="d43">s48</data>
+  <data key="d44">48</data>
+</node>
+<node id="48">
+  <data key="d35">1</data>
+  <data key="d36">53.41058</data>
+  <data key="d37">United Kingdom</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">48</data>
+  <data key="d40">-2.97794</data>
+  <data key="d41">Liverpool Southport</data>
+  <data key="d42">48</data>
+  <data key="d43">s49</data>
+  <data key="d44">49</data>
+</node>
+<node id="49">
+  <data key="d35">1</data>
+  <data key="d36">53.48095</data>
+  <data key="d37">United Kingdom</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">49</data>
+  <data key="d40">-2.23743</data>
+  <data key="d41">Manchester</data>
+  <data key="d42">49</data>
+  <data key="d43">s50</data>
+  <data key="d44">50</data>
+</node>
+<node id="50">
+  <data key="d35">1</data>
+  <data key="d36">38.71667</data>
+  <data key="d37">Portugal</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">50</data>
+  <data key="d40">-9.13333</data>
+  <data key="d41">Lisbon</data>
+  <data key="d42">50</data>
+  <data key="d43">s51</data>
+  <data key="d44">51</data>
+</node>
+<node id="51">
+  <data key="d35">1</data>
+  <data key="d36">40.2</data>
+  <data key="d37">Portugal</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">51</data>
+  <data key="d40">-8.41667</data>
+  <data key="d41">Coimbra</data>
+  <data key="d42">51</data>
+  <data key="d43">s52</data>
+  <data key="d44">52</data>
+</node>
+<node id="52">
+  <data key="d35">1</data>
+  <data key="d36">38.34517</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">52</data>
+  <data key="d40">-0.48149</data>
+  <data key="d41">Alicante</data>
+  <data key="d42">52</data>
+  <data key="d43">s53</data>
+  <data key="d44">53</data>
+</node>
+<node id="53">
+  <data key="d35">1</data>
+  <data key="d36">37.98333</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">53</data>
+  <data key="d40">-1.11667</data>
+  <data key="d41">Murcia</data>
+  <data key="d42">53</data>
+  <data key="d43">s54</data>
+  <data key="d44">54</data>
+</node>
+<node id="54">
+  <data key="d35">1</data>
+  <data key="d36">40.4165</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">54</data>
+  <data key="d40">-3.70256</data>
+  <data key="d41">Madrid</data>
+  <data key="d42">54</data>
+  <data key="d43">s55</data>
+  <data key="d44">55</data>
+</node>
+<node id="55">
+  <data key="d35">1</data>
+  <data key="d36">39.46975</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">55</data>
+  <data key="d40">-0.37739</data>
+  <data key="d41">Valencia</data>
+  <data key="d42">55</data>
+  <data key="d43">s56</data>
+  <data key="d44">56</data>
+</node>
+<node id="56">
+  <data key="d35">1</data>
+  <data key="d36">37.37722</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">56</data>
+  <data key="d40">-5.98694</data>
+  <data key="d41">Sevilla</data>
+  <data key="d42">56</data>
+  <data key="d43">s57</data>
+  <data key="d44">57</data>
+</node>
+<node id="57">
+  <data key="d35">1</data>
+  <data key="d36">38.88333</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">57</data>
+  <data key="d40">-6.96667</data>
+  <data key="d41">Badajoz</data>
+  <data key="d42">57</data>
+  <data key="d43">s58</data>
+  <data key="d44">58</data>
+</node>
+<node id="58">
+  <data key="d35">1</data>
+  <data key="d36">37.18817</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">58</data>
+  <data key="d40">-3.60667</data>
+  <data key="d41">Granada</data>
+  <data key="d42">58</data>
+  <data key="d43">s59</data>
+  <data key="d44">59</data>
+</node>
+<node id="59">
+  <data key="d35">1</data>
+  <data key="d36">36.72016</data>
+  <data key="d37">Spain</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">59</data>
+  <data key="d40">-4.42034</data>
+  <data key="d41">Malaga</data>
+  <data key="d42">59</data>
+  <data key="d43">s60</data>
+  <data key="d44">60</data>
+</node>
+<node id="60">
+  <data key="d35">1</data>
+  <data key="d36">30.26715</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">60</data>
+  <data key="d40">-97.74306</data>
+  <data key="d41">Austin</data>
+  <data key="d42">60</data>
+  <data key="d43">s61</data>
+  <data key="d44">61</data>
+</node>
+<node id="61">
+  <data key="d35">1</data>
+  <data key="d36">29.42412</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">61</data>
+  <data key="d40">-98.49363</data>
+  <data key="d41">San Antonio</data>
+  <data key="d42">61</data>
+  <data key="d43">s62</data>
+  <data key="d44">62</data>
+</node>
+<node id="62">
+  <data key="d35">1</data>
+  <data key="d36">29.95465</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">62</data>
+  <data key="d40">-90.07507</data>
+  <data key="d41">New Orleans</data>
+  <data key="d42">62</data>
+  <data key="d43">s63</data>
+  <data key="d44">63</data>
+</node>
+<node id="63">
+  <data key="d35">1</data>
+  <data key="d36">32.29876</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">63</data>
+  <data key="d40">-90.18481</data>
+  <data key="d41">Jackson</data>
+  <data key="d42">63</data>
+  <data key="d43">s64</data>
+  <data key="d44">64</data>
+</node>
+<node id="64">
+  <data key="d35">1</data>
+  <data key="d36">36.15398</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">64</data>
+  <data key="d40">-95.99278</data>
+  <data key="d41">Tulsa</data>
+  <data key="d42">64</data>
+  <data key="d43">s65</data>
+  <data key="d44">65</data>
+</node>
+<node id="65">
+  <data key="d35">1</data>
+  <data key="d36">35.46756</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">65</data>
+  <data key="d40">-97.51643</data>
+  <data key="d41">Oklahoma City</data>
+  <data key="d42">65</data>
+  <data key="d43">s66</data>
+  <data key="d44">66</data>
+</node>
+<node id="66">
+  <data key="d35">1</data>
+  <data key="d36">32.72541</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">66</data>
+  <data key="d40">-97.32085</data>
+  <data key="d41">Fort Worth</data>
+  <data key="d42">66</data>
+  <data key="d43">s67</data>
+  <data key="d44">67</data>
+</node>
+<node id="67">
+  <data key="d35">1</data>
+  <data key="d36">32.78306</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">67</data>
+  <data key="d40">-96.80667</data>
+  <data key="d41">Dallas</data>
+  <data key="d42">67</data>
+  <data key="d43">s68</data>
+  <data key="d44">68</data>
+</node>
+<node id="68">
+  <data key="d35">1</data>
+  <data key="d36">35.14953</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">68</data>
+  <data key="d40">-90.04898</data>
+  <data key="d41">Memphis</data>
+  <data key="d42">68</data>
+  <data key="d43">s69</data>
+  <data key="d44">69</data>
+</node>
+<node id="69">
+  <data key="d35">1</data>
+  <data key="d36">29.76328</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">69</data>
+  <data key="d40">-95.36327</data>
+  <data key="d41">Houston</data>
+  <data key="d42">69</data>
+  <data key="d43">s70</data>
+  <data key="d44">70</data>
+</node>
+<node id="70">
+  <data key="d35">1</data>
+  <data key="d36">47.38333</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">70</data>
+  <data key="d40">0.68333</data>
+  <data key="d41">Tours</data>
+  <data key="d42">70</data>
+  <data key="d43">s71</data>
+  <data key="d44">71</data>
+</node>
+<node id="71">
+  <data key="d35">1</data>
+  <data key="d36">47.21725</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">71</data>
+  <data key="d40">-1.55336</data>
+  <data key="d41">Nantes</data>
+  <data key="d42">71</data>
+  <data key="d43">s72</data>
+  <data key="d44">72</data>
+</node>
+<node id="72">
+  <data key="d35">1</data>
+  <data key="d36">48.08333</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">72</data>
+  <data key="d40">-1.68333</data>
+  <data key="d41">Rennes</data>
+  <data key="d42">72</data>
+  <data key="d43">s73</data>
+  <data key="d44">73</data>
+</node>
+<node id="73">
+  <data key="d35">1</data>
+  <data key="d36">49.18585</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">73</data>
+  <data key="d40">-0.35912</data>
+  <data key="d41">Caen</data>
+  <data key="d42">73</data>
+  <data key="d43">s74</data>
+  <data key="d44">74</data>
+</node>
+<node id="74">
+  <data key="d35">1</data>
+  <data key="d36">49.44313</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">74</data>
+  <data key="d40">1.09932</data>
+  <data key="d41">Rouen</data>
+  <data key="d42">74</data>
+  <data key="d43">s75</data>
+  <data key="d44">75</data>
+</node>
+<node id="75">
+  <data key="d35">1</data>
+  <data key="d36">49.25</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">75</data>
+  <data key="d40">4.03333</data>
+  <data key="d41">Reims</data>
+  <data key="d42">75</data>
+  <data key="d43">s76</data>
+  <data key="d44">76</data>
+</node>
+<node id="76">
+  <data key="d35">1</data>
+  <data key="d36">49.61167</data>
+  <data key="d37">Luxembourg</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">76</data>
+  <data key="d40">6.13</data>
+  <data key="d41">Luxembourg</data>
+  <data key="d42">76</data>
+  <data key="d43">s77</data>
+  <data key="d44">77</data>
+</node>
+<node id="77">
+  <data key="d35">1</data>
+  <data key="d36">50.11667</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">77</data>
+  <data key="d40">8.68333</data>
+  <data key="d41">Frankfurt</data>
+  <data key="d42">77</data>
+  <data key="d43">s78</data>
+  <data key="d44">78</data>
+</node>
+<node id="78">
+  <data key="d35">1</data>
+  <data key="d36">44.83333</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">78</data>
+  <data key="d40">-0.56667</data>
+  <data key="d41">Bordeaux</data>
+  <data key="d42">78</data>
+  <data key="d43">s79</data>
+  <data key="d44">79</data>
+</node>
+<node id="79">
+  <data key="d35">1</data>
+  <data key="d36">46.58333</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">79</data>
+  <data key="d40">0.33333</data>
+  <data key="d41">Poiters</data>
+  <data key="d42">79</data>
+  <data key="d43">s80</data>
+  <data key="d44">80</data>
+</node>
+<node id="80">
+  <data key="d35">1</data>
+  <data key="d36">25.77427</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">80</data>
+  <data key="d40">-80.19366</data>
+  <data key="d41">Miami</data>
+  <data key="d42">80</data>
+  <data key="d43">s81</data>
+  <data key="d44">81</data>
+</node>
+<node id="81">
+  <data key="d35">1</data>
+  <data key="d36">26.35869</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">81</data>
+  <data key="d40">-80.0831</data>
+  <data key="d41">Boca Raton</data>
+  <data key="d42">81</data>
+  <data key="d43">s82</data>
+  <data key="d44">82</data>
+</node>
+<node id="82">
+  <data key="d35">1</data>
+  <data key="d36">33.749</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">82</data>
+  <data key="d40">-84.38798</data>
+  <data key="d41">Atlanta</data>
+  <data key="d42">82</data>
+  <data key="d43">s83</data>
+  <data key="d44">83</data>
+</node>
+<node id="83">
+  <data key="d35">1</data>
+  <data key="d36">35.22709</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">83</data>
+  <data key="d40">-80.84313</data>
+  <data key="d41">Charlotte</data>
+  <data key="d42">83</data>
+  <data key="d43">s84</data>
+  <data key="d44">84</data>
+</node>
+<node id="84">
+  <data key="d35">1</data>
+  <data key="d36">36.07264</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">84</data>
+  <data key="d40">-79.79198</data>
+  <data key="d41">Greensboro</data>
+  <data key="d42">84</data>
+  <data key="d43">s85</data>
+  <data key="d44">85</data>
+</node>
+<node id="85">
+  <data key="d35">1</data>
+  <data key="d36">35.7721</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">85</data>
+  <data key="d40">-78.63861</data>
+  <data key="d41">Raleigh</data>
+  <data key="d42">85</data>
+  <data key="d43">s86</data>
+  <data key="d44">86</data>
+</node>
+<node id="86">
+  <data key="d35">1</data>
+  <data key="d36">27.94752</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">86</data>
+  <data key="d40">-82.45843</data>
+  <data key="d41">Tampa</data>
+  <data key="d42">86</data>
+  <data key="d43">s87</data>
+  <data key="d44">87</data>
+</node>
+<node id="87">
+  <data key="d35">1</data>
+  <data key="d36">28.53834</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">87</data>
+  <data key="d40">-81.37924</data>
+  <data key="d41">Orlando</data>
+  <data key="d42">87</data>
+  <data key="d43">s88</data>
+  <data key="d44">88</data>
+</node>
+<node id="88">
+  <data key="d35">1</data>
+  <data key="d36">30.33218</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">88</data>
+  <data key="d40">-81.65565</data>
+  <data key="d41">Jacksonville</data>
+  <data key="d42">88</data>
+  <data key="d43">s89</data>
+  <data key="d44">89</data>
+</node>
+<node id="89">
+  <data key="d45">US</data>
+  <data key="d37">United States</data>
+  <data key="d40">-86.80249</data>
+  <data key="d41">Birmingham</data>
+  <data key="d35">1</data>
+  <data key="d36">33.52066</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">89</data>
+  <data key="d42">89</data>
+  <data key="d43">s90</data>
+  <data key="d44">90</data>
+</node>
+<node id="90">
+  <data key="d35">1</data>
+  <data key="d36">43.70313</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">90</data>
+  <data key="d40">7.26608</data>
+  <data key="d41">Nice</data>
+  <data key="d42">90</data>
+  <data key="d43">s91</data>
+  <data key="d44">91</data>
+</node>
+<node id="91">
+  <data key="d35">1</data>
+  <data key="d36">45.16667</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">91</data>
+  <data key="d40">5.71667</data>
+  <data key="d41">Grenoble</data>
+  <data key="d42">91</data>
+  <data key="d43">s92</data>
+  <data key="d44">92</data>
+</node>
+<node id="92">
+  <data key="d35">1</data>
+  <data key="d36">45.75</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">92</data>
+  <data key="d40">4.85</data>
+  <data key="d41">Lyon</data>
+  <data key="d42">92</data>
+  <data key="d43">s93</data>
+  <data key="d44">93</data>
+</node>
+<node id="93">
+  <data key="d35">1</data>
+  <data key="d36">47.31667</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">93</data>
+  <data key="d40">5.01667</data>
+  <data key="d41">Dijon</data>
+  <data key="d42">93</data>
+  <data key="d43">s94</data>
+  <data key="d44">94</data>
+</node>
+<node id="94">
+  <data key="d35">1</data>
+  <data key="d36">43.60426</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">94</data>
+  <data key="d40">1.44367</data>
+  <data key="d41">Toulouse</data>
+  <data key="d42">94</data>
+  <data key="d43">s95</data>
+  <data key="d44">95</data>
+</node>
+<node id="95">
+  <data key="d45">France</data>
+  <data key="d37">France</data>
+  <data key="d40">3.88333</data>
+  <data key="d41">Montpellier</data>
+  <data key="d35">1</data>
+  <data key="d36">43.6</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">95</data>
+  <data key="d42">95</data>
+  <data key="d43">s96</data>
+  <data key="d44">96</data>
+</node>
+<node id="96">
+  <data key="d35">1</data>
+  <data key="d36">43.3</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">96</data>
+  <data key="d40">5.4</data>
+  <data key="d41">Marseille</data>
+  <data key="d42">96</data>
+  <data key="d43">s97</data>
+  <data key="d44">97</data>
+</node>
+<node id="97">
+  <data key="d35">1</data>
+  <data key="d36">42.69751</data>
+  <data key="d37">Bulgaria</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">97</data>
+  <data key="d40">23.32415</data>
+  <data key="d41">Sophia</data>
+  <data key="d42">97</data>
+  <data key="d43">s98</data>
+  <data key="d44">98</data>
+</node>
+<node id="98">
+  <data key="d35">1</data>
+  <data key="d36">50.08804</data>
+  <data key="d37">Czech Republic</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">98</data>
+  <data key="d40">14.42076</data>
+  <data key="d41">Prague</data>
+  <data key="d42">98</data>
+  <data key="d43">s99</data>
+  <data key="d44">99</data>
+</node>
+<node id="99">
+  <data key="d35">1</data>
+  <data key="d36">46.20222</data>
+  <data key="d37">Switzerland</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">99</data>
+  <data key="d40">6.14569</data>
+  <data key="d41">Geneva</data>
+  <data key="d42">99</data>
+  <data key="d43">s100</data>
+  <data key="d44">100</data>
+</node>
+<node id="100">
+  <data key="d35">1</data>
+  <data key="d36">46.94809</data>
+  <data key="d37">Switzerland</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">100</data>
+  <data key="d40">7.44744</data>
+  <data key="d41">Bern</data>
+  <data key="d42">100</data>
+  <data key="d43">s101</data>
+  <data key="d44">101</data>
+</node>
+<node id="101">
+  <data key="d35">1</data>
+  <data key="d36">34.05223</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">101</data>
+  <data key="d40">-118.24368</data>
+  <data key="d41">Los Angeles</data>
+  <data key="d42">101</data>
+  <data key="d43">s102</data>
+  <data key="d44">102</data>
+</node>
+<node id="102">
+  <data key="d35">1</data>
+  <data key="d36">33.78779</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">102</data>
+  <data key="d40">-117.85311</data>
+  <data key="d41">Orange County</data>
+  <data key="d42">102</data>
+  <data key="d43">s103</data>
+  <data key="d44">103</data>
+</node>
+<node id="103">
+  <data key="d35">1</data>
+  <data key="d36">37.77493</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">103</data>
+  <data key="d40">-122.41942</data>
+  <data key="d41">San Francisco</data>
+  <data key="d42">103</data>
+  <data key="d43">s104</data>
+  <data key="d44">104</data>
+</node>
+<node id="104">
+  <data key="d35">1</data>
+  <data key="d36">37.35411</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">104</data>
+  <data key="d40">-121.95524</data>
+  <data key="d41">Santa Clara</data>
+  <data key="d42">104</data>
+  <data key="d43">s105</data>
+  <data key="d44">105</data>
+</node>
+<node id="105">
+  <data key="d35">1</data>
+  <data key="d36">38.58157</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">105</data>
+  <data key="d40">-121.4944</data>
+  <data key="d41">Sacramento</data>
+  <data key="d42">105</data>
+  <data key="d43">s106</data>
+  <data key="d44">106</data>
+</node>
+<node id="106">
+  <data key="d35">1</data>
+  <data key="d36">37.80437</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">106</data>
+  <data key="d40">-122.2708</data>
+  <data key="d41">Oakland</data>
+  <data key="d42">106</data>
+  <data key="d43">s107</data>
+  <data key="d44">107</data>
+</node>
+<node id="107">
+  <data key="d35">1</data>
+  <data key="d36">40.76078</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">107</data>
+  <data key="d40">-111.89105</data>
+  <data key="d41">Salt Lake City</data>
+  <data key="d42">107</data>
+  <data key="d43">s108</data>
+  <data key="d44">108</data>
+</node>
+<node id="108">
+  <data key="d35">1</data>
+  <data key="d36">43.6135</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">108</data>
+  <data key="d40">-116.20345</data>
+  <data key="d41">Boise</data>
+  <data key="d42">108</data>
+  <data key="d43">s109</data>
+  <data key="d44">109</data>
+</node>
+<node id="109">
+  <data key="d35">1</data>
+  <data key="d36">32.71533</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">109</data>
+  <data key="d40">-117.15726</data>
+  <data key="d41">San Diego</data>
+  <data key="d42">109</data>
+  <data key="d43">s110</data>
+  <data key="d44">110</data>
+</node>
+<node id="110">
+  <data key="d35">1</data>
+  <data key="d36">33.44838</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">110</data>
+  <data key="d40">-112.07404</data>
+  <data key="d41">Phoenix</data>
+  <data key="d42">110</data>
+  <data key="d43">s111</data>
+  <data key="d44">111</data>
+</node>
+<node id="111">
+  <data key="d35">1</data>
+  <data key="d36">43.46139</data>
+  <data key="d37">Italy</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">111</data>
+  <data key="d40">11.87691</data>
+  <data key="d41">Arezzo</data>
+  <data key="d42">111</data>
+  <data key="d43">s112</data>
+  <data key="d44">112</data>
+</node>
+<node id="112">
+  <data key="d35">1</data>
+  <data key="d36">41.89474</data>
+  <data key="d37">Italy</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">112</data>
+  <data key="d40">12.4839</data>
+  <data key="d41">Rome</data>
+  <data key="d42">112</data>
+  <data key="d43">s113</data>
+  <data key="d44">113</data>
+</node>
+<node id="113">
+  <data key="d35">1</data>
+  <data key="d36">46.47747</data>
+  <data key="d37">Ukraine</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">113</data>
+  <data key="d40">30.73262</data>
+  <data key="d41">Odessa</data>
+  <data key="d42">113</data>
+  <data key="d43">s114</data>
+  <data key="d44">114</data>
+</node>
+<node id="114">
+  <data key="d35">1</data>
+  <data key="d36">45.45</data>
+  <data key="d37">Romania</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">114</data>
+  <data key="d40">28.05</data>
+  <data key="d41">Galati</data>
+  <data key="d42">114</data>
+  <data key="d43">s115</data>
+  <data key="d44">115</data>
+</node>
+<node id="115">
+  <data key="d35">1</data>
+  <data key="d36">43.41667</data>
+  <data key="d37">Bulgaria</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">115</data>
+  <data key="d40">28.16667</data>
+  <data key="d41">Balchik</data>
+  <data key="d42">115</data>
+  <data key="d43">s116</data>
+  <data key="d44">116</data>
+</node>
+<node id="116">
+  <data key="d35">1</data>
+  <data key="d36">44.18333</data>
+  <data key="d37">Romania</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">116</data>
+  <data key="d40">28.65</data>
+  <data key="d41">Constanta</data>
+  <data key="d42">116</data>
+  <data key="d43">s117</data>
+  <data key="d44">117</data>
+</node>
+<node id="117">
+  <data key="d35">1</data>
+  <data key="d36">42.50606</data>
+  <data key="d37">Bulgaria</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">117</data>
+  <data key="d40">27.46781</data>
+  <data key="d41">Burgas</data>
+  <data key="d42">117</data>
+  <data key="d43">s118</data>
+  <data key="d44">118</data>
+</node>
+<node id="118">
+  <data key="d35">1</data>
+  <data key="d36">43.21667</data>
+  <data key="d37">Bulgaria</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">118</data>
+  <data key="d40">27.91667</data>
+  <data key="d41">Varna</data>
+  <data key="d42">118</data>
+  <data key="d43">s119</data>
+  <data key="d44">119</data>
+</node>
+<node id="119">
+  <data key="d35">1</data>
+  <data key="d36">42.69751</data>
+  <data key="d37">Bulgaria</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">119</data>
+  <data key="d40">23.32415</data>
+  <data key="d41">Sofia</data>
+  <data key="d42">119</data>
+  <data key="d43">s120</data>
+  <data key="d44">120</data>
+</node>
+<node id="120">
+  <data key="d35">1</data>
+  <data key="d36">41.71667</data>
+  <data key="d37">Bulgaria</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">120</data>
+  <data key="d40">26.31667</data>
+  <data key="d41">Kapitan Andreevo</data>
+  <data key="d42">120</data>
+  <data key="d43">s121</data>
+  <data key="d44">121</data>
+</node>
+<node id="121">
+  <data key="d35">1</data>
+  <data key="d36">26.20341</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">121</data>
+  <data key="d40">-98.23001</data>
+  <data key="d41">McAllen</data>
+  <data key="d42">121</data>
+  <data key="d43">s122</data>
+  <data key="d44">122</data>
+</node>
+<node id="122">
+  <data key="d35">1</data>
+  <data key="d36">27.50641</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">122</data>
+  <data key="d40">-99.50754</data>
+  <data key="d41">Laredo</data>
+  <data key="d42">122</data>
+  <data key="d43">s123</data>
+  <data key="d44">123</data>
+</node>
+<node id="123">
+  <data key="d35">1</data>
+  <data key="d36">20.6</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">123</data>
+  <data key="d40">-100.38333</data>
+  <data key="d41">Queretaro</data>
+  <data key="d42">123</data>
+  <data key="d43">s124</data>
+  <data key="d44">124</data>
+</node>
+<node id="124">
+  <data key="d35">1</data>
+  <data key="d36">25.66667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">124</data>
+  <data key="d40">-100.31667</data>
+  <data key="d41">Monterrey</data>
+  <data key="d42">124</data>
+  <data key="d43">s125</data>
+  <data key="d44">125</data>
+</node>
+<node id="125">
+  <data key="d35">1</data>
+  <data key="d36">19.42847</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">125</data>
+  <data key="d40">-99.12766</data>
+  <data key="d41">Mexico City</data>
+  <data key="d42">125</data>
+  <data key="d43">s126</data>
+  <data key="d44">126</data>
+</node>
+<node id="126">
+  <data key="d35">1</data>
+  <data key="d36">20.66667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">126</data>
+  <data key="d40">-103.33333</data>
+  <data key="d41">Guadalajara</data>
+  <data key="d42">126</data>
+  <data key="d43">s127</data>
+  <data key="d44">127</data>
+</node>
+<node id="127">
+  <data key="d35">1</data>
+  <data key="d36">35.08449</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">127</data>
+  <data key="d40">-106.65114</data>
+  <data key="d41">Albuquerque</data>
+  <data key="d42">127</data>
+  <data key="d43">s128</data>
+  <data key="d44">128</data>
+</node>
+<node id="128">
+  <data key="d35">1</data>
+  <data key="d36">31.75872</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">128</data>
+  <data key="d40">-106.48693</data>
+  <data key="d41">El Paso</data>
+  <data key="d42">128</data>
+  <data key="d43">s129</data>
+  <data key="d44">129</data>
+</node>
+<node id="129">
+  <data key="d35">1</data>
+  <data key="d36">39.73915</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">129</data>
+  <data key="d40">-104.9847</data>
+  <data key="d41">Denver</data>
+  <data key="d42">129</data>
+  <data key="d43">s130</data>
+  <data key="d44">130</data>
+</node>
+<node id="130">
+  <data key="d35">1</data>
+  <data key="d36">38.83388</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">130</data>
+  <data key="d40">-104.82136</data>
+  <data key="d41">Colorado Springs</data>
+  <data key="d42">130</data>
+  <data key="d43">s131</data>
+  <data key="d44">131</data>
+</node>
+<node id="131">
+  <data key="d35">1</data>
+  <data key="d36">51.05089</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">131</data>
+  <data key="d40">13.73832</data>
+  <data key="d41">Dresden</data>
+  <data key="d42">131</data>
+  <data key="d43">s132</data>
+  <data key="d44">132</data>
+</node>
+<node id="132">
+  <data key="d35">1</data>
+  <data key="d36">47.56667</data>
+  <data key="d37">Switzerland</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">132</data>
+  <data key="d40">7.6</data>
+  <data key="d41">Basel</data>
+  <data key="d42">132</data>
+  <data key="d43">s133</data>
+  <data key="d44">133</data>
+</node>
+<node id="133">
+  <data key="d35">1</data>
+  <data key="d36">48.58333</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">133</data>
+  <data key="d40">7.75</data>
+  <data key="d41">Strasbourg</data>
+  <data key="d42">133</data>
+  <data key="d43">s134</data>
+  <data key="d44">134</data>
+</node>
+<node id="134">
+  <data key="d35">1</data>
+  <data key="d36">45.46427</data>
+  <data key="d37">Italy</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">134</data>
+  <data key="d40">9.18951</data>
+  <data key="d41">Milan</data>
+  <data key="d42">134</data>
+  <data key="d43">s135</data>
+  <data key="d44">135</data>
+</node>
+<node id="135">
+  <data key="d35">1</data>
+  <data key="d36">47.36667</data>
+  <data key="d37">Switzerland</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">135</data>
+  <data key="d40">8.55</data>
+  <data key="d41">Zurich</data>
+  <data key="d42">135</data>
+  <data key="d43">s136</data>
+  <data key="d44">136</data>
+</node>
+<node id="136">
+  <data key="d35">1</data>
+  <data key="d36">45.81444</data>
+  <data key="d37">Croatia</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">136</data>
+  <data key="d40">15.97798</data>
+  <data key="d41">Zagreb</data>
+  <data key="d42">136</data>
+  <data key="d43">s137</data>
+  <data key="d44">137</data>
+</node>
+<node id="137">
+  <data key="d35">1</data>
+  <data key="d36">44.40632</data>
+  <data key="d37">Italy</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">137</data>
+  <data key="d40">8.93386</data>
+  <data key="d41">Genoa</data>
+  <data key="d42">137</data>
+  <data key="d43">s138</data>
+  <data key="d44">138</data>
+</node>
+<node id="138">
+  <data key="d35">1</data>
+  <data key="d36">45.43861</data>
+  <data key="d37">Italy</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">138</data>
+  <data key="d40">12.32667</data>
+  <data key="d41">Padua-Venice</data>
+  <data key="d42">138</data>
+  <data key="d43">s139</data>
+  <data key="d44">139</data>
+</node>
+<node id="139">
+  <data key="d35">1</data>
+  <data key="d36">46.05108</data>
+  <data key="d37">Slovenia</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">139</data>
+  <data key="d40">14.50513</data>
+  <data key="d41">Ljubljana</data>
+  <data key="d42">139</data>
+  <data key="d43">s140</data>
+  <data key="d44">140</data>
+</node>
+<node id="140">
+  <data key="d35">1</data>
+  <data key="d36">43.76667</data>
+  <data key="d37">Italy</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">140</data>
+  <data key="d40">11.25</data>
+  <data key="d41">Florence</data>
+  <data key="d42">140</data>
+  <data key="d43">s141</data>
+  <data key="d44">141</data>
+</node>
+<node id="141">
+  <data key="d35">1</data>
+  <data key="d36">44.49381</data>
+  <data key="d37">Italy</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">141</data>
+  <data key="d40">11.33875</data>
+  <data key="d41">Bologna</data>
+  <data key="d42">141</data>
+  <data key="d43">s142</data>
+  <data key="d44">142</data>
+</node>
+<node id="142">
+  <data key="d35">1</data>
+  <data key="d36">52.52437</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">142</data>
+  <data key="d40">13.41053</data>
+  <data key="d41">Berlin</data>
+  <data key="d42">142</data>
+  <data key="d43">s143</data>
+  <data key="d44">143</data>
+</node>
+<node id="143">
+  <data key="d35">1</data>
+  <data key="d36">53.55</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">143</data>
+  <data key="d40">10.0</data>
+  <data key="d41">Hamburg</data>
+  <data key="d42">143</data>
+  <data key="d43">s144</data>
+  <data key="d44">144</data>
+</node>
+<node id="144">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d39">144</data>
+  <data key="d41">None</data>
+  <data key="d42">144</data>
+  <data key="d43">s145</data>
+  <data key="d44">145</data>
+</node>
+<node id="145">
+  <data key="d35">1</data>
+  <data key="d36">41.03399</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">145</data>
+  <data key="d40">-73.76291</data>
+  <data key="d41">White Plains</data>
+  <data key="d42">145</data>
+  <data key="d43">s146</data>
+  <data key="d44">146</data>
+</node>
+<node id="146">
+  <data key="d35">1</data>
+  <data key="d36">39.29038</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">146</data>
+  <data key="d40">-76.61219</data>
+  <data key="d41">Baltimore</data>
+  <data key="d42">146</data>
+  <data key="d43">s147</data>
+  <data key="d44">147</data>
+</node>
+<node id="147">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d39">147</data>
+  <data key="d41">None</data>
+  <data key="d42">147</data>
+  <data key="d43">s148</data>
+  <data key="d44">148</data>
+</node>
+<node id="148">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d39">148</data>
+  <data key="d41">None</data>
+  <data key="d42">148</data>
+  <data key="d43">s149</data>
+  <data key="d44">149</data>
+</node>
+<node id="149">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d39">149</data>
+  <data key="d41">None</data>
+  <data key="d42">149</data>
+  <data key="d43">s150</data>
+  <data key="d44">150</data>
+</node>
+<node id="150">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d39">150</data>
+  <data key="d41">None</data>
+  <data key="d42">150</data>
+  <data key="d43">s151</data>
+  <data key="d44">151</data>
+</node>
+<node id="151">
+  <data key="d35">1</data>
+  <data key="d36">40.73566</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">151</data>
+  <data key="d40">-74.17237</data>
+  <data key="d41">Newark</data>
+  <data key="d42">151</data>
+  <data key="d43">s152</data>
+  <data key="d44">152</data>
+</node>
+<node id="152">
+  <data key="d35">1</data>
+  <data key="d36">39.95234</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">152</data>
+  <data key="d40">-75.16379</data>
+  <data key="d41">Philadelphia</data>
+  <data key="d42">152</data>
+  <data key="d43">s153</data>
+  <data key="d44">153</data>
+</node>
+<node id="153">
+  <data key="d35">1</data>
+  <data key="d36">40.2737</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">153</data>
+  <data key="d40">-76.88442</data>
+  <data key="d41">Harrisburg</data>
+  <data key="d42">153</data>
+  <data key="d43">s154</data>
+  <data key="d44">154</data>
+</node>
+<node id="154">
+  <data key="d35">1</data>
+  <data key="d36">38.89511</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">154</data>
+  <data key="d40">-77.03637</data>
+  <data key="d41">Washington</data>
+  <data key="d42">154</data>
+  <data key="d43">s155</data>
+  <data key="d44">155</data>
+</node>
+<node id="155">
+  <data key="d35">1</data>
+  <data key="d36">42.35843</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">155</data>
+  <data key="d40">-71.05977</data>
+  <data key="d41">Boston</data>
+  <data key="d42">155</data>
+  <data key="d43">s156</data>
+  <data key="d44">156</data>
+</node>
+<node id="156">
+  <data key="d35">1</data>
+  <data key="d36">41.82399</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">156</data>
+  <data key="d40">-71.41283</data>
+  <data key="d41">Providence</data>
+  <data key="d42">156</data>
+  <data key="d43">s157</data>
+  <data key="d44">157</data>
+</node>
+<node id="157">
+  <data key="d35">1</data>
+  <data key="d36">41.05343</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">157</data>
+  <data key="d40">-73.53873</data>
+  <data key="d41">Stamford</data>
+  <data key="d42">157</data>
+  <data key="d43">s158</data>
+  <data key="d44">158</data>
+</node>
+<node id="158">
+  <data key="d35">1</data>
+  <data key="d36">40.71427</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">158</data>
+  <data key="d40">-74.00597</data>
+  <data key="d41">New York</data>
+  <data key="d42">158</data>
+  <data key="d43">s159</data>
+  <data key="d44">159</data>
+</node>
+<node id="159">
+  <data key="d35">1</data>
+  <data key="d36">38.96955</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">159</data>
+  <data key="d40">-77.3861</data>
+  <data key="d41">Herndon</data>
+  <data key="d42">159</data>
+  <data key="d43">s160</data>
+  <data key="d44">160</data>
+</node>
+<node id="160">
+  <data key="d35">1</data>
+  <data key="d36">40.44062</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">160</data>
+  <data key="d40">-79.99589</data>
+  <data key="d41">Pittsburgh</data>
+  <data key="d42">160</data>
+  <data key="d43">s161</data>
+  <data key="d44">161</data>
+</node>
+<node id="161">
+  <data key="d35">1</data>
+  <data key="d36">50.93333</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">161</data>
+  <data key="d40">6.95</data>
+  <data key="d41">Cologne</data>
+  <data key="d42">161</data>
+  <data key="d43">s162</data>
+  <data key="d44">162</data>
+</node>
+<node id="162">
+  <data key="d35">1</data>
+  <data key="d36">51.22172</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">162</data>
+  <data key="d40">6.77616</data>
+  <data key="d41">Dusseldorf</data>
+  <data key="d42">162</data>
+  <data key="d43">s163</data>
+  <data key="d44">163</data>
+</node>
+<node id="163">
+  <data key="d35">1</data>
+  <data key="d36">52.37403</data>
+  <data key="d37">Netherlands</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">163</data>
+  <data key="d40">4.88969</data>
+  <data key="d41">Amsterdam</data>
+  <data key="d42">163</data>
+  <data key="d43">s164</data>
+  <data key="d44">164</data>
+</node>
+<node id="164">
+  <data key="d35">1</data>
+  <data key="d36">52.2</data>
+  <data key="d37">United Kingdom</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">164</data>
+  <data key="d40">0.11667</data>
+  <data key="d41">Cambridge</data>
+  <data key="d42">164</data>
+  <data key="d43">s165</data>
+  <data key="d44">165</data>
+</node>
+<node id="165">
+  <data key="d35">1</data>
+  <data key="d36">51.50853</data>
+  <data key="d37">United Kingdom</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">165</data>
+  <data key="d40">-0.12574</data>
+  <data key="d41">London</data>
+  <data key="d42">165</data>
+  <data key="d43">s166</data>
+  <data key="d44">166</data>
+</node>
+<node id="166">
+  <data key="d35">1</data>
+  <data key="d36">51.5</data>
+  <data key="d37">United Kingdom</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">166</data>
+  <data key="d40">-0.58333</data>
+  <data key="d41">Slough</data>
+  <data key="d42">166</data>
+  <data key="d43">s167</data>
+  <data key="d44">167</data>
+</node>
+<node id="167">
+  <data key="d35">1</data>
+  <data key="d36">51.45</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">167</data>
+  <data key="d40">7.01667</data>
+  <data key="d41">Essen</data>
+  <data key="d42">167</data>
+  <data key="d43">s168</data>
+  <data key="d44">168</data>
+</node>
+<node id="168">
+  <data key="d35">1</data>
+  <data key="d36">51.51667</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">168</data>
+  <data key="d40">7.45</data>
+  <data key="d41">Dortmund</data>
+  <data key="d42">168</data>
+  <data key="d43">s169</data>
+  <data key="d44">169</data>
+</node>
+<node id="169">
+  <data key="d35">1</data>
+  <data key="d36">51.96236</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">169</data>
+  <data key="d40">7.62571</data>
+  <data key="d41">Munster</data>
+  <data key="d42">169</data>
+  <data key="d43">s170</data>
+  <data key="d44">170</data>
+</node>
+<node id="170">
+  <data key="d35">1</data>
+  <data key="d36">51.9225</data>
+  <data key="d37">Netherlands</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">170</data>
+  <data key="d40">4.47917</data>
+  <data key="d41">Rotterdam</data>
+  <data key="d42">170</data>
+  <data key="d43">s171</data>
+  <data key="d44">171</data>
+</node>
+<node id="171">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d39">171</data>
+  <data key="d41">None</data>
+  <data key="d42">171</data>
+  <data key="d43">s172</data>
+  <data key="d44">172</data>
+</node>
+<node id="172">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d39">172</data>
+  <data key="d41">None</data>
+  <data key="d42">172</data>
+  <data key="d43">s173</data>
+  <data key="d44">173</data>
+</node>
+<node id="173">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d39">173</data>
+  <data key="d41">None</data>
+  <data key="d42">173</data>
+  <data key="d43">s174</data>
+  <data key="d44">174</data>
+</node>
+<node id="174">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d39">174</data>
+  <data key="d41">None</data>
+  <data key="d42">174</data>
+  <data key="d43">s175</data>
+  <data key="d44">175</data>
+</node>
+<node id="175">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d39">175</data>
+  <data key="d41">None</data>
+  <data key="d42">175</data>
+  <data key="d43">s176</data>
+  <data key="d44">176</data>
+</node>
+<node id="176">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d39">176</data>
+  <data key="d41">None</data>
+  <data key="d42">176</data>
+  <data key="d43">s177</data>
+  <data key="d44">177</data>
+</node>
+<node id="177">
+  <data key="d35">1</data>
+  <data key="d36">53.34399</data>
+  <data key="d37">Ireland</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">177</data>
+  <data key="d40">-6.26719</data>
+  <data key="d41">Dublin</data>
+  <data key="d42">177</data>
+  <data key="d43">s178</data>
+  <data key="d44">178</data>
+</node>
+<node id="178">
+  <data key="d35">1</data>
+  <data key="d36">47.60621</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">178</data>
+  <data key="d40">-122.33207</data>
+  <data key="d41">Seattle</data>
+  <data key="d42">178</data>
+  <data key="d43">s179</data>
+  <data key="d44">179</data>
+</node>
+<node id="179">
+  <data key="d35">1</data>
+  <data key="d36">45.52345</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">179</data>
+  <data key="d40">-122.67621</data>
+  <data key="d41">Portland</data>
+  <data key="d42">179</data>
+  <data key="d43">s180</data>
+  <data key="d44">180</data>
+</node>
+<node id="180">
+  <data key="d35">1</data>
+  <data key="d36">36.17497</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">180</data>
+  <data key="d40">-115.13722</data>
+  <data key="d41">Las Vegas</data>
+  <data key="d42">180</data>
+  <data key="d43">s181</data>
+  <data key="d44">181</data>
+</node>
+<node id="181">
+  <data key="d35">1</data>
+  <data key="d36">45.50884</data>
+  <data key="d37">Canada</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">181</data>
+  <data key="d40">-73.58781</data>
+  <data key="d41">Montreal</data>
+  <data key="d42">181</data>
+  <data key="d43">s182</data>
+  <data key="d44">182</data>
+</node>
+<node id="182">
+  <data key="d35">1</data>
+  <data key="d36">59.43696</data>
+  <data key="d37">Estonia</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">182</data>
+  <data key="d40">24.75353</data>
+  <data key="d41">Tallinn</data>
+  <data key="d42">182</data>
+  <data key="d43">s183</data>
+  <data key="d44">183</data>
+</node>
+<node id="183">
+  <data key="d35">1</data>
+  <data key="d36">48.85341</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">183</data>
+  <data key="d40">2.3488</data>
+  <data key="d41">Paris</data>
+  <data key="d42">183</data>
+  <data key="d43">s184</data>
+  <data key="d44">184</data>
+</node>
+<node id="184">
+  <data key="d35">1</data>
+  <data key="d36">50.63333</data>
+  <data key="d37">France</data>
+  <data key="d38">On-Net and Off-Net Market with Cogent Data Center(s)</data>
+  <data key="d39">184</data>
+  <data key="d40">3.06667</data>
+  <data key="d41">Lille</data>
+  <data key="d42">184</data>
+  <data key="d43">s185</data>
+  <data key="d44">185</data>
+</node>
+<node id="185">
+  <data key="d35">1</data>
+  <data key="d36">53.07516</data>
+  <data key="d37">Germany</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">185</data>
+  <data key="d40">8.80777</data>
+  <data key="d41">Bremen</data>
+  <data key="d42">185</data>
+  <data key="d43">s186</data>
+  <data key="d44">186</data>
+</node>
+<node id="186">
+  <data key="d35">1</data>
+  <data key="d36">50.85045</data>
+  <data key="d37">Belgium</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">186</data>
+  <data key="d40">4.34878</data>
+  <data key="d41">Brussels</data>
+  <data key="d42">186</data>
+  <data key="d43">s187</data>
+  <data key="d44">187</data>
+</node>
+<node id="187">
+  <data key="d35">1</data>
+  <data key="d36">51.21667</data>
+  <data key="d37">Belgium</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">187</data>
+  <data key="d40">4.41667</data>
+  <data key="d41">Antwerp</data>
+  <data key="d42">187</data>
+  <data key="d43">s188</data>
+  <data key="d44">188</data>
+</node>
+<node id="188">
+  <data key="d35">1</data>
+  <data key="d36">41.15</data>
+  <data key="d37">Portugal</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">188</data>
+  <data key="d40">-8.61667</data>
+  <data key="d41">Porto</data>
+  <data key="d42">188</data>
+  <data key="d43">s189</data>
+  <data key="d44">189</data>
+</node>
+<node id="189">
+  <data key="d35">1</data>
+  <data key="d36">60.16952</data>
+  <data key="d37">Finland</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">189</data>
+  <data key="d40">24.93545</data>
+  <data key="d41">Helsinki</data>
+  <data key="d42">189</data>
+  <data key="d43">s190</data>
+  <data key="d44">190</data>
+</node>
+<node id="190">
+  <data key="d35">1</data>
+  <data key="d36">50.0</data>
+  <data key="d37">Ukraine</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">190</data>
+  <data key="d40">36.25</data>
+  <data key="d41">Kharkiv</data>
+  <data key="d42">190</data>
+  <data key="d43">s191</data>
+  <data key="d44">191</data>
+</node>
+<node id="191">
+  <data key="d35">1</data>
+  <data key="d36">50.45466</data>
+  <data key="d37">Ukraine</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">191</data>
+  <data key="d40">30.5238</data>
+  <data key="d41">Kiev</data>
+  <data key="d42">191</data>
+  <data key="d43">s192</data>
+  <data key="d44">192</data>
+</node>
+<node id="192">
+  <data key="d35">1</data>
+  <data key="d36">52.22977</data>
+  <data key="d37">Poland</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">192</data>
+  <data key="d40">21.01178</data>
+  <data key="d41">Warsaw</data>
+  <data key="d42">192</data>
+  <data key="d43">s193</data>
+  <data key="d44">193</data>
+</node>
+<node id="193">
+  <data key="d35">1</data>
+  <data key="d36">50.08333</data>
+  <data key="d37">Poland</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">193</data>
+  <data key="d40">19.91667</data>
+  <data key="d41">Krakow</data>
+  <data key="d42">193</data>
+  <data key="d43">s194</data>
+  <data key="d44">194</data>
+</node>
+<node id="194">
+  <data key="d35">1</data>
+  <data key="d36">49.19522</data>
+  <data key="d37">Czech Republic</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">194</data>
+  <data key="d40">16.60796</data>
+  <data key="d41">Brno</data>
+  <data key="d42">194</data>
+  <data key="d43">s195</data>
+  <data key="d44">195</data>
+</node>
+<node id="195">
+  <data key="d35">1</data>
+  <data key="d36">52.18935</data>
+  <data key="d37">United Kingdom</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">195</data>
+  <data key="d40">-2.22001</data>
+  <data key="d41">Worcester</data>
+  <data key="d42">195</data>
+  <data key="d43">s196</data>
+  <data key="d44">196</data>
+</node>
+<node id="196">
+  <data key="d35">1</data>
+  <data key="d36">42.65258</data>
+  <data key="d37">United States</data>
+  <data key="d38">On-Net and Off-Net Market</data>
+  <data key="d39">196</data>
+  <data key="d40">-73.75623</data>
+  <data key="d41">Albany</data>
+  <data key="d42">196</data>
+  <data key="d43">s197</data>
+  <data key="d44">197</data>
+</node>
+<edge source="0" target="176">
+  <data key="d47">e62</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="0" target="9">
+  <data key="d47">e61</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="1" target="8">
+  <data key="d47">e59</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="1" target="176">
+  <data key="d47">e64</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="1" target="114">
+  <data key="d47">e63</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="1" target="116">
+  <data key="d47">e65</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="1" target="175">
+  <data key="d47">e66</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="2" target="76">
+  <data key="d47">e50</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="2" target="77">
+  <data key="d47">e49</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="3" target="4">
+  <data key="d47">e51</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="3" target="77">
+  <data key="d47">e52</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="4" target="6">
+  <data key="d47">e54</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="4" target="135">
+  <data key="d47">e53</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="5" target="131">
+  <data key="d47">e11</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="5" target="6">
+  <data key="d47">e55</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="6" target="7">
+  <data key="d47">e56</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="7" target="8">
+  <data key="d47">e57</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="7" target="174">
+  <data key="d47">e58</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="8" target="194">
+  <data key="d47">e7</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="8" target="191">
+  <data key="d47">e3</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="8" target="9">
+  <data key="d47">e60</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="10" target="11">
+  <data key="d47">e180</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="10" target="13">
+  <data key="d47">e178</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="11" target="16">
+  <data key="d47">e181</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="12" target="32">
+  <data key="d47">e172</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="12" target="13">
+  <data key="d47">e176</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="12" target="30">
+  <data key="d47">e174</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="13" target="16">
+  <data key="d47">e179</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="13" target="15">
+  <data key="d47">e177</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="14" target="64">
+  <data key="d47">e183</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="14" target="129">
+  <data key="d47">e185</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="14" target="15">
+  <data key="d47">e184</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="16" target="17">
+  <data key="d47">e182</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="18" target="19">
+  <data key="d47">e186</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="18" target="30">
+  <data key="d47">e175</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="19" target="89">
+  <data key="d47">e187</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="19" target="68">
+  <data key="d47">e188</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="19" target="82">
+  <data key="d47">e189</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="20" target="21">
+  <data key="d47">e124</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="20" target="23">
+  <data key="d47">e125</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="21" target="26">
+  <data key="d47">e123</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="22" target="188">
+  <data key="d47">e127</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="22" target="23">
+  <data key="d47">e126</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="24" target="27">
+  <data key="d47">e119</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="25" target="171">
+  <data key="d47">e118</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="25" target="55">
+  <data key="d47">e117</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="26" target="27">
+  <data key="d47">e120</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="26" target="28">
+  <data key="d47">e122</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="26" target="29">
+  <data key="d47">e121</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="28" target="51">
+  <data key="d47">e128</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="28" target="54">
+  <data key="d47">e129</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="29" target="78">
+  <data key="d47">e103</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="30" target="35">
+  <data key="d47">e173</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="31" target="37">
+  <data key="d47">e164</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="32" target="33">
+  <data key="d47">e171</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="32" target="37">
+  <data key="d47">e166</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="34" target="37">
+  <data key="d47">e168</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="35" target="37">
+  <data key="d47">e167</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="36" target="38">
+  <data key="d47">e170</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="36" target="39">
+  <data key="d47">e169</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="37" target="160">
+  <data key="d47">e163</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="37" target="38">
+  <data key="d47">e165</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="38" target="196">
+  <data key="d47">e147</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="39" target="181">
+  <data key="d47">e145</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="40" target="41">
+  <data key="d47">e19</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="40" target="42">
+  <data key="d47">e17</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="41" target="43">
+  <data key="d47">e18</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="41" target="189">
+  <data key="d47">e1</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="42" target="43">
+  <data key="d47">e16</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="42" target="143">
+  <data key="d47">e14</data>
+  <data key="d48">1</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="44" target="45">
+  <data key="d47">e23</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="44" target="47">
+  <data key="d47">e22</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="45" target="48">
+  <data key="d47">e24</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="45" target="164">
+  <data key="d47">e25</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="46" target="49">
+  <data key="d47">e20</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="46" target="47">
+  <data key="d47">e21</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="48" target="155">
+  <data key="d47">e27</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="48" target="181">
+  <data key="d47">e26</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="49" target="177">
+  <data key="d47">e28</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="49" target="147">
+  <data key="d47">e29</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="49" target="165">
+  <data key="d47">e30</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="50" target="57">
+  <data key="d47">e137</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="50" target="51">
+  <data key="d47">e138</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="51" target="188">
+  <data key="d47">e139</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="52" target="53">
+  <data key="d47">e132</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="52" target="55">
+  <data key="d47">e131</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="53" target="58">
+  <data key="d47">e133</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="54" target="55">
+  <data key="d47">e130</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="56" target="57">
+  <data key="d47">e136</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="56" target="59">
+  <data key="d47">e135</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="58" target="59">
+  <data key="d47">e134</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="60" target="61">
+  <data key="d47">e216</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="60" target="69">
+  <data key="d47">e215</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="61" target="128">
+  <data key="d47">e218</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="61" target="122">
+  <data key="d47">e217</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="62" target="144">
+  <data key="d47">e204</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="62" target="86">
+  <data key="d47">e201</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="62" target="63">
+  <data key="d47">e205</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="63" target="68">
+  <data key="d47">e207</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="63" target="149">
+  <data key="d47">e206</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="64" target="65">
+  <data key="d47">e208</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="64" target="67">
+  <data key="d47">e209</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="64" target="68">
+  <data key="d47">e210</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="65" target="66">
+  <data key="d47">e211</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="66" target="67">
+  <data key="d47">e212</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="67" target="69">
+  <data key="d47">e213</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="69" target="144">
+  <data key="d47">e214</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="70" target="183">
+  <data key="d47">e100</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="70" target="79">
+  <data key="d47">e101</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="71" target="72">
+  <data key="d47">e98</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="71" target="79">
+  <data key="d47">e99</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="72" target="73">
+  <data key="d47">e97</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="73" target="74">
+  <data key="d47">e95</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="74" target="183">
+  <data key="d47">e96</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="75" target="173">
+  <data key="d47">e94</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="75" target="183">
+  <data key="d47">e93</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="76" target="173">
+  <data key="d47">e92</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="77" target="152">
+  <data key="d47">e91</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="77" target="162">
+  <data key="d47">e47</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="77" target="133">
+  <data key="d47">e90</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="78" target="94">
+  <data key="d47">e104</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="78" target="79">
+  <data key="d47">e102</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="80" target="81">
+  <data key="d47">e202</data>
+  <data key="d48">1</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="80" target="86">
+  <data key="d47">e200</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="80" target="87">
+  <data key="d47">e199</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="82" target="88">
+  <data key="d47">e194</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="82" target="83">
+  <data key="d47">e192</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="82" target="150">
+  <data key="d47">e195</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="83" target="148">
+  <data key="d47">e193</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="84" target="148">
+  <data key="d47">e191</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="84" target="85">
+  <data key="d47">e190</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="86" target="87">
+  <data key="d47">e198</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="87" target="88">
+  <data key="d47">e197</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="89" target="150">
+  <data key="d47">e196</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="90" target="172">
+  <data key="d47">e111</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="91" target="99">
+  <data key="d47">e113</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="91" target="92">
+  <data key="d47">e112</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="92" target="96">
+  <data key="d47">e109</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="92" target="93">
+  <data key="d47">e115</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="92" target="183">
+  <data key="d47">e114</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="94" target="171">
+  <data key="d47">e105</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="95" target="96">
+  <data key="d47">e106</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="95" target="171">
+  <data key="d47">e107</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="96" target="97">
+  <data key="d47">e108</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="97" target="172">
+  <data key="d47">e110</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="98" target="194">
+  <data key="d47">e8</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="98" target="131">
+  <data key="d47">e9</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="99" target="100">
+  <data key="d47">e116</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="100" target="132">
+  <data key="d47">e88</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="101" target="104">
+  <data key="d47">e236</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="101" target="180">
+  <data key="d47">e238</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="101" target="102">
+  <data key="d47">e237</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="102" target="109">
+  <data key="d52">Leased Wavelength/Managed Service</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="103" target="104">
+  <data key="d52">Leased Wavelength/Managed Service</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="103" target="106">
+  <data key="d52">Leased Wavelength/Managed Service</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="105" target="106">
+  <data key="d47">e232</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="105" target="107">
+  <data key="d47">e230</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="105" target="179">
+  <data key="d47">e233</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="107" target="108">
+  <data key="d47">e229</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="107" target="129">
+  <data key="d47">e228</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="108" target="179">
+  <data key="d47">e231</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="109" target="110">
+  <data key="d52">Leased Wavelength/Managed Service</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="110" target="128">
+  <data key="d47">e225</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="111" target="112">
+  <data key="d47">e75</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="111" target="140">
+  <data key="d47">e77</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="112" target="137">
+  <data key="d47">e76</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="113" target="114">
+  <data key="d47">e67</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="113" target="191">
+  <data key="d47">e4</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="115" target="116">
+  <data key="d47">e68</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="115" target="118">
+  <data key="d47">e69</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="117" target="120">
+  <data key="d47">e71</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="117" target="118">
+  <data key="d47">e70</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="119" target="176">
+  <data key="d47">e73</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="119" target="175">
+  <data key="d47">e74</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="120" target="175">
+  <data key="d47">e72</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="121" target="122">
+  <data key="d47">e219</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="121" target="124">
+  <data key="d47">e220</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="123" target="124">
+  <data key="d47">e221</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="123" target="125">
+  <data key="d47">e223</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="123" target="126">
+  <data key="d47">e222</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="127" target="128">
+  <data key="d47">e224</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="127" target="130">
+  <data key="d47">e226</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="129" target="130">
+  <data key="d47">e227</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="131" target="142">
+  <data key="d47">e10</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="132" target="135">
+  <data key="d47">e87</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="133" target="173">
+  <data key="d47">e89</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="134" target="137">
+  <data key="d47">e84</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="134" target="138">
+  <data key="d47">e80</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="134" target="135">
+  <data key="d47">e86</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="136" target="139">
+  <data key="d47">e83</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="137" target="172">
+  <data key="d47">e85</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="138" target="174">
+  <data key="d47">e81</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="138" target="141">
+  <data key="d47">e79</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="139" target="174">
+  <data key="d47">e82</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="140" target="141">
+  <data key="d47">e78</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="142" target="143">
+  <data key="d47">e12</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="143" target="185">
+  <data key="d47">e15</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="144" target="149">
+  <data key="d47">e244</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="145" target="157">
+  <data key="d52">Leased Wavelength/Managed Service</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="146" target="152">
+  <data key="d47">e157</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="146" target="154">
+  <data key="d47">e162</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="147" target="166">
+  <data key="d47">e33</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="147" target="177">
+  <data key="d47">e242</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="148" target="154">
+  <data key="d47">e160</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="149" target="150">
+  <data key="d47">e243</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="151" target="152">
+  <data key="d47">e155</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="152" target="153">
+  <data key="d47">e156</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="153" target="160">
+  <data key="d47">e159</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="153" target="154">
+  <data key="d47">e158</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="154" target="183">
+  <data key="d47">e144</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="154" target="159">
+  <data key="d47">e161</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="155" target="195">
+  <data key="d47">e150</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="155" target="156">
+  <data key="d47">e151</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="155" target="165">
+  <data key="d47">e37</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="156" target="157">
+  <data key="d47">e152</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="157" target="158">
+  <data key="d52">Leased Wavelength/Managed Service</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="158" target="165">
+  <data key="d47">e38</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="158" target="196">
+  <data key="d47">e148</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="158" target="183">
+  <data key="d47">e143</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="161" target="162">
+  <data key="d47">e48</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="162" target="163">
+  <data key="d47">e41</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="162" target="167">
+  <data key="d47">e46</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="163" target="187">
+  <data key="d47">e42</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="163" target="164">
+  <data key="d47">e40</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="165" target="177">
+  <data key="d47">e39</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="165" target="181">
+  <data key="d47">e36</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="165" target="184">
+  <data key="d47">e35</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="165" target="186">
+  <data key="d47">e34</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="166" target="170">
+  <data key="d47">e31</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="166" target="183">
+  <data key="d47">e32</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="167" target="168">
+  <data key="d47">e45</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="168" target="169">
+  <data key="d47">e43</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="169" target="185">
+  <data key="d47">e44</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="178" target="179">
+  <data key="d47">e241</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="181" target="196">
+  <data key="d47">e146</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="182" target="189">
+  <data key="d47">e0</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="183" target="184">
+  <data key="d47">e142</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="183" target="186">
+  <data key="d47">e141</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="186" target="187">
+  <data key="d47">e140</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="190" target="191">
+  <data key="d47">e2</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="192" target="193">
+  <data key="d47">e5</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="193" target="194">
+  <data key="d47">e6</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="195" target="196">
+  <data key="d47">e149</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+</graph></graphml>

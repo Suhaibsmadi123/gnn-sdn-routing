@@ -1,0 +1,417 @@
+{
+  "cleaning_report": {
+    "topology_id": "Garr200212",
+    "source_file": "Garr200212.graphml",
+    "raw_nodes": 27,
+    "raw_edges": 29,
+    "is_multigraph": true,
+    "is_directed": false,
+    "parallel_edges_collapsed": 1,
+    "self_loops_removed": 0,
+    "raw_components": 1,
+    "disconnected_nodes_removed": [],
+    "disconnected_edges_removed": 0,
+    "cleaned_nodes": 27,
+    "cleaned_edges": 28,
+    "node_to_switch": {
+      "0": {
+        "switch_id": "s1",
+        "dpid": 1,
+        "label": "CT"
+      },
+      "1": {
+        "switch_id": "s2",
+        "dpid": 2,
+        "label": "PA"
+      },
+      "2": {
+        "switch_id": "s3",
+        "dpid": 3,
+        "label": "NA"
+      },
+      "3": {
+        "switch_id": "s4",
+        "dpid": 4,
+        "label": "CS"
+      },
+      "4": {
+        "switch_id": "s5",
+        "dpid": 5,
+        "label": "MI"
+      },
+      "5": {
+        "switch_id": "s6",
+        "dpid": 6,
+        "label": "TO"
+      },
+      "6": {
+        "switch_id": "s7",
+        "dpid": 7,
+        "label": "TS"
+      },
+      "7": {
+        "switch_id": "s8",
+        "dpid": 8,
+        "label": "PD"
+      },
+      "8": {
+        "switch_id": "s9",
+        "dpid": 9,
+        "label": "GE"
+      },
+      "9": {
+        "switch_id": "s10",
+        "dpid": 10,
+        "label": "FI"
+      },
+      "10": {
+        "switch_id": "s11",
+        "dpid": 11,
+        "label": "NA"
+      },
+      "11": {
+        "switch_id": "s12",
+        "dpid": 12,
+        "label": "BO"
+      },
+      "12": {
+        "switch_id": "s13",
+        "dpid": 13,
+        "label": "KQ"
+      },
+      "13": {
+        "switch_id": "s14",
+        "dpid": 14,
+        "label": "BO"
+      },
+      "14": {
+        "switch_id": "s15",
+        "dpid": 15,
+        "label": "MIX"
+      },
+      "15": {
+        "switch_id": "s16",
+        "dpid": 16,
+        "label": "MI"
+      },
+      "16": {
+        "switch_id": "s17",
+        "dpid": 17,
+        "label": "RM"
+      },
+      "17": {
+        "switch_id": "s18",
+        "dpid": 18,
+        "label": "FRA"
+      },
+      "18": {
+        "switch_id": "s19",
+        "dpid": 19,
+        "label": "BA"
+      },
+      "19": {
+        "switch_id": "s20",
+        "dpid": 20,
+        "label": "PI"
+      },
+      "20": {
+        "switch_id": "s21",
+        "dpid": 21,
+        "label": "GEANT"
+      },
+      "21": {
+        "switch_id": "s22",
+        "dpid": 22,
+        "label": "GX"
+      },
+      "22": {
+        "switch_id": "s23",
+        "dpid": 23,
+        "label": "CA"
+      },
+      "23": {
+        "switch_id": "s24",
+        "dpid": 24,
+        "label": "NAMEX"
+      },
+      "24": {
+        "switch_id": "s25",
+        "dpid": 25,
+        "label": "RM"
+      },
+      "25": {
+        "switch_id": "s26",
+        "dpid": 26,
+        "label": "PG"
+      },
+      "26": {
+        "switch_id": "s27",
+        "dpid": 27,
+        "label": "AQ"
+      }
+    },
+    "notes": [
+      "Converted multigraph to simple undirected graph.",
+      "Collapsed 1 parallel or reciprocal edges."
+    ]
+  },
+  "capacity_metadata": {
+    "capacity_source": "synthetic",
+    "capacity_profile": "heterogeneous",
+    "capacity_seed": 42
+  },
+  "edges": [
+    {
+      "u": "0",
+      "v": "2",
+      "u_switch": "s1",
+      "v_switch": "s3",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "1",
+      "v": "2",
+      "u_switch": "s2",
+      "v_switch": "s3",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "10",
+      "u_switch": "s3",
+      "v_switch": "s11",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "11",
+      "v": "13",
+      "u_switch": "s12",
+      "v_switch": "s14",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "12",
+      "v": "24",
+      "u_switch": "s13",
+      "v_switch": "s25",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "13",
+      "v": "19",
+      "u_switch": "s14",
+      "v_switch": "s20",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "13",
+      "v": "24",
+      "u_switch": "s14",
+      "v_switch": "s25",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "13",
+      "u_switch": "s5",
+      "v_switch": "s14",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "9",
+      "v": "13",
+      "u_switch": "s10",
+      "v_switch": "s14",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "14",
+      "u_switch": "s5",
+      "v_switch": "s15",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "15",
+      "u_switch": "s5",
+      "v_switch": "s16",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "16",
+      "v": "24",
+      "u_switch": "s17",
+      "v_switch": "s25",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "17",
+      "v": "24",
+      "u_switch": "s18",
+      "v_switch": "s25",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "18",
+      "u_switch": "s3",
+      "v_switch": "s19",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "24",
+      "u_switch": "s3",
+      "v_switch": "s25",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "3",
+      "u_switch": "s3",
+      "v_switch": "s4",
+      "capacity_mbps": 50,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "2",
+      "v": "4",
+      "u_switch": "s3",
+      "v_switch": "s5",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "20",
+      "u_switch": "s5",
+      "v_switch": "s21",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "21",
+      "u_switch": "s5",
+      "v_switch": "s22",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "22",
+      "v": "24",
+      "u_switch": "s23",
+      "v_switch": "s25",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "23",
+      "v": "24",
+      "u_switch": "s24",
+      "v_switch": "s25",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "24",
+      "v": "25",
+      "u_switch": "s25",
+      "v_switch": "s26",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "24",
+      "v": "26",
+      "u_switch": "s25",
+      "v_switch": "s27",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "24",
+      "u_switch": "s5",
+      "v_switch": "s25",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "5",
+      "u_switch": "s5",
+      "v_switch": "s6",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "6",
+      "u_switch": "s5",
+      "v_switch": "s7",
+      "capacity_mbps": 20,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "7",
+      "u_switch": "s5",
+      "v_switch": "s8",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    },
+    {
+      "u": "4",
+      "v": "8",
+      "u_switch": "s5",
+      "v_switch": "s9",
+      "capacity_mbps": 100,
+      "delay_ms": 2.0,
+      "capacity_source": "synthetic"
+    }
+  ]
+}

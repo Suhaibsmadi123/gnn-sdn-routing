@@ -1,0 +1,7 @@
+baseline,proposed,metric,num_pairs,mean_diff,ci95_diff,baseline_mean,proposed_mean
+congestion_heuristic,gnn_reliable,mean_delay_ms,75,-22.7382,8.1412,190.9196,168.1814
+congestion_heuristic,gnn_reliable,p95_delay_ms,75,-76.1301,27.7278,432.8,356.6699
+congestion_heuristic,gnn_reliable,max_link_utilization,75,0.2165,0.2421,4.1943,4.4109
+congestion_heuristic,gnn_reliable,loss_rate,75,-0.0061,0.0093,0.3076,0.3015
+congestion_heuristic,gnn_reliable,throughput_mbps,75,4.4681,3.0441,152.0864,156.5545
+congestion_heuristic,gnn_reliable,route_churn,75,-32.9467,6.9084,135.5067,102.56

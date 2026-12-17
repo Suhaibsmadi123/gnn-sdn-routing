@@ -1,0 +1,1676 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d53" for="edge" attr.name="LinkLabel" attr.type="string"/>
+<key id="d52" for="edge" attr.name="LinkType" attr.type="string"/>
+<key id="d51" for="edge" attr.name="capacity_source" attr.type="string"/>
+<key id="d50" for="edge" attr.name="delay_ms" attr.type="double"/>
+<key id="d49" for="edge" attr.name="capacity_mbps" attr.type="long"/>
+<key id="d48" for="edge" attr.name="key" attr.type="long"/>
+<key id="d47" for="edge" attr.name="id" attr.type="string"/>
+<key id="d46" for="node" attr.name="hyperedge" attr.type="long"/>
+<key id="d45" for="node" attr.name="geocode_append" attr.type="string"/>
+<key id="d44" for="node" attr.name="geocode_id" attr.type="string"/>
+<key id="d43" for="node" attr.name="dpid" attr.type="long"/>
+<key id="d42" for="node" attr.name="switch_id" attr.type="string"/>
+<key id="d41" for="node" attr.name="original_node_id" attr.type="string"/>
+<key id="d40" for="node" attr.name="label" attr.type="string"/>
+<key id="d39" for="node" attr.name="Longitude" attr.type="double"/>
+<key id="d38" for="node" attr.name="id" attr.type="long"/>
+<key id="d37" for="node" attr.name="Country" attr.type="string"/>
+<key id="d36" for="node" attr.name="Latitude" attr.type="double"/>
+<key id="d35" for="node" attr.name="Internal" attr.type="long"/>
+<key id="d34" for="graph" attr.name="capacity_seed" attr.type="long"/>
+<key id="d33" for="graph" attr.name="capacity_profile" attr.type="string"/>
+<key id="d32" for="graph" attr.name="capacity_source" attr.type="string"/>
+<key id="d31" for="graph" attr.name="cleaned" attr.type="boolean"/>
+<key id="d30" for="graph" attr.name="source_file" attr.type="string"/>
+<key id="d29" for="graph" attr.name="topology_id" attr.type="string"/>
+<key id="d28" for="graph" attr.name="Testbed" attr.type="long"/>
+<key id="d27" for="graph" attr.name="LastProcessed" attr.type="string"/>
+<key id="d26" for="graph" attr.name="DateYear" attr.type="string"/>
+<key id="d25" for="graph" attr.name="NetworkDate" attr.type="string"/>
+<key id="d24" for="graph" attr.name="Transit" attr.type="long"/>
+<key id="d23" for="graph" attr.name="Developed" attr.type="long"/>
+<key id="d22" for="graph" attr.name="Creator" attr.type="string"/>
+<key id="d21" for="graph" attr.name="Layer" attr.type="string"/>
+<key id="d20" for="graph" attr.name="Access" attr.type="long"/>
+<key id="d19" for="graph" attr.name="LastAccess" attr.type="string"/>
+<key id="d18" for="graph" attr.name="DateMonth" attr.type="string"/>
+<key id="d17" for="graph" attr.name="DateModifier" attr.type="string"/>
+<key id="d16" for="graph" attr.name="SourceGitVersion" attr.type="string"/>
+<key id="d15" for="graph" attr.name="IX" attr.type="long"/>
+<key id="d14" for="graph" attr.name="Customer" attr.type="long"/>
+<key id="d13" for="graph" attr.name="ToolsetVersion" attr.type="string"/>
+<key id="d12" for="graph" attr.name="label" attr.type="string"/>
+<key id="d11" for="graph" attr.name="Commercial" attr.type="long"/>
+<key id="d10" for="graph" attr.name="Backbone" attr.type="long"/>
+<key id="d9" for="graph" attr.name="Type" attr.type="string"/>
+<key id="d8" for="graph" attr.name="DateType" attr.type="string"/>
+<key id="d7" for="graph" attr.name="Version" attr.type="string"/>
+<key id="d6" for="graph" attr.name="Source" attr.type="string"/>
+<key id="d5" for="graph" attr.name="Note" attr.type="string"/>
+<key id="d4" for="graph" attr.name="Provenance" attr.type="string"/>
+<key id="d3" for="graph" attr.name="Network" attr.type="string"/>
+<key id="d2" for="graph" attr.name="GeoExtent" attr.type="string"/>
+<key id="d1" for="graph" attr.name="GeoLocation" attr.type="string"/>
+<key id="d0" for="graph" attr.name="DateObtained" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">30/10/10</data>
+<data key="d1">Mexico</data>
+<data key="d2">Country</data>
+<data key="d3">Bestel </data>
+<data key="d4">Primary</data>
+<data key="d5">Colo</data>
+<data key="d6">http://www.bestel.com.mx/shocked/red_bestel.pdf</data>
+<data key="d7">1.0</data>
+<data key="d8">Historic</data>
+<data key="d9">COM</data>
+<data key="d10">1</data>
+<data key="d11">0</data>
+<data key="d12">RedBestel</data>
+<data key="d13">0.3.34dev-20120328</data>
+<data key="d14">1</data>
+<data key="d15">0</data>
+<data key="d16">e278b1b</data>
+<data key="d17">=</data>
+<data key="d18">12</data>
+<data key="d19">3/08/10</data>
+<data key="d20">0</data>
+<data key="d21">Fibre</data>
+<data key="d22">Topology Zoo Toolset</data>
+<data key="d23">0</data>
+<data key="d24">1</data>
+<data key="d25">2006_12</data>
+<data key="d26">2006</data>
+<data key="d27">2011_09_01</data>
+<data key="d28">0</data>
+<data key="d29">RedBestel</data>
+<data key="d30">RedBestel.graphml</data>
+<data key="d31">True</data>
+<data key="d32">synthetic</data>
+<data key="d33">heterogeneous</data>
+<data key="d34">42</data>
+<node id="0">
+  <data key="d35">1</data>
+  <data key="d36">24.79944</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">0</data>
+  <data key="d39">-107.38972</data>
+  <data key="d40">Culiacan</data>
+  <data key="d41">0</data>
+  <data key="d42">s1</data>
+  <data key="d43">1</data>
+</node>
+<node id="1">
+  <data key="d35">1</data>
+  <data key="d36">23.21667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">1</data>
+  <data key="d39">-106.41667</data>
+  <data key="d40">Mazatlan</data>
+  <data key="d41">1</data>
+  <data key="d42">s2</data>
+  <data key="d43">2</data>
+</node>
+<node id="2">
+  <data key="d35">1</data>
+  <data key="d36">29.06667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">2</data>
+  <data key="d39">-110.96667</data>
+  <data key="d40">Hermosillo</data>
+  <data key="d41">2</data>
+  <data key="d42">s3</data>
+  <data key="d43">3</data>
+</node>
+<node id="3">
+  <data key="d35">1</data>
+  <data key="d36">27.93333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">3</data>
+  <data key="d39">-110.9</data>
+  <data key="d40">Guaymas</data>
+  <data key="d41">3</data>
+  <data key="d42">s4</data>
+  <data key="d43">4</data>
+</node>
+<node id="4">
+  <data key="d35">1</data>
+  <data key="d36">21.88333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">4</data>
+  <data key="d39">-102.3</data>
+  <data key="d40">Aguascalientes</data>
+  <data key="d41">4</data>
+  <data key="d42">s5</data>
+  <data key="d43">5</data>
+</node>
+<node id="5">
+  <data key="d35">1</data>
+  <data key="d36">22.15</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">5</data>
+  <data key="d39">-100.98333</data>
+  <data key="d40">San Luis Potosi</data>
+  <data key="d41">5</data>
+  <data key="d42">s6</data>
+  <data key="d43">6</data>
+</node>
+<node id="6">
+  <data key="d35">1</data>
+  <data key="d36">24.03333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">6</data>
+  <data key="d39">-104.66667</data>
+  <data key="d40">Durango</data>
+  <data key="d41">6</data>
+  <data key="d42">s7</data>
+  <data key="d43">7</data>
+</node>
+<node id="7">
+  <data key="d35">1</data>
+  <data key="d36">21.5</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">7</data>
+  <data key="d39">-104.9</data>
+  <data key="d40">Tepic</data>
+  <data key="d41">7</data>
+  <data key="d42">s8</data>
+  <data key="d43">8</data>
+</node>
+<node id="8">
+  <data key="d35">1</data>
+  <data key="d36">20.81667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">8</data>
+  <data key="d39">-102.73333</data>
+  <data key="d40">Tepatitlan</data>
+  <data key="d41">8</data>
+  <data key="d42">s9</data>
+  <data key="d43">9</data>
+</node>
+<node id="9">
+  <data key="d35">1</data>
+  <data key="d36">21.01667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">9</data>
+  <data key="d39">-102.35</data>
+  <data key="d40">San Miguel El Alto</data>
+  <data key="d41">9</data>
+  <data key="d42">s10</data>
+  <data key="d43">10</data>
+</node>
+<node id="10">
+  <data key="d35">1</data>
+  <data key="d36">21.11667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">10</data>
+  <data key="d39">-101.66667</data>
+  <data key="d40">Leon</data>
+  <data key="d41">10</data>
+  <data key="d42">s11</data>
+  <data key="d43">11</data>
+</node>
+<node id="11">
+  <data key="d35">1</data>
+  <data key="d36">20.51667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">11</data>
+  <data key="d39">-100.81667</data>
+  <data key="d40">Celaya</data>
+  <data key="d41">11</data>
+  <data key="d42">s12</data>
+  <data key="d43">12</data>
+</node>
+<node id="12">
+  <data key="d35">1</data>
+  <data key="d36">19.95278</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">12</data>
+  <data key="d39">-99.53472</data>
+  <data key="d40">Jilotepec</data>
+  <data key="d41">12</data>
+  <data key="d42">s13</data>
+  <data key="d43">13</data>
+</node>
+<node id="13">
+  <data key="d35">1</data>
+  <data key="d36">20.33333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">13</data>
+  <data key="d39">-102.3</data>
+  <data key="d40">Yurecuaro</data>
+  <data key="d41">13</data>
+  <data key="d42">s14</data>
+  <data key="d43">14</data>
+</node>
+<node id="14">
+  <data key="d35">1</data>
+  <data key="d36">19.73472</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">14</data>
+  <data key="d39">-98.59028</data>
+  <data key="d40">Irolo</data>
+  <data key="d41">14</data>
+  <data key="d42">s15</data>
+  <data key="d43">15</data>
+</node>
+<node id="15">
+  <data key="d35">1</data>
+  <data key="d36">19.35</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">15</data>
+  <data key="d39">-98.66667</data>
+  <data key="d40">Rio Fro</data>
+  <data key="d41">15</data>
+  <data key="d42">s16</data>
+  <data key="d43">16</data>
+</node>
+<node id="16">
+  <data key="d35">1</data>
+  <data key="d36">25.8</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">16</data>
+  <data key="d39">-99.16667</data>
+  <data key="d40">Gral Bravo</data>
+  <data key="d41">16</data>
+  <data key="d42">s17</data>
+  <data key="d43">17</data>
+</node>
+<node id="17">
+  <data key="d35">1</data>
+  <data key="d38">17</data>
+  <data key="d40">San Miguel</data>
+  <data key="d41">17</data>
+  <data key="d42">s18</data>
+  <data key="d43">18</data>
+</node>
+<node id="18">
+  <data key="d35">1</data>
+  <data key="d36">25.66667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">18</data>
+  <data key="d39">-100.31667</data>
+  <data key="d40">Monterrey</data>
+  <data key="d41">18</data>
+  <data key="d42">s19</data>
+  <data key="d43">19</data>
+</node>
+<node id="19">
+  <data key="d35">1</data>
+  <data key="d36">19.42847</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">19</data>
+  <data key="d39">-99.12766</data>
+  <data key="d40">Mexico</data>
+  <data key="d41">19</data>
+  <data key="d42">s20</data>
+  <data key="d43">20</data>
+</node>
+<node id="20">
+  <data key="d35">1</data>
+  <data key="d36">25.71667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">20</data>
+  <data key="d39">-102.4</data>
+  <data key="d40">Talia</data>
+  <data key="d41">20</data>
+  <data key="d42">s21</data>
+  <data key="d43">21</data>
+</node>
+<node id="21">
+  <data key="d35">1</data>
+  <data key="d36">26.83333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">21</data>
+  <data key="d39">-100.66667</data>
+  <data key="d40">Candela</data>
+  <data key="d41">21</data>
+  <data key="d42">s22</data>
+  <data key="d43">22</data>
+</node>
+<node id="22">
+  <data key="d35">1</data>
+  <data key="d39">-101.3</data>
+  <data key="d36">25.83333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">22</data>
+  <data key="d44">3983363</data>
+  <data key="d40">La Sauceda</data>
+  <data key="d41">22</data>
+  <data key="d42">s23</data>
+  <data key="d43">23</data>
+</node>
+<node id="23">
+  <data key="d35">1</data>
+  <data key="d36">24.3</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">23</data>
+  <data key="d39">-100.86667</data>
+  <data key="d40">El Salado</data>
+  <data key="d41">23</data>
+  <data key="d42">s24</data>
+  <data key="d43">24</data>
+</node>
+<node id="24">
+  <data key="d35">1</data>
+  <data key="d36">25.23333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">24</data>
+  <data key="d39">-99.71667</data>
+  <data key="d40">San Rafael</data>
+  <data key="d41">24</data>
+  <data key="d42">s25</data>
+  <data key="d43">25</data>
+</node>
+<node id="25">
+  <data key="d35">1</data>
+  <data key="d39">-100.95</data>
+  <data key="d36">23.28333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">25</data>
+  <data key="d44">4002098</data>
+  <data key="d40">Laguna Seca</data>
+  <data key="d41">25</data>
+  <data key="d42">s26</data>
+  <data key="d43">26</data>
+</node>
+<node id="26">
+  <data key="d35">1</data>
+  <data key="d36">23.65</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">26</data>
+  <data key="d39">-100.65</data>
+  <data key="d40">Matehlala</data>
+  <data key="d41">26</data>
+  <data key="d42">s27</data>
+  <data key="d43">27</data>
+</node>
+<node id="27">
+  <data key="d35">1</data>
+  <data key="d36">22.93333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">27</data>
+  <data key="d39">-100.46667</data>
+  <data key="d40">El Huizache</data>
+  <data key="d41">27</data>
+  <data key="d42">s28</data>
+  <data key="d43">28</data>
+</node>
+<node id="28">
+  <data key="d35">1</data>
+  <data key="d36">24.4</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">28</data>
+  <data key="d39">-100.36667</data>
+  <data key="d40">Jesus M Aguirre</data>
+  <data key="d41">28</data>
+  <data key="d42">s29</data>
+  <data key="d43">29</data>
+</node>
+<node id="29">
+  <data key="d35">1</data>
+  <data key="d39">-104.3</data>
+  <data key="d36">21.03333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">29</data>
+  <data key="d44">3986227</data>
+  <data key="d40">SN Jose De Gracia</data>
+  <data key="d41">29</data>
+  <data key="d42">s30</data>
+  <data key="d43">30</data>
+</node>
+<node id="30">
+  <data key="d45">Nayarit</data>
+  <data key="d35">1</data>
+  <data key="d36">21.95</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">30</data>
+  <data key="d39">-105.15</data>
+  <data key="d40">Ruiz</data>
+  <data key="d41">30</data>
+  <data key="d42">s31</data>
+  <data key="d43">31</data>
+</node>
+<node id="31">
+  <data key="d35">1</data>
+  <data key="d36">25.41667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">31</data>
+  <data key="d39">-101.0</data>
+  <data key="d40">Saltillo</data>
+  <data key="d41">31</data>
+  <data key="d42">s32</data>
+  <data key="d43">32</data>
+</node>
+<node id="32">
+  <data key="d35">1</data>
+  <data key="d36">18.91667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">32</data>
+  <data key="d39">-99.25</data>
+  <data key="d40">Cuernavaca</data>
+  <data key="d41">32</data>
+  <data key="d42">s33</data>
+  <data key="d43">33</data>
+</node>
+<node id="33">
+  <data key="d45">Hidalgo</data>
+  <data key="d35">1</data>
+  <data key="d36">20.25</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">33</data>
+  <data key="d39">-99.65</data>
+  <data key="d40">Nopala</data>
+  <data key="d41">33</data>
+  <data key="d42">s34</data>
+  <data key="d43">34</data>
+</node>
+<node id="34">
+  <data key="d35">1</data>
+  <data key="d36">32.53333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">34</data>
+  <data key="d39">-117.01667</data>
+  <data key="d40">Tijuana</data>
+  <data key="d41">34</data>
+  <data key="d42">s35</data>
+  <data key="d43">35</data>
+</node>
+<node id="35">
+  <data key="d35">1</data>
+  <data key="d36">27.1</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">35</data>
+  <data key="d39">-109.43333</data>
+  <data key="d40">Navojoa</data>
+  <data key="d41">35</data>
+  <data key="d42">s36</data>
+  <data key="d43">36</data>
+</node>
+<node id="36">
+  <data key="d35">1</data>
+  <data key="d36">20.18333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">36</data>
+  <data key="d39">-102.4</data>
+  <data key="d40">Ixtlan</data>
+  <data key="d41">36</data>
+  <data key="d42">s37</data>
+  <data key="d43">37</data>
+</node>
+<node id="37">
+  <data key="d35">1</data>
+  <data key="d36">20.38333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">37</data>
+  <data key="d39">-100.0</data>
+  <data key="d40">S Juan Del Rio</data>
+  <data key="d41">37</data>
+  <data key="d42">s38</data>
+  <data key="d43">38</data>
+</node>
+<node id="38">
+  <data key="d35">1</data>
+  <data key="d36">19.95278</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">38</data>
+  <data key="d39">-99.53472</data>
+  <data key="d40">Jilotepec</data>
+  <data key="d41">38</data>
+  <data key="d42">s39</data>
+  <data key="d43">39</data>
+</node>
+<node id="39">
+  <data key="d35">1</data>
+  <data key="d36">25.76667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">39</data>
+  <data key="d39">-108.96667</data>
+  <data key="d40">Los Mochis</data>
+  <data key="d41">39</data>
+  <data key="d42">s40</data>
+  <data key="d43">40</data>
+</node>
+<node id="40">
+  <data key="d45">Sinaloa</data>
+  <data key="d35">1</data>
+  <data key="d36">26.08333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">40</data>
+  <data key="d39">-108.76667</data>
+  <data key="d40">San Blas</data>
+  <data key="d41">40</data>
+  <data key="d42">s41</data>
+  <data key="d43">41</data>
+</node>
+<node id="41">
+  <data key="d35">1</data>
+  <data key="d36">25.73333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">41</data>
+  <data key="d39">-108.35</data>
+  <data key="d40">Leon Fonseca</data>
+  <data key="d41">41</data>
+  <data key="d42">s42</data>
+  <data key="d43">42</data>
+</node>
+<node id="42">
+  <data key="d35">1</data>
+  <data key="d36">25.56667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">42</data>
+  <data key="d39">-108.45</data>
+  <data key="d40">Guasave</data>
+  <data key="d41">42</data>
+  <data key="d42">s43</data>
+  <data key="d43">43</data>
+</node>
+<node id="43">
+  <data key="d35">1</data>
+  <data key="d36">25.46667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">43</data>
+  <data key="d39">-108.1</data>
+  <data key="d40">Guamuchil</data>
+  <data key="d41">43</data>
+  <data key="d42">s44</data>
+  <data key="d43">44</data>
+</node>
+<node id="44">
+  <data key="d35">1</data>
+  <data key="d36">23.91667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">44</data>
+  <data key="d39">-106.9</data>
+  <data key="d40">La Cruz De Elota</data>
+  <data key="d41">44</data>
+  <data key="d42">s45</data>
+  <data key="d43">45</data>
+</node>
+<node id="45">
+  <data key="d35">1</data>
+  <data key="d36">22.85</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">45</data>
+  <data key="d39">-105.8</data>
+  <data key="d40">Escuinapa</data>
+  <data key="d41">45</data>
+  <data key="d42">s46</data>
+  <data key="d43">46</data>
+</node>
+<node id="46">
+  <data key="d35">1</data>
+  <data key="d36">28.28</data>
+  <data key="d37">United States</data>
+  <data key="d38">46</data>
+  <data key="d39">-99.28448</data>
+  <data key="d40">Artesia Wells</data>
+  <data key="d41">46</data>
+  <data key="d42">s47</data>
+  <data key="d43">47</data>
+</node>
+<node id="47">
+  <data key="d35">1</data>
+  <data key="d36">29.05524</data>
+  <data key="d37">United States</data>
+  <data key="d38">47</data>
+  <data key="d39">-99.01031</data>
+  <data key="d40">Moore</data>
+  <data key="d41">47</data>
+  <data key="d42">s48</data>
+  <data key="d43">48</data>
+</node>
+<node id="48">
+  <data key="d35">1</data>
+  <data key="d36">25.55</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">48</data>
+  <data key="d39">-103.43333</data>
+  <data key="d40">Torreon</data>
+  <data key="d41">48</data>
+  <data key="d42">s49</data>
+  <data key="d43">49</data>
+</node>
+<node id="49">
+  <data key="d35">1</data>
+  <data key="d36">28.46194</data>
+  <data key="d37">United States</data>
+  <data key="d38">49</data>
+  <data key="d39">-98.54918</data>
+  <data key="d40">Tilden</data>
+  <data key="d41">49</data>
+  <data key="d42">s50</data>
+  <data key="d43">50</data>
+</node>
+<node id="50">
+  <data key="d35">1</data>
+  <data key="d36">26.71672</data>
+  <data key="d37">United States</data>
+  <data key="d38">50</data>
+  <data key="d39">-98.4539</data>
+  <data key="d40">San Isidro</data>
+  <data key="d41">50</data>
+  <data key="d42">s51</data>
+  <data key="d43">51</data>
+</node>
+<node id="51">
+  <data key="d35">1</data>
+  <data key="d36">27.30671</data>
+  <data key="d37">United States</data>
+  <data key="d38">51</data>
+  <data key="d39">-98.67835</data>
+  <data key="d40">Hebbronville</data>
+  <data key="d41">51</data>
+  <data key="d42">s52</data>
+  <data key="d43">52</data>
+</node>
+<node id="52">
+  <data key="d35">1</data>
+  <data key="d36">21.46667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">52</data>
+  <data key="d39">-100.86667</data>
+  <data key="d40">San Diego Del Union</data>
+  <data key="d41">52</data>
+  <data key="d42">s53</data>
+  <data key="d43">53</data>
+</node>
+<node id="53">
+  <data key="d35">1</data>
+  <data key="d36">27.48333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">53</data>
+  <data key="d39">-109.93333</data>
+  <data key="d40">CD Obregon</data>
+  <data key="d41">53</data>
+  <data key="d42">s54</data>
+  <data key="d43">54</data>
+</node>
+<node id="54">
+  <data key="d35">1</data>
+  <data key="d36">24.73778</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">54</data>
+  <data key="d39">-103.84306</data>
+  <data key="d40">Yerbanis</data>
+  <data key="d41">54</data>
+  <data key="d42">s55</data>
+  <data key="d43">55</data>
+</node>
+<node id="55">
+  <data key="d35">1</data>
+  <data key="d36">20.68333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">55</data>
+  <data key="d39">-101.35</data>
+  <data key="d40">Irapuato</data>
+  <data key="d41">55</data>
+  <data key="d42">s56</data>
+  <data key="d43">56</data>
+</node>
+<node id="56">
+  <data key="d35">1</data>
+  <data key="d36">30.16667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">56</data>
+  <data key="d39">-111.1</data>
+  <data key="d40">Benjamin Hill</data>
+  <data key="d41">56</data>
+  <data key="d42">s57</data>
+  <data key="d43">57</data>
+</node>
+<node id="57">
+  <data key="d35">1</data>
+  <data key="d36">19.53333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">57</data>
+  <data key="d39">-96.91667</data>
+  <data key="d40">Jalapa</data>
+  <data key="d41">57</data>
+  <data key="d42">s58</data>
+  <data key="d43">58</data>
+</node>
+<node id="58">
+  <data key="d35">1</data>
+  <data key="d36">19.05</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">58</data>
+  <data key="d39">-98.2</data>
+  <data key="d40">Puebla</data>
+  <data key="d41">58</data>
+  <data key="d42">s59</data>
+  <data key="d43">59</data>
+</node>
+<node id="59">
+  <data key="d35">1</data>
+  <data key="d36">19.28833</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">59</data>
+  <data key="d39">-99.66722</data>
+  <data key="d40">Toluca</data>
+  <data key="d41">59</data>
+  <data key="d42">s60</data>
+  <data key="d43">60</data>
+</node>
+<node id="60">
+  <data key="d35">1</data>
+  <data key="d36">20.6</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">60</data>
+  <data key="d39">-100.38333</data>
+  <data key="d40">Queretaro</data>
+  <data key="d41">60</data>
+  <data key="d42">s61</data>
+  <data key="d43">61</data>
+</node>
+<node id="61">
+  <data key="d35">1</data>
+  <data key="d36">27.5</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">61</data>
+  <data key="d39">-99.51667</data>
+  <data key="d40">Nuevo Laredo</data>
+  <data key="d41">61</data>
+  <data key="d42">s62</data>
+  <data key="d43">62</data>
+</node>
+<node id="62">
+  <data key="d35">1</data>
+  <data key="d36">26.20341</data>
+  <data key="d37">United States</data>
+  <data key="d38">62</data>
+  <data key="d39">-98.23001</data>
+  <data key="d40">Hidalgo</data>
+  <data key="d41">62</data>
+  <data key="d42">s63</data>
+  <data key="d43">63</data>
+</node>
+<node id="63">
+  <data key="d35">1</data>
+  <data key="d36">26.08333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">63</data>
+  <data key="d39">-98.28333</data>
+  <data key="d40">Reynosa</data>
+  <data key="d41">63</data>
+  <data key="d42">s64</data>
+  <data key="d43">64</data>
+</node>
+<node id="64">
+  <data key="d35">1</data>
+  <data key="d36">19.2</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">64</data>
+  <data key="d39">-96.13333</data>
+  <data key="d40">Veracruz</data>
+  <data key="d41">64</data>
+  <data key="d42">s65</data>
+  <data key="d43">65</data>
+</node>
+<node id="65">
+  <data key="d35">1</data>
+  <data key="d36">22.63333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">65</data>
+  <data key="d39">-101.71667</data>
+  <data key="d40">Saljnas</data>
+  <data key="d41">65</data>
+  <data key="d42">s66</data>
+  <data key="d43">66</data>
+</node>
+<node id="66">
+  <data key="d35">1</data>
+  <data key="d36">20.21667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">66</data>
+  <data key="d39">-100.88333</data>
+  <data key="d40">Salvatierra</data>
+  <data key="d41">66</data>
+  <data key="d42">s67</data>
+  <data key="d43">67</data>
+</node>
+<node id="67">
+  <data key="d35">1</data>
+  <data key="d36">27.43975</data>
+  <data key="d37">United States</data>
+  <data key="d38">67</data>
+  <data key="d39">-99.00114</data>
+  <data key="d40">MA</data>
+  <data key="d41">67</data>
+  <data key="d42">s68</data>
+  <data key="d43">68</data>
+</node>
+<node id="68">
+  <data key="d46">1</data>
+  <data key="d35">1</data>
+  <data key="d38">68</data>
+  <data key="d40">None</data>
+  <data key="d41">68</data>
+  <data key="d42">s69</data>
+  <data key="d43">69</data>
+</node>
+<node id="69">
+  <data key="d35">1</data>
+  <data key="d36">27.5</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">69</data>
+  <data key="d39">-99.51667</data>
+  <data key="d40">Laredo</data>
+  <data key="d41">69</data>
+  <data key="d42">s70</data>
+  <data key="d43">70</data>
+</node>
+<node id="70">
+  <data key="d35">1</data>
+  <data key="d36">27.43975</data>
+  <data key="d37">United States</data>
+  <data key="d38">70</data>
+  <data key="d39">-99.00114</data>
+  <data key="d40">Mirando City</data>
+  <data key="d41">70</data>
+  <data key="d42">s71</data>
+  <data key="d43">71</data>
+</node>
+<node id="71">
+  <data key="d35">1</data>
+  <data key="d39">-105.51667</data>
+  <data key="d36">23.73333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">71</data>
+  <data key="d44">4000373</data>
+  <data key="d40">Las Adjuntas</data>
+  <data key="d41">71</data>
+  <data key="d42">s72</data>
+  <data key="d43">72</data>
+</node>
+<node id="72">
+  <data key="d35">1</data>
+  <data key="d36">27.75225</data>
+  <data key="d37">United States</data>
+  <data key="d38">72</data>
+  <data key="d39">-98.06972</data>
+  <data key="d40">Alice</data>
+  <data key="d41">72</data>
+  <data key="d42">s73</data>
+  <data key="d43">73</data>
+</node>
+<node id="73">
+  <data key="d35">1</data>
+  <data key="d36">31.73333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">73</data>
+  <data key="d39">-106.48333</data>
+  <data key="d40">CD Juarez</data>
+  <data key="d41">73</data>
+  <data key="d42">s74</data>
+  <data key="d43">74</data>
+</node>
+<node id="74">
+  <data key="d35">1</data>
+  <data key="d36">31.73333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">74</data>
+  <data key="d39">-106.48333</data>
+  <data key="d40">El Paso</data>
+  <data key="d41">74</data>
+  <data key="d42">s75</data>
+  <data key="d43">75</data>
+</node>
+<node id="75">
+  <data key="d35">1</data>
+  <data key="d36">20.66667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">75</data>
+  <data key="d39">-103.33333</data>
+  <data key="d40">Guadalajara</data>
+  <data key="d41">75</data>
+  <data key="d42">s76</data>
+  <data key="d43">76</data>
+</node>
+<node id="76">
+  <data key="d35">1</data>
+  <data key="d36">32.78306</data>
+  <data key="d37">United States</data>
+  <data key="d38">76</data>
+  <data key="d39">-96.80667</data>
+  <data key="d40">Dallas</data>
+  <data key="d41">76</data>
+  <data key="d42">s77</data>
+  <data key="d43">77</data>
+</node>
+<node id="77">
+  <data key="d35">1</data>
+  <data key="d36">29.42412</data>
+  <data key="d37">United States</data>
+  <data key="d38">77</data>
+  <data key="d39">-98.49363</data>
+  <data key="d40">San Antonio Taylor</data>
+  <data key="d41">77</data>
+  <data key="d42">s78</data>
+  <data key="d43">78</data>
+</node>
+<node id="78">
+  <data key="d35">1</data>
+  <data key="d36">29.42412</data>
+  <data key="d37">United States</data>
+  <data key="d38">78</data>
+  <data key="d39">-98.49363</data>
+  <data key="d40">San Antonio Rotary</data>
+  <data key="d41">78</data>
+  <data key="d42">s79</data>
+  <data key="d43">79</data>
+</node>
+<node id="79">
+  <data key="d35">1</data>
+  <data key="d36">32.71533</data>
+  <data key="d37">United States</data>
+  <data key="d38">79</data>
+  <data key="d39">-117.15726</data>
+  <data key="d40">San Diego</data>
+  <data key="d41">79</data>
+  <data key="d42">s80</data>
+  <data key="d43">80</data>
+</node>
+<node id="80">
+  <data key="d35">1</data>
+  <data key="d36">19.98333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">80</data>
+  <data key="d39">-102.26667</data>
+  <data key="d40">Zamora</data>
+  <data key="d41">80</data>
+  <data key="d42">s81</data>
+  <data key="d43">81</data>
+</node>
+<node id="81">
+  <data key="d35">1</data>
+  <data key="d36">31.86667</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">81</data>
+  <data key="d39">-116.61667</data>
+  <data key="d40">Ensenada</data>
+  <data key="d41">81</data>
+  <data key="d42">s82</data>
+  <data key="d43">82</data>
+</node>
+<node id="82">
+  <data key="d35">1</data>
+  <data key="d36">32.65194</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">82</data>
+  <data key="d39">-115.46833</data>
+  <data key="d40">Mexicali</data>
+  <data key="d41">82</data>
+  <data key="d42">s83</data>
+  <data key="d43">83</data>
+</node>
+<node id="83">
+  <data key="d35">1</data>
+  <data key="d36">31.33333</data>
+  <data key="d37">Mexico</data>
+  <data key="d38">83</data>
+  <data key="d39">-110.93333</data>
+  <data key="d40">Nogales</data>
+  <data key="d41">83</data>
+  <data key="d42">s84</data>
+  <data key="d43">84</data>
+</node>
+<edge source="0" target="43">
+  <data key="d47">e15</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="0" target="44">
+  <data key="d47">e14</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="1" target="44">
+  <data key="d47">e18</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="1" target="45">
+  <data key="d47">e17</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="1" target="71">
+  <data key="d47">e16</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="2" target="56">
+  <data key="d47">e12</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="2" target="3">
+  <data key="d47">e11</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="3" target="53">
+  <data key="d47">e13</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="4" target="65">
+  <data key="d47">e23</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="4" target="10">
+  <data key="d47">e24</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="5" target="65">
+  <data key="d47">e25</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="5" target="27">
+  <data key="d47">e27</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="5" target="52">
+  <data key="d47">e28</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="5" target="25">
+  <data key="d47">e26</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="6" target="54">
+  <data key="d47">e20</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="6" target="71">
+  <data key="d47">e19</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="7" target="29">
+  <data key="d47">e21</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="7" target="30">
+  <data key="d47">e22</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="8" target="9">
+  <data key="d47">e83</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="8" target="75">
+  <data key="d47">e84</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="9" target="10">
+  <data key="d47">e29</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="10" target="55">
+  <data key="d47">e30</data>
+  <data key="d48">1</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="11" target="60">
+  <data key="d47">e32</data>
+  <data key="d48">1</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="11" target="55">
+  <data key="d47">e34</data>
+  <data key="d48">1</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="12" target="66">
+  <data key="d47">e74</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="12" target="59">
+  <data key="d47">e40</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="13" target="75">
+  <data key="d47">e81</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="13" target="36">
+  <data key="d52">Microwave</data>
+  <data key="d53">Microwave</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="13" target="55">
+  <data key="d47">e53</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="14" target="58">
+  <data key="d47">e43</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="14" target="19">
+  <data key="d47">e77</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="15" target="58">
+  <data key="d47">e44</data>
+  <data key="d48">1</data>
+  <data key="d53">Via TeleReunion</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="15" target="19">
+  <data key="d53">Via TeleReunion</data>
+  <data key="d48">1</data>
+  <data key="d47">e78</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="16" target="18">
+  <data key="d47">e66</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="16" target="63">
+  <data key="d47">e49</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="17" target="49">
+  <data key="d47">e67</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="17" target="78">
+  <data key="d47">e5</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="18" target="21">
+  <data key="d47">e58</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="18" target="22">
+  <data key="d47">e59</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="18" target="31">
+  <data key="d47">e96</data>
+  <data key="d48">1</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="19" target="32">
+  <data key="d47">e94</data>
+  <data key="d48">1</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="19" target="33">
+  <data key="d47">e93</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="19" target="38">
+  <data key="d47">e76</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="19" target="59">
+  <data key="d47">e41</data>
+  <data key="d48">1</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="20" target="48">
+  <data key="d47">e57</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="20" target="22">
+  <data key="d47">e56</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="21" target="61">
+  <data key="d47">e52</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="23" target="25">
+  <data key="d47">e60</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="23" target="31">
+  <data key="d47">e61</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="24" target="28">
+  <data key="d47">e63</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="24" target="31">
+  <data key="d47">e62</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="26" target="27">
+  <data key="d47">e64</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="26" target="28">
+  <data key="d47">e65</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="29" target="75">
+  <data key="d47">e85</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="30" target="45">
+  <data key="d47">e86</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="33" target="60">
+  <data key="d47">e37</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="34" target="81">
+  <data key="d52">Microwave</data>
+  <data key="d53">Microwave</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="34" target="82">
+  <data key="d52">Microwave</data>
+  <data key="d53">Microwave</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="34" target="79">
+  <data key="d47">e6</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="35" target="40">
+  <data key="d47">e91</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="35" target="53">
+  <data key="d47">e92</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="36" target="80">
+  <data key="d52">Microwave</data>
+  <data key="d53">Microwave</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="37" target="60">
+  <data key="d47">e36</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="37" target="38">
+  <data key="d47">e75</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="38" target="59">
+  <data key="d47">e39</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="39" target="40">
+  <data key="d47">e90</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="40" target="41">
+  <data key="d47">e89</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="41" target="42">
+  <data key="d52">Microwave</data>
+  <data key="d53">Microwave</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="41" target="43">
+  <data key="d47">e87</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="46" target="69">
+  <data key="d47">e69</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="46" target="47">
+  <data key="d47">e68</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="47" target="78">
+  <data key="d47">e3</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="48" target="54">
+  <data key="d47">e55</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="49" target="72">
+  <data key="d47">e70</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="50" target="62">
+  <data key="d47">e50</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="50" target="70">
+  <data key="d47">e73</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="51" target="72">
+  <data key="d47">e71</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="51" target="67">
+  <data key="d47">e72</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="52" target="60">
+  <data key="d47">e38</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="55" target="66">
+  <data key="d47">e54</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="56" target="83">
+  <data key="d47">e9</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="57" target="64">
+  <data key="d53">Via TeleReunion</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="57" target="58">
+  <data key="d53">Via TeleReunion</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="61" target="69">
+  <data key="d47">e51</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="62" target="63">
+  <data key="d47">e48</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="67" target="68">
+  <data key="d47">e98</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="68" target="69">
+  <data key="d47">e100</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="68" target="70">
+  <data key="d47">e99</data>
+  <data key="d48">0</data>
+  <data key="d49">50</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="73" target="74">
+  <data key="d52">Microwave</data>
+  <data key="d53">Microwave</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="74" target="78">
+  <data key="d53">Via Broadwing</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="76" target="77">
+  <data key="d53">Via Time Warner and QWest</data>
+  <data key="d48">0</data>
+  <data key="d49">20</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="77" target="78">
+  <data key="d47">e1</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+<edge source="77" target="79">
+  <data key="d53">Via Global Crossing</data>
+  <data key="d48">0</data>
+  <data key="d49">100</data>
+  <data key="d50">2.0</data>
+  <data key="d51">synthetic</data>
+</edge>
+</graph></graphml>

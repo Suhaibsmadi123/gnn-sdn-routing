@@ -1,0 +1,586 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d38" for="edge" attr.name="capacity_source" attr.type="string"/>
+<key id="d37" for="edge" attr.name="delay_ms" attr.type="double"/>
+<key id="d36" for="edge" attr.name="capacity_mbps" attr.type="long"/>
+<key id="d35" for="edge" attr.name="key" attr.type="long"/>
+<key id="d34" for="node" attr.name="dpid" attr.type="long"/>
+<key id="d33" for="node" attr.name="switch_id" attr.type="string"/>
+<key id="d32" for="node" attr.name="original_node_id" attr.type="string"/>
+<key id="d31" for="node" attr.name="label" attr.type="string"/>
+<key id="d30" for="node" attr.name="id" attr.type="long"/>
+<key id="d29" for="node" attr.name="Internal" attr.type="long"/>
+<key id="d28" for="graph" attr.name="capacity_seed" attr.type="long"/>
+<key id="d27" for="graph" attr.name="capacity_profile" attr.type="string"/>
+<key id="d26" for="graph" attr.name="capacity_source" attr.type="string"/>
+<key id="d25" for="graph" attr.name="cleaned" attr.type="boolean"/>
+<key id="d24" for="graph" attr.name="source_file" attr.type="string"/>
+<key id="d23" for="graph" attr.name="topology_id" attr.type="string"/>
+<key id="d22" for="graph" attr.name="SvnVersion" attr.type="long"/>
+<key id="d21" for="graph" attr.name="Testbed" attr.type="long"/>
+<key id="d20" for="graph" attr.name="NetworkDate" attr.type="string"/>
+<key id="d19" for="graph" attr.name="Transit" attr.type="long"/>
+<key id="d18" for="graph" attr.name="Developed" attr.type="string"/>
+<key id="d17" for="graph" attr.name="Creator" attr.type="string"/>
+<key id="d16" for="graph" attr.name="Classification" attr.type="string"/>
+<key id="d15" for="graph" attr.name="Layer" attr.type="string"/>
+<key id="d14" for="graph" attr.name="Access" attr.type="long"/>
+<key id="d13" for="graph" attr.name="LastAccess" attr.type="string"/>
+<key id="d12" for="graph" attr.name="Customer" attr.type="long"/>
+<key id="d11" for="graph" attr.name="label" attr.type="string"/>
+<key id="d10" for="graph" attr.name="Commercial" attr.type="long"/>
+<key id="d9" for="graph" attr.name="Backbone" attr.type="long"/>
+<key id="d8" for="graph" attr.name="Type" attr.type="string"/>
+<key id="d7" for="graph" attr.name="Version" attr.type="string"/>
+<key id="d6" for="graph" attr.name="Source" attr.type="string"/>
+<key id="d5" for="graph" attr.name="Note" attr.type="string"/>
+<key id="d4" for="graph" attr.name="Provenance" attr.type="string"/>
+<key id="d3" for="graph" attr.name="Network" attr.type="string"/>
+<key id="d2" for="graph" attr.name="GeoExtent" attr.type="string"/>
+<key id="d1" for="graph" attr.name="GeoLocation" attr.type="string"/>
+<key id="d0" for="graph" attr.name="DateObtained" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">22/10/10</data>
+<data key="d1">Europe</data>
+<data key="d2">Continent</data>
+<data key="d3">NORDU</data>
+<data key="d4">Primary</data>
+<data key="d5">CERT + NEWS + DNS</data>
+<data key="d6">http://stats.nordu.net/stat-q/load-map/ndn-map,,traffic,peak</data>
+<data key="d7">1.0</data>
+<data key="d8">REN</data>
+<data key="d9">1</data>
+<data key="d10">0</data>
+<data key="d11">NORDU</data>
+<data key="d12">0</data>
+<data key="d13">21/10/10</data>
+<data key="d14">0</data>
+<data key="d15">IP</data>
+<data key="d16">Backbone Customer? Transit?</data>
+<data key="d17">Topology Zoo Toolset</data>
+<data key="d18">developed</data>
+<data key="d19">0</data>
+<data key="d20">D</data>
+<data key="d21">0</data>
+<data key="d22">8123</data>
+<data key="d23">Nordu</data>
+<data key="d24">Nordu.graphml</data>
+<data key="d25">True</data>
+<data key="d26">synthetic</data>
+<data key="d27">heterogeneous</data>
+<data key="d28">42</data>
+<node id="0">
+  <data key="d29">1</data>
+  <data key="d30">0</data>
+  <data key="d31">RHnet</data>
+  <data key="d32">0</data>
+  <data key="d33">s1</data>
+  <data key="d34">1</data>
+</node>
+<node id="1">
+  <data key="d29">1</data>
+  <data key="d30">1</data>
+  <data key="d31">REY</data>
+  <data key="d32">1</data>
+  <data key="d33">s2</data>
+  <data key="d34">2</data>
+</node>
+<node id="2">
+  <data key="d29">1</data>
+  <data key="d30">2</data>
+  <data key="d31">HEX</data>
+  <data key="d32">2</data>
+  <data key="d33">s3</data>
+  <data key="d34">3</data>
+</node>
+<node id="3">
+  <data key="d29">0</data>
+  <data key="d30">3</data>
+  <data key="d31">RIX</data>
+  <data key="d32">3</data>
+  <data key="d33">s4</data>
+  <data key="d34">4</data>
+</node>
+<node id="4">
+  <data key="d29">1</data>
+  <data key="d30">4</data>
+  <data key="d31">MAN</data>
+  <data key="d32">4</data>
+  <data key="d33">s5</data>
+  <data key="d34">5</data>
+</node>
+<node id="5">
+  <data key="d29">0</data>
+  <data key="d30">5</data>
+  <data key="d31">NYIIX</data>
+  <data key="d32">5</data>
+  <data key="d33">s6</data>
+  <data key="d34">6</data>
+</node>
+<node id="6">
+  <data key="d29">0</data>
+  <data key="d30">6</data>
+  <data key="d31">MANLAN</data>
+  <data key="d32">6</data>
+  <data key="d33">s7</data>
+  <data key="d34">7</data>
+</node>
+<node id="7">
+  <data key="d29">1</data>
+  <data key="d30">7</data>
+  <data key="d31">SAR</data>
+  <data key="d32">7</data>
+  <data key="d33">s8</data>
+  <data key="d34">8</data>
+</node>
+<node id="8">
+  <data key="d29">1</data>
+  <data key="d30">8</data>
+  <data key="d31">UNI</data>
+  <data key="d32">8</data>
+  <data key="d33">s9</data>
+  <data key="d34">9</data>
+</node>
+<node id="9">
+  <data key="d29">0</data>
+  <data key="d30">9</data>
+  <data key="d31">GEANT</data>
+  <data key="d32">9</data>
+  <data key="d33">s10</data>
+  <data key="d34">10</data>
+</node>
+<node id="10">
+  <data key="d29">0</data>
+  <data key="d30">10</data>
+  <data key="d31">SURFNET</data>
+  <data key="d32">10</data>
+  <data key="d33">s11</data>
+  <data key="d34">11</data>
+</node>
+<node id="11">
+  <data key="d29">0</data>
+  <data key="d30">11</data>
+  <data key="d31">KAUST</data>
+  <data key="d32">11</data>
+  <data key="d33">s12</data>
+  <data key="d34">12</data>
+</node>
+<node id="12">
+  <data key="d29">0</data>
+  <data key="d30">12</data>
+  <data key="d31">AMSIX</data>
+  <data key="d32">12</data>
+  <data key="d33">s13</data>
+  <data key="d34">13</data>
+</node>
+<node id="13">
+  <data key="d29">1</data>
+  <data key="d30">13</data>
+  <data key="d31">FSKNet</data>
+  <data key="d32">13</data>
+  <data key="d33">s14</data>
+  <data key="d34">14</data>
+</node>
+<node id="14">
+  <data key="d29">1</data>
+  <data key="d30">14</data>
+  <data key="d31">ORE</data>
+  <data key="d32">14</data>
+  <data key="d33">s15</data>
+  <data key="d34">15</data>
+</node>
+<node id="15">
+  <data key="d29">1</data>
+  <data key="d30">15</data>
+  <data key="d31">NDGF</data>
+  <data key="d32">15</data>
+  <data key="d33">s16</data>
+  <data key="d34">16</data>
+</node>
+<node id="16">
+  <data key="d29">1</data>
+  <data key="d30">16</data>
+  <data key="d31">FUNET</data>
+  <data key="d32">16</data>
+  <data key="d33">s17</data>
+  <data key="d34">17</data>
+</node>
+<node id="17">
+  <data key="d29">1</data>
+  <data key="d30">17</data>
+  <data key="d31">FRE</data>
+  <data key="d32">17</data>
+  <data key="d33">s18</data>
+  <data key="d34">18</data>
+</node>
+<node id="18">
+  <data key="d29">1</data>
+  <data key="d30">18</data>
+  <data key="d31">TUG</data>
+  <data key="d32">18</data>
+  <data key="d33">s19</data>
+  <data key="d34">19</data>
+</node>
+<node id="19">
+  <data key="d29">1</data>
+  <data key="d30">19</data>
+  <data key="d31">UNINETT</data>
+  <data key="d32">19</data>
+  <data key="d33">s20</data>
+  <data key="d34">20</data>
+</node>
+<node id="20">
+  <data key="d29">1</data>
+  <data key="d30">20</data>
+  <data key="d31">SUNET</data>
+  <data key="d32">20</data>
+  <data key="d33">s21</data>
+  <data key="d34">21</data>
+</node>
+<node id="21">
+  <data key="d29">0</data>
+  <data key="d30">21</data>
+  <data key="d31">TInet</data>
+  <data key="d32">21</data>
+  <data key="d33">s22</data>
+  <data key="d34">22</data>
+</node>
+<node id="22">
+  <data key="d29">0</data>
+  <data key="d30">22</data>
+  <data key="d31">DIX</data>
+  <data key="d32">22</data>
+  <data key="d33">s23</data>
+  <data key="d34">23</data>
+</node>
+<node id="23">
+  <data key="d29">0</data>
+  <data key="d30">23</data>
+  <data key="d31">RBNET</data>
+  <data key="d32">23</data>
+  <data key="d33">s24</data>
+  <data key="d34">24</data>
+</node>
+<node id="24">
+  <data key="d29">0</data>
+  <data key="d30">24</data>
+  <data key="d31">RUNNET</data>
+  <data key="d32">24</data>
+  <data key="d33">s25</data>
+  <data key="d34">25</data>
+</node>
+<node id="25">
+  <data key="d29">0</data>
+  <data key="d30">25</data>
+  <data key="d31">Netnod-8</data>
+  <data key="d32">25</data>
+  <data key="d33">s26</data>
+  <data key="d34">26</data>
+</node>
+<node id="26">
+  <data key="d29">0</data>
+  <data key="d30">26</data>
+  <data key="d31">TeliaSonera</data>
+  <data key="d32">26</data>
+  <data key="d33">s27</data>
+  <data key="d34">27</data>
+</node>
+<node id="27">
+  <data key="d29">0</data>
+  <data key="d30">27</data>
+  <data key="d31">TeliaSonera</data>
+  <data key="d32">27</data>
+  <data key="d33">s28</data>
+  <data key="d34">28</data>
+</node>
+<node id="28">
+  <data key="d29">0</data>
+  <data key="d30">28</data>
+  <data key="d31">Google</data>
+  <data key="d32">28</data>
+  <data key="d33">s29</data>
+  <data key="d34">29</data>
+</node>
+<node id="29">
+  <data key="d29">0</data>
+  <data key="d30">29</data>
+  <data key="d31">Netnod-A</data>
+  <data key="d32">29</data>
+  <data key="d33">s30</data>
+  <data key="d34">30</data>
+</node>
+<node id="30">
+  <data key="d29">0</data>
+  <data key="d30">30</data>
+  <data key="d31">Telia -SE</data>
+  <data key="d32">30</data>
+  <data key="d33">s31</data>
+  <data key="d34">31</data>
+</node>
+<node id="31">
+  <data key="d29">0</data>
+  <data key="d30">31</data>
+  <data key="d31">Verizon-EU</data>
+  <data key="d32">31</data>
+  <data key="d33">s32</data>
+  <data key="d34">32</data>
+</node>
+<node id="32">
+  <data key="d29">0</data>
+  <data key="d30">32</data>
+  <data key="d31">NIX</data>
+  <data key="d32">32</data>
+  <data key="d33">s33</data>
+  <data key="d34">33</data>
+</node>
+<edge source="0" target="1">
+  <data key="d35">2</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="1" target="8">
+  <data key="d35">0</data>
+  <data key="d36">50</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="1" target="2">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="1" target="3">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="1" target="4">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="2" target="14">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="2" target="7">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="4" target="6">
+  <data key="d35">0</data>
+  <data key="d36">50</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="4" target="5">
+  <data key="d35">0</data>
+  <data key="d36">50</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="4" target="14">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="7" target="8">
+  <data key="d35">0</data>
+  <data key="d36">50</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="7" target="11">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="7" target="12">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="7" target="10">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="8" target="9">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="8" target="13">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="8" target="14">
+  <data key="d35">0</data>
+  <data key="d36">50</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="8" target="18">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="8" target="19">
+  <data key="d35">0</data>
+  <data key="d36">50</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="8" target="21">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="8" target="22">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="9" target="14">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="13" target="14">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="14" target="15">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="14" target="17">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="14" target="18">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="16" target="17">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="16" target="18">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="17" target="18">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="17" target="20">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="17" target="25">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="17" target="26">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="18" target="32">
+  <data key="d35">0</data>
+  <data key="d36">50</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="18" target="19">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="18" target="20">
+  <data key="d35">1</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="18" target="23">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="18" target="24">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="18" target="27">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="18" target="28">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="18" target="29">
+  <data key="d35">0</data>
+  <data key="d36">100</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="18" target="30">
+  <data key="d35">0</data>
+  <data key="d36">50</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+<edge source="18" target="31">
+  <data key="d35">0</data>
+  <data key="d36">20</data>
+  <data key="d37">2.0</data>
+  <data key="d38">synthetic</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,35 @@
+# Topology-disjoint dataset splits (no topology or network-family overlap across train/val/test).
+# Starter topologies are used for initial Week 2 Mininet + controller bring-up.
+
+starter_topologies:
+  - Abilene
+  - Sprint
+  - Nsfnet
+  - Compuserve
+  - Peer1
+  - Aarnet
+
+splits:
+  train:
+    - Abilene
+    - Nsfnet
+    - Navigata
+    - Compuserve
+    - Claranet
+    - Peer1
+    - Fatman
+    - Ibm
+    - Ans
+    - Aarnet
+    - Rediris
+    - Janetbackbone
+    - Bics
+    - Geant2012
+  validation:
+    - Sprint
+    - Hibernia
+    - Canerie
+  test:
+    - Gridnet
+    - Oxford
+    - Arnes

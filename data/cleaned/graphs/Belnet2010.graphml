@@ -1,0 +1,517 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d49" for="edge" attr.name="capacity_source" attr.type="string"/>
+<key id="d48" for="edge" attr.name="delay_ms" attr.type="double"/>
+<key id="d47" for="edge" attr.name="capacity_mbps" attr.type="long"/>
+<key id="d46" for="edge" attr.name="key" attr.type="long"/>
+<key id="d45" for="edge" attr.name="LinkLabel" attr.type="string"/>
+<key id="d44" for="node" attr.name="Longitude" attr.type="double"/>
+<key id="d43" for="node" attr.name="Country" attr.type="string"/>
+<key id="d42" for="node" attr.name="Latitude" attr.type="double"/>
+<key id="d41" for="node" attr.name="dpid" attr.type="long"/>
+<key id="d40" for="node" attr.name="switch_id" attr.type="string"/>
+<key id="d39" for="node" attr.name="original_node_id" attr.type="string"/>
+<key id="d38" for="node" attr.name="label" attr.type="string"/>
+<key id="d37" for="node" attr.name="id" attr.type="long"/>
+<key id="d36" for="node" attr.name="type" attr.type="string"/>
+<key id="d35" for="node" attr.name="Internal" attr.type="long"/>
+<key id="d34" for="graph" attr.name="capacity_seed" attr.type="long"/>
+<key id="d33" for="graph" attr.name="capacity_profile" attr.type="string"/>
+<key id="d32" for="graph" attr.name="capacity_source" attr.type="string"/>
+<key id="d31" for="graph" attr.name="cleaned" attr.type="boolean"/>
+<key id="d30" for="graph" attr.name="source_file" attr.type="string"/>
+<key id="d29" for="graph" attr.name="topology_id" attr.type="string"/>
+<key id="d28" for="graph" attr.name="Testbed" attr.type="long"/>
+<key id="d27" for="graph" attr.name="LastProcessed" attr.type="string"/>
+<key id="d26" for="graph" attr.name="DateYear" attr.type="string"/>
+<key id="d25" for="graph" attr.name="NetworkDate" attr.type="string"/>
+<key id="d24" for="graph" attr.name="Transit" attr.type="long"/>
+<key id="d23" for="graph" attr.name="Developed" attr.type="long"/>
+<key id="d22" for="graph" attr.name="Creator" attr.type="string"/>
+<key id="d21" for="graph" attr.name="Layer" attr.type="string"/>
+<key id="d20" for="graph" attr.name="Access" attr.type="long"/>
+<key id="d19" for="graph" attr.name="LastAccess" attr.type="string"/>
+<key id="d18" for="graph" attr.name="DateMonth" attr.type="long"/>
+<key id="d17" for="graph" attr.name="DateModifier" attr.type="string"/>
+<key id="d16" for="graph" attr.name="SourceGitVersion" attr.type="string"/>
+<key id="d15" for="graph" attr.name="IX" attr.type="long"/>
+<key id="d14" for="graph" attr.name="Customer" attr.type="long"/>
+<key id="d13" for="graph" attr.name="ToolsetVersion" attr.type="string"/>
+<key id="d12" for="graph" attr.name="label" attr.type="string"/>
+<key id="d11" for="graph" attr.name="Commercial" attr.type="long"/>
+<key id="d10" for="graph" attr.name="Backbone" attr.type="long"/>
+<key id="d9" for="graph" attr.name="Type" attr.type="string"/>
+<key id="d8" for="graph" attr.name="DateType" attr.type="string"/>
+<key id="d7" for="graph" attr.name="Version" attr.type="string"/>
+<key id="d6" for="graph" attr.name="Source" attr.type="string"/>
+<key id="d5" for="graph" attr.name="Note" attr.type="string"/>
+<key id="d4" for="graph" attr.name="Provenance" attr.type="string"/>
+<key id="d3" for="graph" attr.name="Network" attr.type="string"/>
+<key id="d2" for="graph" attr.name="GeoExtent" attr.type="string"/>
+<key id="d1" for="graph" attr.name="GeoLocation" attr.type="string"/>
+<key id="d0" for="graph" attr.name="DateObtained" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">12/03/11</data>
+<data key="d1">Belgium</data>
+<data key="d2">Country</data>
+<data key="d3">BELNET</data>
+<data key="d4">Primary</data>
+<data key="d5">Some PoPS ambigious. Cite available at http://www.belnet.be/sites/default/files/file/Publications/BELNET_annual_report_2008_EN.pdf</data>
+<data key="d6">http://www.belnet.be/en/about-us/infrastructure</data>
+<data key="d7">1.0</data>
+<data key="d8">Historic</data>
+<data key="d9">REN</data>
+<data key="d10">1</data>
+<data key="d11">0</data>
+<data key="d12">Belnet2010</data>
+<data key="d13">0.3.34dev-20120328</data>
+<data key="d14">0</data>
+<data key="d15">0</data>
+<data key="d16">e278b1b</data>
+<data key="d17">=</data>
+<data key="d18">0</data>
+<data key="d19">12/03/11</data>
+<data key="d20">0</data>
+<data key="d21">IP</data>
+<data key="d22">Topology Zoo Toolset</data>
+<data key="d23">1</data>
+<data key="d24">0</data>
+<data key="d25">2010</data>
+<data key="d26">2010</data>
+<data key="d27">2011_09_01</data>
+<data key="d28">0</data>
+<data key="d29">Belnet2010</data>
+<data key="d30">Belnet2010.graphml</data>
+<data key="d31">True</data>
+<data key="d32">synthetic</data>
+<data key="d33">heterogeneous</data>
+<data key="d34">42</data>
+<node id="0">
+  <data key="d35">1</data>
+  <data key="d36">One of two small nodes in same city</data>
+  <data key="d37">0</data>
+  <data key="d38">Liege1 </data>
+  <data key="d39">0</data>
+  <data key="d40">s1</data>
+  <data key="d41">1</data>
+</node>
+<node id="1">
+  <data key="d35">1</data>
+  <data key="d42">50.85045</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">1</data>
+  <data key="d44">4.34878</data>
+  <data key="d38">Brussels Campus</data>
+  <data key="d39">1</data>
+  <data key="d40">s2</data>
+  <data key="d41">2</data>
+</node>
+<node id="2">
+  <data key="d35">1</data>
+  <data key="d42">49.68333</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">2</data>
+  <data key="d44">5.81667</data>
+  <data key="d38">Arlon</data>
+  <data key="d39">2</data>
+  <data key="d40">s3</data>
+  <data key="d41">3</data>
+</node>
+<node id="3">
+  <data key="d35">1</data>
+  <data key="d42">50.64119</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">One of two small nodes in same city</data>
+  <data key="d37">3</data>
+  <data key="d44">5.57178</data>
+  <data key="d38">Liege2</data>
+  <data key="d39">3</data>
+  <data key="d40">s4</data>
+  <data key="d41">4</data>
+</node>
+<node id="4">
+  <data key="d35">1</data>
+  <data key="d42">50.91823</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Large Node</data>
+  <data key="d37">4</data>
+  <data key="d44">4.40731</data>
+  <data key="d38">Vilvoorde</data>
+  <data key="d39">4</data>
+  <data key="d40">s5</data>
+  <data key="d41">5</data>
+</node>
+<node id="5">
+  <data key="d35">1</data>
+  <data key="d42">50.87959</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">One of two small nodes in same city</data>
+  <data key="d37">5</data>
+  <data key="d44">4.70093</data>
+  <data key="d38">Leuven1</data>
+  <data key="d39">5</data>
+  <data key="d40">s6</data>
+  <data key="d41">6</data>
+</node>
+<node id="6">
+  <data key="d35">1</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">6</data>
+  <data key="d38">Bruzav</data>
+  <data key="d39">6</data>
+  <data key="d40">s7</data>
+  <data key="d41">7</data>
+</node>
+<node id="7">
+  <data key="d35">1</data>
+  <data key="d42">50.86667</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Large Node</data>
+  <data key="d37">7</data>
+  <data key="d44">4.4</data>
+  <data key="d38">Evere</data>
+  <data key="d39">7</data>
+  <data key="d40">s8</data>
+  <data key="d41">8</data>
+</node>
+<node id="8">
+  <data key="d35">1</data>
+  <data key="d42">50.87959</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">One of two small nodes in same city</data>
+  <data key="d37">8</data>
+  <data key="d44">4.70093</data>
+  <data key="d38">Leuven2</data>
+  <data key="d39">8</data>
+  <data key="d40">s9</data>
+  <data key="d41">9</data>
+</node>
+<node id="9">
+  <data key="d35">1</data>
+  <data key="d42">50.93333</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">9</data>
+  <data key="d44">5.33333</data>
+  <data key="d38">Hasselt</data>
+  <data key="d39">9</data>
+  <data key="d40">s10</data>
+  <data key="d41">10</data>
+</node>
+<node id="10">
+  <data key="d35">1</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">10</data>
+  <data key="d38">Brudie</data>
+  <data key="d39">10</data>
+  <data key="d40">s11</data>
+  <data key="d41">11</data>
+</node>
+<node id="11">
+  <data key="d35">1</data>
+  <data key="d42">51.16667</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">11</data>
+  <data key="d44">5.0</data>
+  <data key="d38">Geel</data>
+  <data key="d39">11</data>
+  <data key="d40">s12</data>
+  <data key="d41">12</data>
+</node>
+<node id="12">
+  <data key="d35">1</data>
+  <data key="d42">50.66829</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">12</data>
+  <data key="d44">4.61443</data>
+  <data key="d38">Louvain-la-Neuve</data>
+  <data key="d39">12</data>
+  <data key="d40">s13</data>
+  <data key="d41">13</data>
+</node>
+<node id="13">
+  <data key="d35">1</data>
+  <data key="d42">50.46992</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">13</data>
+  <data key="d44">4.82577</data>
+  <data key="d38">Namur</data>
+  <data key="d39">13</data>
+  <data key="d40">s14</data>
+  <data key="d41">14</data>
+</node>
+<node id="14">
+  <data key="d35">1</data>
+  <data key="d42">51.20892</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">14</data>
+  <data key="d44">3.22424</data>
+  <data key="d38">Brugge</data>
+  <data key="d39">14</data>
+  <data key="d40">s15</data>
+  <data key="d41">15</data>
+</node>
+<node id="15">
+  <data key="d35">1</data>
+  <data key="d42">51.05</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">One of two small nodes in same city</data>
+  <data key="d37">15</data>
+  <data key="d44">3.71667</data>
+  <data key="d38">Gent1</data>
+  <data key="d39">15</data>
+  <data key="d40">s16</data>
+  <data key="d41">16</data>
+</node>
+<node id="16">
+  <data key="d35">1</data>
+  <data key="d42">51.05</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">One of two small nodes in same city</data>
+  <data key="d37">16</data>
+  <data key="d44">3.71667</data>
+  <data key="d38">Gent2</data>
+  <data key="d39">16</data>
+  <data key="d40">s17</data>
+  <data key="d41">17</data>
+</node>
+<node id="17">
+  <data key="d35">1</data>
+  <data key="d42">51.21667</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">One of two small nodes in same city</data>
+  <data key="d37">17</data>
+  <data key="d44">4.41667</data>
+  <data key="d38">Antwerpen1</data>
+  <data key="d39">17</data>
+  <data key="d40">s18</data>
+  <data key="d41">18</data>
+</node>
+<node id="18">
+  <data key="d35">1</data>
+  <data key="d42">51.21667</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">One of two small nodes in same city</data>
+  <data key="d37">18</data>
+  <data key="d44">4.41667</data>
+  <data key="d38">Antwerpen2</data>
+  <data key="d39">18</data>
+  <data key="d40">s19</data>
+  <data key="d41">19</data>
+</node>
+<node id="19">
+  <data key="d35">1</data>
+  <data key="d42">50.82803</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">19</data>
+  <data key="d44">3.26487</data>
+  <data key="d38">Korthijk</data>
+  <data key="d39">19</data>
+  <data key="d40">s20</data>
+  <data key="d41">20</data>
+</node>
+<node id="20">
+  <data key="d35">1</data>
+  <data key="d42">50.45413</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">20</data>
+  <data key="d44">3.95229</data>
+  <data key="d38">Mons</data>
+  <data key="d39">20</data>
+  <data key="d40">s21</data>
+  <data key="d41">21</data>
+</node>
+<node id="21">
+  <data key="d35">1</data>
+  <data key="d42">50.41667</data>
+  <data key="d43">Belgium</data>
+  <data key="d36">Small Node</data>
+  <data key="d37">21</data>
+  <data key="d44">4.43333</data>
+  <data key="d38">Charleroi</data>
+  <data key="d39">21</data>
+  <data key="d40">s22</data>
+  <data key="d41">22</data>
+</node>
+<edge source="0" target="3">
+  <data key="d45">Green</data>
+  <data key="d46">1</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="0" target="4">
+  <data key="d45">Green</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="1" target="6">
+  <data key="d45">Red</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="1" target="7">
+  <data key="d45">Red</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="2" target="3">
+  <data key="d45">Green</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="2" target="13">
+  <data key="d45">Green</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="4" target="10">
+  <data key="d45">Red</data>
+  <data key="d46">0</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="4" target="11">
+  <data key="d45">Grey</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="4" target="18">
+  <data key="d45">Blue</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="4" target="7">
+  <data key="d45">Blue</data>
+  <data key="d46">3</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="5" target="8">
+  <data key="d45">Grey</data>
+  <data key="d46">1</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="5" target="7">
+  <data key="d45">Grey</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="6" target="10">
+  <data key="d45">Red</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="19">
+  <data key="d45">Blue</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="7" target="20">
+  <data key="d45">Green</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="8" target="9">
+  <data key="d45">Grey</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="9" target="11">
+  <data key="d45">Grey</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="12" target="13">
+  <data key="d45">Green</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="12" target="21">
+  <data key="d45">Green</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="14" target="19">
+  <data key="d45">Blue</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="14" target="15">
+  <data key="d45">Blue</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="15" target="16">
+  <data key="d45">Blue</data>
+  <data key="d46">1</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="16" target="17">
+  <data key="d45">Blue</data>
+  <data key="d46">0</data>
+  <data key="d47">100</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="17" target="18">
+  <data key="d45">Blue</data>
+  <data key="d46">1</data>
+  <data key="d47">50</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+<edge source="20" target="21">
+  <data key="d45">Green</data>
+  <data key="d46">0</data>
+  <data key="d47">20</data>
+  <data key="d48">2.0</data>
+  <data key="d49">synthetic</data>
+</edge>
+</graph></graphml>

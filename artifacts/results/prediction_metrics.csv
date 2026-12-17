@@ -1,0 +1,11 @@
+split,model,mae,rmse,high_load_mae,high_load_rmse,num_edges
+validation,persistence,0.09983,0.31069,0.43414,0.68285,43520
+validation,mlp,0.0841,0.2727,0.3605,0.60051,43520
+validation,simple_gnn,0.0915,0.28263,0.38205,0.62147,43520
+validation,edge_gnn,0.09408,0.27414,0.363,0.6019,43520
+validation,gnn_ensemble,0.08738,0.27315,0.35839,0.60094,43520
+test,persistence,0.06913,0.2567,0.39008,0.65226,50048
+test,mlp,0.06175,0.24135,0.33979,0.61493,50048
+test,simple_gnn,0.0672,0.23861,0.35803,0.6069,50048
+test,edge_gnn,0.07331,0.259,0.34757,0.6591,50048
+test,gnn_ensemble,0.06583,0.25678,0.34126,0.65484,50048
